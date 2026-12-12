@@ -41,6 +41,7 @@ the cleaned fork. The manifest will link their public equivalents.
 | [formal_16task_v21_v22](experiments/formal_16task_v21_v22/) | 3 | Historical name; 20 Evolve tasks × k=2 × 3 rounds, 16 OOD × k=1 |
 | [scaled_49evolve_32ood](experiments/scaled_49evolve_32ood/) | 3 | 49 Evolve × k=2 × 5 rounds, 32 disjoint OOD × k=1; 8 quarantined |
 
+[中文实验结果与模型配置对齐](docs/EXPERIMENT_RESULTS_SUMMARY.md) ·
 [Generated overview](results/summary_overview.md) ·
 [Machine-readable index](results/experiments_index.json) ·
 [Task protocols](configs/protocols/tb21_tracks.json) ·
