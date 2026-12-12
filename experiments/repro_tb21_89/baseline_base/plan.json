@@ -1,0 +1,10 @@
+{
+  "arm": "baseline",
+  "exp_id": "baseline_base",
+  "model": "openai/gpt-6.2-sol",
+  "protocol_id": "baseline_recovery89",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "89题基线组装 base",
+  "track": "repro_tb21_89"
+}

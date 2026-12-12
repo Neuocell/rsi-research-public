@@ -1,0 +1,10 @@
+{
+  "arm": "feasibility",
+  "exp_id": "exp4_critic_and_meta",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "exp4_critic_and_meta",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "组件可行性 exp4_critic_and_meta",
+  "track": "pilot_feasibility"
+}

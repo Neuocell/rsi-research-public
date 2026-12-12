@@ -1,0 +1,40 @@
+{
+  "baseline_id": "rrsi_clean_eval_v2_20261208",
+  "frozen_at": "2026-12-08",
+  "remote_host": "remote-runner",
+  "remote_repo": "<REMOTE_WORKSPACE>/rrsi",
+  "evaluator_git_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "evaluator_fixes_included": [
+    "Treat verifier-crash RewardFileNotFoundError as infra_failure unless agent held /var/lib/dpkg/lock-frontend",
+    "Skip infra_failure trial directories before k-slicing so repaired trials are never shadowed by failed dirs",
+    "Verified 25/25 unit tests pass in <REMOTE_WORKSPACE>/rrsi/tests"
+  ],
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "host_storage_post_cleanup": {
+    "var_avail_gib": 125,
+    "var_used_pct": 56,
+    "reclaimed_gib": 112,
+    "preserved_external_dirs": [
+      "/var/tmp/opsd_qwen3_4b_paper_main_seed42_capacity"
+    ]
+  },
+  "provider_policy": {
+    "primary": "provider_a (https://api.provider-a.example/v1)",
+    "fallback_1": "provider_c (https://api.provider-c.example/v1)",
+    "degraded_disabled": "provider_b (https://api.provider-b.example/v1)",
+    "target_concurrency": 8,
+    "concurrency_guard": "Run 8-task heavy canary first; keep dynamic cap min(8, max(2, 28 - active_bridge_networks))"
+  },
+  "benchmark_protocols": {
+    "evolve_source": "configs/protocols/tb21_tracks.json -> scaled_49evolve_32ood.evolve_tasks (49 tasks, k=2)",
+    "ood_layer1_indist": "configs/protocols/tb21_tracks.json -> scaled_49evolve_32ood.ood_tasks (32 tasks, k=1)",
+    "ood_layer2_crossgen_fast": "configs/protocols/tb41_ood_protocol.json -> eval_core_stratified_30 (30 tasks, k=1)",
+    "ood_layer2_crossgen_full": "configs/protocols/tb41_ood_protocol.json -> eval_full_cpu_clean_57 (57 tasks, k=1)"
+  },
+  "model_matrix": {
+    "primary_self_evolve": "openai/gpt-6-sol",
+    "high_headroom_tier": "openai/gpt-5.6-sol",
+    "frontier_transfer_tier": "openai/gpt-6.2-sol",
+    "note_62_prefix_tokens": "provider_a gpt-6.2-sol/astra report ~5.4k cached system prefix tokens; compare C within same model family."
+  }
+}

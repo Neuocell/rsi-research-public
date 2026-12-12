@@ -1,0 +1,933 @@
+{
+  "baseline": {
+    "C": 294471.6923076923,
+    "S": 0.8125,
+    "commit": "9673542",
+    "extra": {
+      "n_trials": 16,
+      "pass_rate": 0.8125,
+      "total_passes": 13
+    },
+    "job": "base",
+    "k": 2,
+    "missing": 1,
+    "n_expected": 16,
+    "pass_count": 13,
+    "positive_token_count_trials": 13,
+    "recomputed_C": 294471.6923076923,
+    "recomputed_S": 0.8125,
+    "recorded_policy_tokens_sum": 3828132,
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "total_trials": 16
+  },
+  "best": {
+    "C": 363278.93333333335,
+    "S": 0.9375,
+    "commit": "3bd7d6e",
+    "extra": {
+      "n_trials": 16,
+      "pass_rate": 0.9375,
+      "total_passes": 15
+    },
+    "job": "r0B",
+    "k": 2,
+    "missing": 1,
+    "n_expected": 16,
+    "pass_count": 15,
+    "positive_token_count_trials": 15,
+    "recomputed_C": 363278.93333333335,
+    "recomputed_S": 0.9375,
+    "recorded_policy_tokens_sum": 5449184,
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "total_trials": 16
+  },
+  "best_commit": "3bd7d6e",
+  "calibration": null,
+  "duration_sec": null,
+  "exp_id": "ab_vanilla",
+  "harness_base_commit": "9673542",
+  "job_paths": [
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r0A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r0A",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r1B",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r0B",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r1A",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r1B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r1A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/r0B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs/base"
+  ],
+  "k": 2,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_c",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding",
+  "repo_git_commit": "64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": 72,
+  "rounds": [
+    {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "accepted": true,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "62d4eb9",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 242484.2142857143,
+            "S": 0.875,
+            "extra": {
+              "n_trials": 16,
+              "pass_rate": 0.875,
+              "total_passes": 14
+            },
+            "job": "r0A",
+            "k": 2,
+            "missing": 1,
+            "n_expected": 16,
+            "positive_token_count_trials": 14,
+            "recomputed_C": 242484.2142857143,
+            "recomputed_S": 0.875,
+            "recorded_policy_tokens_sum": 3394779,
+            "task_count": 8,
+            "task_ids": [
+              "nginx-request-logging",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "compile-compcert",
+              "schemelike-metacircular-eval",
+              "fix-git",
+              "regex-log",
+              "sparql-university"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 242484.2,
+              "S": 0.875,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": -0.176545,
+              "delta_S": 0.0625,
+              "detail": "admissible: gain +0.0625 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = +2.6482 > 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Prompting the policy to compare source requirements with available dependency versions before a long installation or build should reduce late incompatibility discoveries and leave more time to produce the deliverable.",
+              "outcome": "LOST",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "dependency_compatibility_discovered_late",
+              "ts": "2026-12-02 12:01:43",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "LOST"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": true,
+          "commit": "3bd7d6e",
+          "components": [
+            "control_flow",
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 363278.93333333335,
+            "S": 0.9375,
+            "extra": {
+              "n_trials": 16,
+              "pass_rate": 0.9375,
+              "total_passes": 15
+            },
+            "job": "r0B",
+            "k": 2,
+            "missing": 1,
+            "n_expected": 16,
+            "positive_token_count_trials": 15,
+            "recomputed_C": 363278.93333333335,
+            "recomputed_S": 0.9375,
+            "recorded_policy_tokens_sum": 5449184,
+            "task_count": 8,
+            "task_ids": [
+              "nginx-request-logging",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "compile-compcert",
+              "schemelike-metacircular-eval",
+              "fix-git",
+              "regex-log",
+              "sparql-university"
+            ]
+          },
+          "history_row_count": 2,
+          "history_rows": [
+            {
+              "C": 363278.9,
+              "S": 0.9375,
+              "accepted": true,
+              "bundle": 2,
+              "component": "prompt",
+              "delta_C": 0.233663,
+              "delta_S": 0.125,
+              "detail": "admissible: gain +0.1250 > delta 0.0625; cost change +0.234 <= budget 5.662 (beta0 0.1 + beta1 44.5 * dS)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "A brief compatibility preflight before a long source build should expose unsupported tool versions and mismatched companion libraries early enough to avoid rebuilding under the deadline.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "dependency_compatibility_discovered_late",
+              "ts": "2026-12-02 12:01:43",
+              "variant": "B"
+            },
+            {
+              "C": 363278.9,
+              "S": 0.9375,
+              "accepted": true,
+              "bundle": 2,
+              "component": "control_flow",
+              "delta_C": 0.233663,
+              "delta_S": 0.125,
+              "detail": "admissible: gain +0.1250 > delta 0.0625; cost change +0.234 <= budget 5.662 (beta0 0.1 + beta1 44.5 * dS)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/B/diff.patch",
+              "edit_id": "C2",
+              "hypothesis": "Starting incremental output after the last matched previous capture should stop old terminal history from being replayed on every poll, reducing context and token cost during long commands.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "repeated_terminal_history_during_long_build_polling",
+              "ts": "2026-12-02 12:01:43",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "ACCEPTED"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "3bd7d6e",
+      "components": [
+        "control_flow",
+        "prompt"
+      ],
+      "duration_sec": null,
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.9375,
+        "total_passes": 15
+      },
+      "job": "r0B",
+      "k": 2,
+      "missing": 1,
+      "n_expected": 16,
+      "pass_count": 15,
+      "positive_token_count_trials": 15,
+      "recomputed_C": 363278.93333333335,
+      "recomputed_S": 0.9375,
+      "recorded_policy_tokens_sum": 5449184,
+      "rollouts": null,
+      "round": 0,
+      "t": 1,
+      "task_count": 8,
+      "task_ids": [
+        "nginx-request-logging",
+        "pytorch-model-cli",
+        "configure-git-webserver",
+        "compile-compcert",
+        "schemelike-metacircular-eval",
+        "fix-git",
+        "regex-log",
+        "sparql-university"
+      ],
+      "total_trials": 16
+    },
+    {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "accepted": false,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "d9c23e9",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 367879.4,
+            "S": 0.9375,
+            "extra": {
+              "n_trials": 16,
+              "pass_rate": 0.9375,
+              "total_passes": 15
+            },
+            "job": "r1A",
+            "k": 2,
+            "missing": 1,
+            "n_expected": 16,
+            "positive_token_count_trials": 15,
+            "recomputed_C": 367879.4,
+            "recomputed_S": 0.9375,
+            "recorded_policy_tokens_sum": 5518191,
+            "task_count": 8,
+            "task_ids": [
+              "nginx-request-logging",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "compile-compcert",
+              "schemelike-metacircular-eval",
+              "fix-git",
+              "regex-log",
+              "sparql-university"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 367879.4,
+              "S": 0.9375,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 0.012664,
+              "delta_S": 0.0,
+              "detail": "cost rule failed: gain +0.0000 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.1900 <= 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r1/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When a poll produces no new terminal output, replacing an identical repeated screen with a short status message reduces context and token use without hiding changes.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "repeated_terminal_history_during_long_build_polling",
+              "ts": "2026-12-02 13:52:39",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": "35f082c",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 338032.0,
+            "S": 0.8125,
+            "extra": {
+              "n_trials": 16,
+              "pass_rate": 0.8125,
+              "total_passes": 13
+            },
+            "job": "r1B",
+            "k": 2,
+            "missing": 2,
+            "n_expected": 16,
+            "positive_token_count_trials": 14,
+            "recomputed_C": 338032.0,
+            "recomputed_S": 0.8125,
+            "recorded_policy_tokens_sum": 4732448,
+            "task_count": 8,
+            "task_ids": [
+              "nginx-request-logging",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "compile-compcert",
+              "schemelike-metacircular-eval",
+              "fix-git",
+              "regex-log",
+              "sparql-university"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 338032.0,
+              "S": 0.8125,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": -0.069497,
+              "delta_S": -0.125,
+              "detail": "below noise-adjusted floor: S' 0.8125 < S* 0.9375 - delta 0.0625",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r1/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When a full tmux capture is identical to the previous capture, returning a short unchanged-state observation should reduce repeated context and policy token use during long commands without hiding new output.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "repeated_terminal_history_during_long_build_polling",
+              "ts": "2026-12-02 13:52:39",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "3bd7d6e",
+      "components": [
+        "prompt"
+      ],
+      "duration_sec": null,
+      "job": "r0B",
+      "pass_count": 15,
+      "rollouts": null,
+      "round": 1,
+      "t": 2,
+      "total_trials": 16
+    }
+  ],
+  "schema_version": 1,
+  "search_summary": {
+    "arm": "Vanilla RRSI",
+    "base_C": 294471.7,
+    "base_S": 0.8125,
+    "delta_C_pct": 23.37,
+    "delta_S": 0.125,
+    "distinct_components": [
+      "control_flow",
+      "prompt"
+    ],
+    "eval_rollouts": 64,
+    "final_C": 363278.9,
+    "final_S": 0.9375,
+    "proposals_accepted": 1,
+    "proposals_drafted": 4,
+    "smoke_rollouts": 8,
+    "total_rollouts": 72,
+    "trajectory": [
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 363278.93333333335,
+        "S": 0.9375,
+        "commit": "3bd7d6e",
+        "job": "r0B",
+        "t": 1
+      },
+      {
+        "C": 363278.93333333335,
+        "S": 0.9375,
+        "commit": "3bd7d6e",
+        "job": "r0B",
+        "t": 2
+      }
+    ],
+    "wall_s": 0.0
+  },
+  "source_normalized_run": {
+    "adjudicated_rounds": 2,
+    "baseline": {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.8125,
+        "total_passes": 13
+      },
+      "job": "base",
+      "k": 2,
+      "missing": 1,
+      "n_expected": 16,
+      "positive_token_count_trials": 13,
+      "recomputed_C": 294471.6923076923,
+      "recomputed_S": 0.8125,
+      "recorded_policy_tokens_sum": 3828132,
+      "task_count": 8,
+      "task_ids": [
+        "nginx-request-logging",
+        "pytorch-model-cli",
+        "configure-git-webserver",
+        "compile-compcert",
+        "schemelike-metacircular-eval",
+        "fix-git",
+        "regex-log",
+        "sparql-university"
+      ]
+    },
+    "calibration": null,
+    "history_row_count": 6,
+    "incumbent": {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "commit": "3bd7d6e",
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.9375,
+        "total_passes": 15
+      },
+      "harness_tree": "a1cf66018beb",
+      "job": "r0B",
+      "t": 1,
+      "variant": "B"
+    },
+    "incumbent_evaluation": {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.9375,
+        "total_passes": 15
+      },
+      "job": "r0B",
+      "k": 2,
+      "missing": 1,
+      "n_expected": 16,
+      "positive_token_count_trials": 15,
+      "recomputed_C": 363278.93333333335,
+      "recomputed_S": 0.9375,
+      "recorded_policy_tokens_sum": 5449184,
+      "task_count": 8,
+      "task_ids": [
+        "nginx-request-logging",
+        "pytorch-model-cli",
+        "configure-git-webserver",
+        "compile-compcert",
+        "schemelike-metacircular-eval",
+        "fix-git",
+        "regex-log",
+        "sparql-university"
+      ]
+    },
+    "k": 2,
+    "meta_model_override_evidence": "openai/gpt-6-sol in runner scripts and frontier config",
+    "meta_models_saved_config": {
+      "analyst_model": "openai/gpt-6-sol",
+      "critic_model": "openai/gpt-6-sol",
+      "proposer_model": "openai/gpt-6-sol"
+    },
+    "path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding",
+    "planned_rounds": 2,
+    "policy_models_observed_in_job_configs": [
+      "openai/gpt-6-sol"
+    ],
+    "rounds": [
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "62d4eb9",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 242484.2142857143,
+              "S": 0.875,
+              "extra": {
+                "n_trials": 16,
+                "pass_rate": 0.875,
+                "total_passes": 14
+              },
+              "job": "r0A",
+              "k": 2,
+              "missing": 1,
+              "n_expected": 16,
+              "positive_token_count_trials": 14,
+              "recomputed_C": 242484.2142857143,
+              "recomputed_S": 0.875,
+              "recorded_policy_tokens_sum": 3394779,
+              "task_count": 8,
+              "task_ids": [
+                "nginx-request-logging",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "compile-compcert",
+                "schemelike-metacircular-eval",
+                "fix-git",
+                "regex-log",
+                "sparql-university"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 242484.2,
+                "S": 0.875,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": -0.176545,
+                "delta_S": 0.0625,
+                "detail": "admissible: gain +0.0625 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = +2.6482 > 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Prompting the policy to compare source requirements with available dependency versions before a long installation or build should reduce late incompatibility discoveries and leave more time to produce the deliverable.",
+                "outcome": "LOST",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "dependency_compatibility_discovered_late",
+                "ts": "2026-12-02 12:01:43",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "LOST"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": true,
+            "commit": "3bd7d6e",
+            "components": [
+              "control_flow",
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 363278.93333333335,
+              "S": 0.9375,
+              "extra": {
+                "n_trials": 16,
+                "pass_rate": 0.9375,
+                "total_passes": 15
+              },
+              "job": "r0B",
+              "k": 2,
+              "missing": 1,
+              "n_expected": 16,
+              "positive_token_count_trials": 15,
+              "recomputed_C": 363278.93333333335,
+              "recomputed_S": 0.9375,
+              "recorded_policy_tokens_sum": 5449184,
+              "task_count": 8,
+              "task_ids": [
+                "nginx-request-logging",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "compile-compcert",
+                "schemelike-metacircular-eval",
+                "fix-git",
+                "regex-log",
+                "sparql-university"
+              ]
+            },
+            "history_row_count": 2,
+            "history_rows": [
+              {
+                "C": 363278.9,
+                "S": 0.9375,
+                "accepted": true,
+                "bundle": 2,
+                "component": "prompt",
+                "delta_C": 0.233663,
+                "delta_S": 0.125,
+                "detail": "admissible: gain +0.1250 > delta 0.0625; cost change +0.234 <= budget 5.662 (beta0 0.1 + beta1 44.5 * dS)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "A brief compatibility preflight before a long source build should expose unsupported tool versions and mismatched companion libraries early enough to avoid rebuilding under the deadline.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "dependency_compatibility_discovered_late",
+                "ts": "2026-12-02 12:01:43",
+                "variant": "B"
+              },
+              {
+                "C": 363278.9,
+                "S": 0.9375,
+                "accepted": true,
+                "bundle": 2,
+                "component": "control_flow",
+                "delta_C": 0.233663,
+                "delta_S": 0.125,
+                "detail": "admissible: gain +0.1250 > delta 0.0625; cost change +0.234 <= budget 5.662 (beta0 0.1 + beta1 44.5 * dS)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r0/B/diff.patch",
+                "edit_id": "C2",
+                "hypothesis": "Starting incremental output after the last matched previous capture should stop old terminal history from being replayed on every poll, reducing context and token cost during long commands.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "repeated_terminal_history_during_long_build_polling",
+                "ts": "2026-12-02 12:01:43",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "ACCEPTED"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 363278.93333333335,
+          "S": 0.9375,
+          "commit": "3bd7d6e",
+          "job": "r0B",
+          "t": 1
+        },
+        "round": 0
+      },
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "d9c23e9",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 367879.4,
+              "S": 0.9375,
+              "extra": {
+                "n_trials": 16,
+                "pass_rate": 0.9375,
+                "total_passes": 15
+              },
+              "job": "r1A",
+              "k": 2,
+              "missing": 1,
+              "n_expected": 16,
+              "positive_token_count_trials": 15,
+              "recomputed_C": 367879.4,
+              "recomputed_S": 0.9375,
+              "recorded_policy_tokens_sum": 5518191,
+              "task_count": 8,
+              "task_ids": [
+                "nginx-request-logging",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "compile-compcert",
+                "schemelike-metacircular-eval",
+                "fix-git",
+                "regex-log",
+                "sparql-university"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 367879.4,
+                "S": 0.9375,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 0.012664,
+                "delta_S": 0.0,
+                "detail": "cost rule failed: gain +0.0000 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.1900 <= 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r1/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When a poll produces no new terminal output, replacing an identical repeated screen with a short status message reduces context and token use without hiding changes.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "repeated_terminal_history_during_long_build_polling",
+                "ts": "2026-12-02 13:52:39",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": "35f082c",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 338032.0,
+              "S": 0.8125,
+              "extra": {
+                "n_trials": 16,
+                "pass_rate": 0.8125,
+                "total_passes": 13
+              },
+              "job": "r1B",
+              "k": 2,
+              "missing": 2,
+              "n_expected": 16,
+              "positive_token_count_trials": 14,
+              "recomputed_C": 338032.0,
+              "recomputed_S": 0.8125,
+              "recorded_policy_tokens_sum": 4732448,
+              "task_count": 8,
+              "task_ids": [
+                "nginx-request-logging",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "compile-compcert",
+                "schemelike-metacircular-eval",
+                "fix-git",
+                "regex-log",
+                "sparql-university"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 338032.0,
+                "S": 0.8125,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": -0.069497,
+                "delta_S": -0.125,
+                "detail": "below noise-adjusted floor: S' 0.8125 < S* 0.9375 - delta 0.0625",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/r1/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When a full tmux capture is identical to the previous capture, returning a short unchanged-state observation should reduce repeated context and policy token use during long commands without hiding new output.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "repeated_terminal_history_during_long_build_polling",
+                "ts": "2026-12-02 13:52:39",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 363278.93333333335,
+          "S": 0.9375,
+          "commit": "3bd7d6e",
+          "job": "r0B",
+          "t": 2
+        },
+        "round": 1
+      }
+    ],
+    "status": "completed_recorded_rounds",
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "trajectory": [
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 363278.93333333335,
+        "S": 0.9375,
+        "commit": "3bd7d6e",
+        "job": "r0B",
+        "t": 1
+      },
+      {
+        "C": 363278.93333333335,
+        "S": 0.9375,
+        "commit": "3bd7d6e",
+        "job": "r0B",
+        "t": 2
+      }
+    ],
+    "unique_candidates_accepted": 1,
+    "unique_candidates_adjudicated": 4
+  },
+  "status": "completed_recorded_rounds",
+  "task_count": 8,
+  "track": "ab_cmp_8task_v20",
+  "trajectory": [
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "commit": "9673542",
+      "job": "base",
+      "t": 0
+    },
+    {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "commit": "3bd7d6e",
+      "job": "r0B",
+      "t": 1
+    },
+    {
+      "C": 363278.93333333335,
+      "S": 0.9375,
+      "commit": "3bd7d6e",
+      "job": "r0B",
+      "t": 2
+    }
+  ],
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

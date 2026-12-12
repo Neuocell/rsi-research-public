@@ -1,0 +1,10 @@
+{
+  "arm": "Vanilla RRSI",
+  "exp_id": "formal_vanilla",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "formal_evolve20",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "Vanilla RRSI / formal_vanilla",
+  "track": "formal_16task_v21_v22"
+}

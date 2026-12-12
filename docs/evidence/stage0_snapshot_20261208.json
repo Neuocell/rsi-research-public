@@ -1,0 +1,160 @@
+{
+  "started_at_utc": "2026-12-08T14:04:04Z",
+  "evaluator_commit": "699dd65",
+  "harness_base_commit": "25ef34c",
+  "model": "openai/gpt-6-sol",
+  "provider": "https://api.provider-a.example/v1",
+  "var_free_start_gib": 122.59,
+  "stages": {
+    "0A_canary_n8": {
+      "job_name": "canary_n8",
+      "n_tasks": 8,
+      "passes": 5,
+      "S": 0.625,
+      "missing": 0,
+      "missing_tasks": [],
+      "mean_C": 549685.0,
+      "token_n": 7,
+      "infra_errors": [],
+      "per_task": {
+        "caffe-cifar-10": {
+          "reward": 1.0,
+          "tokens": 2403571,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "caffe-cifar-10__rSgcf3m",
+          "missing": false
+        },
+        "adaptive-rejection-sampler": {
+          "reward": 1.0,
+          "tokens": null,
+          "exc_type": "AgentTimeoutError",
+          "exc_msg": "Agent execution timed out after 900.0 seconds",
+          "trial_dir": "adaptive-rejection-sampler__Y3LTpar",
+          "missing": false
+        },
+        "build-pmars": {
+          "reward": 0.0,
+          "tokens": 423102,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "build-pmars__5nQ5mEL",
+          "missing": false
+        },
+        "build-cython-ext": {
+          "reward": 0.0,
+          "tokens": 502010,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "build-cython-ext__R2d7aRB",
+          "missing": false
+        },
+        "build-pov-ray": {
+          "reward": 0.0,
+          "tokens": 408164,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "build-pov-ray__zcs3XPv",
+          "missing": false
+        },
+        "cobol-modernization": {
+          "reward": 1.0,
+          "tokens": 58782,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "cobol-modernization__FdLuqdi",
+          "missing": false
+        },
+        "extract-elf": {
+          "reward": 1.0,
+          "tokens": 39162,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "extract-elf__zPiLnkJ",
+          "missing": false
+        },
+        "regex-log": {
+          "reward": 1.0,
+          "tokens": 13004,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "regex-log__NjXJDt8",
+          "missing": false
+        }
+      },
+      "rc": 0,
+      "wall_s": 3038.4,
+      "effective_n": 8,
+      "var_free_after_gib": 122.56
+    },
+    "0B_tb41_smoke2": {
+      "job_name": "tb41_smoke2",
+      "n_tasks": 2,
+      "passes": 0,
+      "S": 0.0,
+      "missing": 0,
+      "missing_tasks": [],
+      "mean_C": 367245.0,
+      "token_n": 2,
+      "infra_errors": [],
+      "per_task": {
+        "react-lead-form": {
+          "reward": 0.0,
+          "tokens": 455122,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "react-lead-form__ewiKEqF",
+          "missing": false
+        },
+        "vf2-speedup-networkx": {
+          "reward": 0.0,
+          "tokens": 279368,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "vf2-speedup-networkx__2ouaN49",
+          "missing": false
+        }
+      },
+      "rc": 0,
+      "wall_s": 1244.6,
+      "effective_n": 2,
+      "var_free_after_gib": 116.95
+    },
+    "0C1_tb21_repair2": {
+      "job_name": "tb21_base_repair2",
+      "n_tasks": 2,
+      "passes": 2,
+      "S": 1.0,
+      "missing": 0,
+      "missing_tasks": [],
+      "mean_C": 57118.0,
+      "token_n": 2,
+      "infra_errors": [],
+      "per_task": {
+        "bn-fit-modify": {
+          "reward": 1.0,
+          "tokens": 47644,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "bn-fit-modify__b3vPvfr",
+          "missing": false
+        },
+        "winning-avg-corewars": {
+          "reward": 1.0,
+          "tokens": 66592,
+          "exc_type": null,
+          "exc_msg": "",
+          "trial_dir": "winning-avg-corewars__TJChC3k",
+          "missing": false
+        }
+      },
+      "rc": 0,
+      "wall_s": 181.4,
+      "effective_n": 2,
+      "var_free_after_gib": 116.89
+    }
+  },
+  "updated_at_utc": "2026-12-08T15:18:28Z",
+  "var_free_gib": 116.89,
+  "current_stage": "0C2_tb41_base_core30"
+}

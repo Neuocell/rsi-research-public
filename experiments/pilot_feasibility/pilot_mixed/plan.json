@@ -1,0 +1,10 @@
+{
+  "arm": "Vanilla RRSI",
+  "exp_id": "pilot_mixed",
+  "model": "openai/gpt-6.2-sol",
+  "protocol_id": "pilot_4task",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "Vanilla RRSI / pilot_mixed",
+  "track": "pilot_feasibility"
+}

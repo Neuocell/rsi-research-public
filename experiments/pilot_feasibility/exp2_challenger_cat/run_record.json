@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best_commit": null,
+  "duration_sec": null,
+  "exp_id": "exp2_challenger_cat",
+  "harness_base_commit": null,
+  "k": null,
+  "metrics": {
+    "by_harness": {
+      "H_base": {
+        "C": 16339.666666666666,
+        "S": 1.0,
+        "passes": 3,
+        "total": 3,
+        "wall_s": 54.25
+      },
+      "H_over_eager": {
+        "C": 23020.333333333332,
+        "S": 1.0,
+        "passes": 3,
+        "total": 3,
+        "wall_s": 96.22
+      },
+      "H_r0r1_evolved": {
+        "C": 18728.666666666668,
+        "S": 1.0,
+        "passes": 3,
+        "total": 3,
+        "wall_s": 77.16999999999999
+      }
+    },
+    "passes": 9,
+    "qc_pass": 3,
+    "task_count": 3,
+    "trial_count": 9
+  },
+  "model": "openai/gpt-6-sol",
+  "model_evidence": "docs/archive/rrsi_v2_feasibility_report.md; JSON artifacts do not record model",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_c",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp2_challenger_cat.json",
+  "repo_git_commit": null,
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": null,
+  "rounds": [],
+  "schema_version": 1,
+  "status": "completed_feasibility",
+  "task_count": 3,
+  "track": "pilot_feasibility",
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

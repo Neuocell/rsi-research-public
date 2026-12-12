@@ -1,0 +1,157 @@
+{
+  "audit_source": "Operator-supplied audited results; local registration only; no remote re-audit",
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": 282575.6,
+    "S": 0.84375,
+    "missing": 0,
+    "pass_count": 27,
+    "token_n": 32,
+    "total_trials": 32
+  },
+  "best_commit": null,
+  "churn_vs_historical_cleanbase": {
+    "cleanbase_union_prism_pass_count": 29,
+    "gains": [
+      "build-cython-ext",
+      "chess-best-move",
+      "largest-eigenval",
+      "mcmc-sampling-stan",
+      "polyglot-rust-c",
+      "protein-assembly"
+    ],
+    "losses_missing": [],
+    "losses_valid": [
+      "mteb-retrieve",
+      "qemu-startup"
+    ],
+    "oracle_v22_union_vanilla_pass_count": 27,
+    "pass_count": 23,
+    "ratio": 0.3333333333333333,
+    "total_trials": 32,
+    "v22_ratio": 0.8333333333333334,
+    "vanilla_ratio": 0.75
+  },
+  "comparability": [
+    "Route A uses provider_a, n=4, persistent USTC mirrors; historical CleanBase/Vanilla/v2.2 used provider_c, n=4, without persistent domestic mirrors",
+    "TB2.1-32 was inspected during development; disjoint from Evolve but not untouched held-out evidence",
+    "Historical comparisons are descriptive, not isolated causal Prism effects; no matched baseline populated in main metric",
+    "Zero evolution rollouts excludes evaluation, development, retry and other costs"
+  ],
+  "duration_approx_min": 58,
+  "duration_sec": null,
+  "environment": {
+    "mirror": "https://mirrors.ustc.edu.cn/pypi/simple",
+    "persistent_mirrors": [
+      "apt",
+      "pip",
+      "uv"
+    ],
+    "verifier_env": {
+      "UV_DEFAULT_INDEX": "https://mirrors.ustc.edu.cn/pypi/simple"
+    }
+  },
+  "errs": {},
+  "evaluator_commit": "699dd65",
+  "exp_id": "routea_prism_v1_envmatched_n4",
+  "failed_tasks": [
+    "make-doom-for-mips",
+    "mteb-leaderboard",
+    "mteb-retrieve",
+    "qemu-startup",
+    "train-fasttext"
+  ],
+  "harness_base_commit": "25ef34c",
+  "harness_dirty": true,
+  "harness_dirty_reason": "Prism-v1 conditional harness plus symmetric persistent USTC apt/pip/uv mirrors",
+  "jobs": [
+    "tb21_32"
+  ],
+  "k": 1,
+  "model": "openai/gpt-6-sol",
+  "n": 4,
+  "ood_eval": {
+    "baseline": {
+      "C": null,
+      "S": null,
+      "pass_count": null,
+      "total_trials": null
+    },
+    "benchmark": "TB2.1-32 disjoint OOD; development-exposed",
+    "best": {
+      "C": 282575.6,
+      "S": 0.84375,
+      "missing": 0,
+      "pass_count": 27,
+      "token_n": 32,
+      "total_trials": 32
+    },
+    "k": 1,
+    "status": "completed",
+    "task_count": 32
+  },
+  "origin": "native",
+  "protocol_id": "routea_prism_v1_envmatched_n4_v1",
+  "provenance_note": "repo_git_commit is release commit; worktree/evaluator commit is separate; dirty harness overlay recorded explicitly",
+  "provider": "provider_a",
+  "proxy_env_var_count": 0,
+  "release_commit": "fb8c75f",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_routea_v3/prism_v1",
+  "repair_n": 2,
+  "repo_git_commit": "fb8c75f",
+  "rollouts": 0,
+  "rounds": [],
+  "schema_version": 1,
+  "status": "completed_tb21_32_tb41_skipped_by_operator",
+  "step_latency": {
+    "CMD_WAIT": {
+      "historical_mean_sec": 13.7,
+      "historical_p90_sec": 60.0,
+      "mean_sec": 9.3,
+      "p90_sec": 30.1
+    },
+    "NET_LLM_OVERHEAD": {
+      "historical_mean_sec": 21.2,
+      "historical_p90_sec": 46.7,
+      "mean_sec": 9.0,
+      "p50_sec": 6.5,
+      "p90_sec": 12.9
+    },
+    "steps": 495
+  },
+  "task_count": 32,
+  "tb41_skip": {
+    "mechanism": "exclusive-create sentinel after tb21_32 completed and status.json saved",
+    "metrics": null,
+    "option": 1,
+    "reason": "Conserve approximately 2.5h / 40M+ tokens and pivot to TB2.1 Prism-v2 evolution",
+    "savings_are_estimated": true,
+    "sentinel": "<REMOTE_WORKSPACE>/rrsi/runs_routea_v3/prism_v1/tb41_core30.log",
+    "status": "skipped_by_operator"
+  },
+  "telemetry": {
+    "contract": 86,
+    "events": 958,
+    "soft_stall_false_positives": 0,
+    "trunc3065": 13,
+    "trunc3065_pct": 1.36
+  },
+  "timeout_count": 0,
+  "token_policy": "C averages positive valid result.json token records including cached input; not dollars or total search/retry cost",
+  "token_statistics": {
+    "historical_cleanbase_all32_trajectory_mean_approx": 494000,
+    "median": 145183.0,
+    "p90": 706441,
+    "paired_median_dC_pct_vs_cleanbase": -1.64,
+    "paired_n": 28,
+    "reported_mean_drop_pct": 42.8
+  },
+  "track": "pilot_feasibility",
+  "worktree_commit": "699dd65"
+}

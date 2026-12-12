@@ -1,0 +1,25 @@
+{
+  "arm": "prism_stage0_replay",
+  "exp_id": "stage1a_counterfactual_io_replay",
+  "model": "offline_deterministic",
+  "protocol_id": "stage1a_offline_io_replay_v1",
+  "schema_version": 1,
+  "title": "Stage 1-A: Zero-container deterministic counterfactual I/O replay (Prism-RSI Stage 0 PoC)",
+  "track": "pilot_feasibility",
+  "task_count": 81,
+  "k": 1,
+  "rounds_planned": 0,
+  "provider": "none (0 API calls, 0 Docker containers)",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "evaluator_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "question": "Can a <5s zero-container deterministic counterfactual I/O replay over saved TB2.1 (49 Evolve + 32 OOD) logs distinguish valid general I/O patches (r2A c92c6d6) from buggy drafts (r2A_a0 30/30) and noisy fallbacks (v2.2 r0D b308684), and quantify Prism-RSI conditional activation?",
+  "hypothesis": "Deterministic replay across all historical terminal outputs runs in <5s, catches 100% of budget-shrinking truncation bugs (30/30), quantifies spurious-match failures in rfind(anchor) (r0D) vs prefix-only (r2A), and confirms Prism conditional I/O achieves zero overhead on short tasks while preserving tail diagnostics on long-log tasks.",
+  "candidates_compared": [
+    "base_25ef34c (50/50 truncation + original tmux diff)",
+    "r2A_buggy_a0 (30/30 buggy truncation)",
+    "r2A_final_c92c6d6 (prefix-only tmux diff + 30/65 truncation)",
+    "v22_r0D_b308684 (rfind-anchor tmux diff)",
+    "prism_conditional_io (prefix-only trunk + conditional 30/65 tail-diagnostic guard + runaway token monitor)"
+  ],
+  "stop_criteria": "Pass if replay runtime <10s, unit tests pass, buggy 30/30 is unambiguously rejected, and r2A vs r0D vs Prism tradeoffs are quantified on real 49 Evolve + 32 OOD logs."
+}

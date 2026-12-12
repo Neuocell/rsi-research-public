@@ -1,0 +1,1505 @@
+{
+  "baseline": {
+    "C": 138266.12903225806,
+    "S": 0.5,
+    "commit": "0dc979e",
+    "extra": {
+      "n_trials": 40,
+      "pass_rate": 0.5,
+      "total_passes": 20
+    },
+    "job": "base",
+    "k": 2,
+    "missing": 5,
+    "n_expected": 40,
+    "pass_count": 20,
+    "positive_token_count_trials": 31,
+    "recomputed_C": 138266.12903225806,
+    "recomputed_S": 0.5,
+    "recorded_policy_tokens_sum": 4286250,
+    "task_count": 20,
+    "task_ids": [
+      "raman-fitting",
+      "configure-git-webserver",
+      "filter-js-from-html",
+      "extract-elf",
+      "sanitize-git-repo",
+      "video-processing",
+      "install-windows-3.11",
+      "dna-assembly",
+      "dna-insert",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "nginx-request-logging",
+      "portfolio-optimization",
+      "fix-code-vulnerability",
+      "log-summary-date-ranges",
+      "fix-git",
+      "regex-log",
+      "db-wal-recovery",
+      "kv-store-grpc"
+    ],
+    "total_trials": 40
+  },
+  "best": {
+    "C": 286310.8918918919,
+    "S": 0.55,
+    "commit": "8510342",
+    "extra": {
+      "n_trials": 40,
+      "pass_rate": 0.55,
+      "total_passes": 22
+    },
+    "job": "r2A",
+    "k": 2,
+    "missing": 2,
+    "n_expected": 40,
+    "pass_count": 22,
+    "positive_token_count_trials": 37,
+    "recomputed_C": 286310.8918918919,
+    "recomputed_S": 0.55,
+    "recorded_policy_tokens_sum": 10593503,
+    "task_count": 20,
+    "task_ids": [
+      "raman-fitting",
+      "configure-git-webserver",
+      "filter-js-from-html",
+      "extract-elf",
+      "sanitize-git-repo",
+      "video-processing",
+      "install-windows-3.11",
+      "dna-assembly",
+      "dna-insert",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "nginx-request-logging",
+      "portfolio-optimization",
+      "fix-code-vulnerability",
+      "log-summary-date-ranges",
+      "fix-git",
+      "regex-log",
+      "db-wal-recovery",
+      "kv-store-grpc"
+    ],
+    "total_trials": 40
+  },
+  "best_commit": "8510342",
+  "calibration": null,
+  "duration_sec": 34047.1,
+  "exp_id": "formal_vanilla",
+  "harness_base_commit": "0dc979e",
+  "job_paths": [
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r0A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r0A",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r1B",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r2A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r0B",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r1A",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r1B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r1A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r2A",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r2B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/r0B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs/base"
+  ],
+  "k": 2,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": {
+    "baseline": {
+      "C": 146388.8,
+      "S": 0.75,
+      "commit": "0dc979e",
+      "missing": 0,
+      "n_trials": 16,
+      "pass_count": 12,
+      "passes": 12,
+      "total_trials": 16
+    },
+    "best": {
+      "C": 155024.4,
+      "S": 0.75,
+      "commit": "8510342",
+      "missing": 0,
+      "n_trials": 16,
+      "pass_count": 12,
+      "passes": 12,
+      "total_trials": 16
+    },
+    "k": 1,
+    "protocol_id": "formal_ood16",
+    "reuse_baseline": false,
+    "status": "completed",
+    "task_count": 16
+  },
+  "origin": "imported",
+  "provider": "provider_c",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding",
+  "repo_git_commit": "64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": 212,
+  "rounds": [
+    {
+      "C": 138266.12903225806,
+      "S": 0.5,
+      "accepted": false,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "d3d1b33",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 342897.3157894737,
+            "S": 0.375,
+            "extra": {
+              "n_trials": 40,
+              "pass_rate": 0.375,
+              "total_passes": 15
+            },
+            "job": "r0A",
+            "k": 2,
+            "missing": 1,
+            "n_expected": 40,
+            "positive_token_count_trials": 38,
+            "recomputed_C": 342897.3157894737,
+            "recomputed_S": 0.375,
+            "recorded_policy_tokens_sum": 13030098,
+            "task_count": 20,
+            "task_ids": [
+              "raman-fitting",
+              "configure-git-webserver",
+              "filter-js-from-html",
+              "extract-elf",
+              "sanitize-git-repo",
+              "video-processing",
+              "install-windows-3.11",
+              "dna-assembly",
+              "dna-insert",
+              "query-optimize",
+              "gcode-to-text",
+              "build-pov-ray",
+              "nginx-request-logging",
+              "portfolio-optimization",
+              "fix-code-vulnerability",
+              "log-summary-date-ranges",
+              "fix-git",
+              "regex-log",
+              "db-wal-recovery",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 2,
+          "history_rows": [
+            {
+              "C": 342897.3,
+              "S": 0.375,
+              "accepted": false,
+              "bundle": 2,
+              "component": "prompt",
+              "delta_C": 1.479981,
+              "delta_S": -0.125,
+              "detail": "below noise-adjusted floor: S' 0.3750 < S* 0.5000 - delta 0.0500",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Explicitly requiring literal contract matching and checking the artifact through its intended consumer targets the observed habit of validating a self-consistent but renamed interface.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "dna-assembly",
+                "kv-store-grpc"
+              ],
+              "t": 0,
+              "targets_mode": "required_interface_contract_mismatch",
+              "ts": "2026-12-03 22:47:12",
+              "variant": "A"
+            },
+            {
+              "C": 342897.3,
+              "S": 0.375,
+              "accepted": false,
+              "bundle": 2,
+              "component": "prompt",
+              "delta_C": 1.479981,
+              "delta_S": -0.125,
+              "detail": "below noise-adjusted floor: S' 0.3750 < S* 0.5000 - delta 0.0500",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/A/diff.patch",
+              "edit_id": "C2",
+              "hypothesis": "Requiring one bounded value-level validation pass, including every supplied accessible example, targets completion after checking only output syntax or one example despite incorrect computed results.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "video-processing",
+                "raman-fitting"
+              ],
+              "t": 0,
+              "targets_mode": "quantitative_outputs_not_validated",
+              "ts": "2026-12-03 22:47:12",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": "dc005d8",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 470513.6216216216,
+            "S": 0.475,
+            "extra": {
+              "n_trials": 40,
+              "pass_rate": 0.475,
+              "total_passes": 19
+            },
+            "job": "r0B",
+            "k": 2,
+            "missing": 0,
+            "n_expected": 40,
+            "positive_token_count_trials": 37,
+            "recomputed_C": 470513.6216216216,
+            "recomputed_S": 0.475,
+            "recorded_policy_tokens_sum": 17409004,
+            "task_count": 20,
+            "task_ids": [
+              "raman-fitting",
+              "configure-git-webserver",
+              "filter-js-from-html",
+              "extract-elf",
+              "sanitize-git-repo",
+              "video-processing",
+              "install-windows-3.11",
+              "dna-assembly",
+              "dna-insert",
+              "query-optimize",
+              "gcode-to-text",
+              "build-pov-ray",
+              "nginx-request-logging",
+              "portfolio-optimization",
+              "fix-code-vulnerability",
+              "log-summary-date-ranges",
+              "fix-git",
+              "regex-log",
+              "db-wal-recovery",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 470513.6,
+              "S": 0.475,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 2.402956,
+              "delta_S": -0.025,
+              "detail": "cost rule failed: gain -0.0250 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -36.0443 <= 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "A concise, bounded instruction to preserve explicitly specified contracts and validate final artifacts against requirements should reduce failures where locally consistent checks conceal mismatches.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "dna-assembly",
+                "kv-store-grpc",
+                "video-processing",
+                "raman-fitting"
+              ],
+              "t": 0,
+              "targets_mode": "Required interface contract mismatch; shallow validation of computed or data-derived outputs.",
+              "ts": "2026-12-03 22:47:12",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "0dc979e",
+      "components": [
+        "prompt"
+      ],
+      "duration_sec": null,
+      "job": "base",
+      "pass_count": 20,
+      "rollouts": null,
+      "round": 0,
+      "t": 1,
+      "total_trials": 40
+    },
+    {
+      "C": 326958.7368421053,
+      "S": 0.6,
+      "accepted": true,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": true,
+          "commit": "5865011",
+          "components": [
+            "output_plumbing"
+          ],
+          "full_evaluation": {
+            "C": 326958.7368421053,
+            "S": 0.6,
+            "extra": {
+              "n_trials": 40,
+              "pass_rate": 0.6,
+              "total_passes": 24
+            },
+            "job": "r1A",
+            "k": 2,
+            "missing": 0,
+            "n_expected": 40,
+            "positive_token_count_trials": 38,
+            "recomputed_C": 326958.7368421053,
+            "recomputed_S": 0.6,
+            "recorded_policy_tokens_sum": 12424432,
+            "task_count": 20,
+            "task_ids": [
+              "raman-fitting",
+              "configure-git-webserver",
+              "filter-js-from-html",
+              "extract-elf",
+              "sanitize-git-repo",
+              "video-processing",
+              "install-windows-3.11",
+              "dna-assembly",
+              "dna-insert",
+              "query-optimize",
+              "gcode-to-text",
+              "build-pov-ray",
+              "nginx-request-logging",
+              "portfolio-optimization",
+              "fix-code-vulnerability",
+              "log-summary-date-ranges",
+              "fix-git",
+              "regex-log",
+              "db-wal-recovery",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 2,
+          "history_rows": [
+            {
+              "C": 326958.7,
+              "S": 0.6,
+              "accepted": true,
+              "bundle": 2,
+              "component": "output_plumbing",
+              "delta_C": 1.364706,
+              "delta_S": 0.1,
+              "detail": "admissible: gain +0.1000 > delta 0.0500; cost change +1.365 <= budget 4.550 (beta0 0.1 + beta1 44.5 * dS)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Setting noninteractive pagers for the tmux shell prevents repository inspection commands from trapping subsequent keystrokes in a pager, preserving turns for the actual repair.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "fix-git"
+              ],
+              "t": 1,
+              "targets_mode": "Pager interrupts a batched repository workflow before the change is applied.",
+              "ts": "2026-12-04 03:16:41",
+              "variant": "A"
+            },
+            {
+              "C": 326958.7,
+              "S": 0.6,
+              "accepted": true,
+              "bundle": 2,
+              "component": "output_plumbing",
+              "delta_C": 1.364706,
+              "delta_S": 0.1,
+              "detail": "admissible: gain +0.1000 > delta 0.0500; cost change +1.365 <= budget 4.550 (beta0 0.1 + beta1 44.5 * dS)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/A/diff.patch",
+              "edit_id": "C2",
+              "hypothesis": "Starting incremental output after the matched previous buffer removes repeated history from observations, reducing context and token consumption during long terminal workflows.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "gcode-to-text"
+              ],
+              "t": 1,
+              "targets_mode": "Old terminal output is repeatedly presented as new output.",
+              "ts": "2026-12-04 03:16:41",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "ACCEPTED"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": "ca5bf22",
+          "components": [
+            "output_plumbing"
+          ],
+          "full_evaluation": {
+            "C": 763120.551724138,
+            "S": 0.525,
+            "extra": {
+              "n_trials": 40,
+              "pass_rate": 0.525,
+              "total_passes": 21
+            },
+            "job": "r1B",
+            "k": 2,
+            "missing": 6,
+            "n_expected": 40,
+            "positive_token_count_trials": 29,
+            "recomputed_C": 763120.551724138,
+            "recomputed_S": 0.525,
+            "recorded_policy_tokens_sum": 22130496,
+            "task_count": 20,
+            "task_ids": [
+              "raman-fitting",
+              "configure-git-webserver",
+              "filter-js-from-html",
+              "extract-elf",
+              "sanitize-git-repo",
+              "video-processing",
+              "install-windows-3.11",
+              "dna-assembly",
+              "dna-insert",
+              "query-optimize",
+              "gcode-to-text",
+              "build-pov-ray",
+              "nginx-request-logging",
+              "portfolio-optimization",
+              "fix-code-vulnerability",
+              "log-summary-date-ranges",
+              "fix-git",
+              "regex-log",
+              "db-wal-recovery",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 763120.6,
+              "S": 0.525,
+              "accepted": false,
+              "bundle": 1,
+              "component": "output_plumbing",
+              "delta_C": 4.519215,
+              "delta_S": 0.025,
+              "detail": "cost rule failed: gain +0.0250 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -67.7882 <= 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Matching the latest occurrence of the previous capture and slicing after it prevents accumulated scrollback from being resent on every step, preserving context and reducing token cost.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "gcode-to-text"
+              ],
+              "t": 1,
+              "targets_mode": "Repeated terminal output inflates context and obscures new diagnostics during long-running work.",
+              "ts": "2026-12-04 03:16:41",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "5865011",
+      "components": [
+        "output_plumbing"
+      ],
+      "duration_sec": null,
+      "extra": {
+        "n_trials": 40,
+        "pass_rate": 0.6,
+        "total_passes": 24
+      },
+      "job": "r1A",
+      "k": 2,
+      "missing": 0,
+      "n_expected": 40,
+      "pass_count": 24,
+      "positive_token_count_trials": 38,
+      "recomputed_C": 326958.7368421053,
+      "recomputed_S": 0.6,
+      "recorded_policy_tokens_sum": 12424432,
+      "rollouts": null,
+      "round": 1,
+      "t": 2,
+      "task_count": 20,
+      "task_ids": [
+        "raman-fitting",
+        "configure-git-webserver",
+        "filter-js-from-html",
+        "extract-elf",
+        "sanitize-git-repo",
+        "video-processing",
+        "install-windows-3.11",
+        "dna-assembly",
+        "dna-insert",
+        "query-optimize",
+        "gcode-to-text",
+        "build-pov-ray",
+        "nginx-request-logging",
+        "portfolio-optimization",
+        "fix-code-vulnerability",
+        "log-summary-date-ranges",
+        "fix-git",
+        "regex-log",
+        "db-wal-recovery",
+        "kv-store-grpc"
+      ],
+      "total_trials": 40
+    },
+    {
+      "C": 286310.8918918919,
+      "S": 0.55,
+      "accepted": true,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": true,
+          "commit": "8510342",
+          "components": [
+            "output_plumbing"
+          ],
+          "full_evaluation": {
+            "C": 286310.8918918919,
+            "S": 0.55,
+            "extra": {
+              "n_trials": 40,
+              "pass_rate": 0.55,
+              "total_passes": 22
+            },
+            "job": "r2A",
+            "k": 2,
+            "missing": 2,
+            "n_expected": 40,
+            "positive_token_count_trials": 37,
+            "recomputed_C": 286310.8918918919,
+            "recomputed_S": 0.55,
+            "recorded_policy_tokens_sum": 10593503,
+            "task_count": 20,
+            "task_ids": [
+              "raman-fitting",
+              "configure-git-webserver",
+              "filter-js-from-html",
+              "extract-elf",
+              "sanitize-git-repo",
+              "video-processing",
+              "install-windows-3.11",
+              "dna-assembly",
+              "dna-insert",
+              "query-optimize",
+              "gcode-to-text",
+              "build-pov-ray",
+              "nginx-request-logging",
+              "portfolio-optimization",
+              "fix-code-vulnerability",
+              "log-summary-date-ranges",
+              "fix-git",
+              "regex-log",
+              "db-wal-recovery",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 286310.9,
+              "S": 0.55,
+              "accepted": true,
+              "bundle": 1,
+              "component": "output_plumbing",
+              "delta_C": -0.124321,
+              "delta_S": -0.05,
+              "detail": "admissible: gain -0.0500 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.8648 > 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r2/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When the full tmux capture is unchanged, returning a short status instead of the visible screen reduces repeated context and policy token use while preserving new output and changed screens.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "raman-fitting",
+                "video-processing"
+              ],
+              "t": 2,
+              "targets_mode": "Repeated terminal output inflates context during polling and confirmation.",
+              "ts": "2026-12-04 05:07:36",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "ACCEPTED"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": null,
+          "components": [
+            "skill"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "skill",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "{\"stage\": \"smoke_run\", \"fix-git__nHa93mD\": \"{'exception_type': 'RuntimeError', 'exception_message': 'Command timed out after 240 seconds', 'exception_traceback': 'Traceback (most recent call last):\\\\n  File \\\"<REMOTE_WORKSPACE>/miniconda3/lib/python3.13/asyncio/tasks.py\\\", line 507, in wait_for\\\\n    return await fut\\\\n           ^^^^^^^^^\\\\n  File \\\"<REMOTE_WORKSPACE>/miniconda3/lib/python3.13/asyncio/subprocess.py\\\", line 201, in communicate\\\\n    stdin, stdo\"}",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r2/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "A progressively disclosed validation procedure should help the policy check whether computed values and detected events meet the task’s meaning, beyond confirming output structure.",
+              "outcome": "smoke_fail",
+              "predicted_affected": [
+                "raman-fitting",
+                "video-processing",
+                "query-optimize",
+                "log-summary-date-ranges"
+              ],
+              "t": 2,
+              "targets_mode": "Plausible computed values or event boundaries accepted without an independent comparison.",
+              "ts": "2026-12-04 05:07:36",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "smoke_fail"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "8510342",
+      "components": [
+        "output_plumbing",
+        "skill"
+      ],
+      "duration_sec": null,
+      "extra": {
+        "n_trials": 40,
+        "pass_rate": 0.55,
+        "total_passes": 22
+      },
+      "job": "r2A",
+      "k": 2,
+      "missing": 2,
+      "n_expected": 40,
+      "pass_count": 22,
+      "positive_token_count_trials": 37,
+      "recomputed_C": 286310.8918918919,
+      "recomputed_S": 0.55,
+      "recorded_policy_tokens_sum": 10593503,
+      "rollouts": null,
+      "round": 2,
+      "t": 3,
+      "task_count": 20,
+      "task_ids": [
+        "raman-fitting",
+        "configure-git-webserver",
+        "filter-js-from-html",
+        "extract-elf",
+        "sanitize-git-repo",
+        "video-processing",
+        "install-windows-3.11",
+        "dna-assembly",
+        "dna-insert",
+        "query-optimize",
+        "gcode-to-text",
+        "build-pov-ray",
+        "nginx-request-logging",
+        "portfolio-optimization",
+        "fix-code-vulnerability",
+        "log-summary-date-ranges",
+        "fix-git",
+        "regex-log",
+        "db-wal-recovery",
+        "kv-store-grpc"
+      ],
+      "total_trials": 40
+    }
+  ],
+  "schema_version": 1,
+  "search_summary": {
+    "arm": "Vanilla RRSI",
+    "base_C": 138266.1,
+    "base_S": 0.5,
+    "delta_C_pct": 107.07,
+    "delta_S": 0.05,
+    "distinct_components": [
+      "output_plumbing",
+      "prompt",
+      "skill"
+    ],
+    "eval_rollouts": 200,
+    "final_C": 286310.9,
+    "final_S": 0.55,
+    "incumbent_commit": "8510342",
+    "median_per_task_dC_pct": 22.22,
+    "proposals_accepted": 2,
+    "proposals_drafted": 6,
+    "smoke_rollouts": 12,
+    "total_rollouts": 212,
+    "trajectory": [
+      {
+        "C": 138266.12903225806,
+        "S": 0.5,
+        "commit": "0dc979e",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 138266.12903225806,
+        "S": 0.5,
+        "commit": "0dc979e",
+        "job": "base",
+        "t": 1
+      },
+      {
+        "C": 326958.7368421053,
+        "S": 0.6,
+        "commit": "5865011",
+        "job": "r1A",
+        "t": 2
+      },
+      {
+        "C": 286310.8918918919,
+        "S": 0.55,
+        "commit": "8510342",
+        "job": "r2A",
+        "t": 3
+      }
+    ],
+    "wall_s": 34047.1
+  },
+  "source_normalized_run": {
+    "adjudicated_rounds": 3,
+    "baseline": {
+      "C": 138266.12903225806,
+      "S": 0.5,
+      "extra": {
+        "n_trials": 40,
+        "pass_rate": 0.5,
+        "total_passes": 20
+      },
+      "job": "base",
+      "k": 2,
+      "missing": 5,
+      "n_expected": 40,
+      "positive_token_count_trials": 31,
+      "recomputed_C": 138266.12903225806,
+      "recomputed_S": 0.5,
+      "recorded_policy_tokens_sum": 4286250,
+      "task_count": 20,
+      "task_ids": [
+        "raman-fitting",
+        "configure-git-webserver",
+        "filter-js-from-html",
+        "extract-elf",
+        "sanitize-git-repo",
+        "video-processing",
+        "install-windows-3.11",
+        "dna-assembly",
+        "dna-insert",
+        "query-optimize",
+        "gcode-to-text",
+        "build-pov-ray",
+        "nginx-request-logging",
+        "portfolio-optimization",
+        "fix-code-vulnerability",
+        "log-summary-date-ranges",
+        "fix-git",
+        "regex-log",
+        "db-wal-recovery",
+        "kv-store-grpc"
+      ]
+    },
+    "calibration": null,
+    "history_row_count": 9,
+    "incumbent": {
+      "C": 286310.8918918919,
+      "S": 0.55,
+      "commit": "8510342",
+      "extra": {
+        "n_trials": 40,
+        "pass_rate": 0.55,
+        "total_passes": 22
+      },
+      "harness_tree": "16732ddca3a4",
+      "job": "r2A",
+      "t": 3,
+      "variant": "A"
+    },
+    "incumbent_evaluation": {
+      "C": 286310.8918918919,
+      "S": 0.55,
+      "extra": {
+        "n_trials": 40,
+        "pass_rate": 0.55,
+        "total_passes": 22
+      },
+      "job": "r2A",
+      "k": 2,
+      "missing": 2,
+      "n_expected": 40,
+      "positive_token_count_trials": 37,
+      "recomputed_C": 286310.8918918919,
+      "recomputed_S": 0.55,
+      "recorded_policy_tokens_sum": 10593503,
+      "task_count": 20,
+      "task_ids": [
+        "raman-fitting",
+        "configure-git-webserver",
+        "filter-js-from-html",
+        "extract-elf",
+        "sanitize-git-repo",
+        "video-processing",
+        "install-windows-3.11",
+        "dna-assembly",
+        "dna-insert",
+        "query-optimize",
+        "gcode-to-text",
+        "build-pov-ray",
+        "nginx-request-logging",
+        "portfolio-optimization",
+        "fix-code-vulnerability",
+        "log-summary-date-ranges",
+        "fix-git",
+        "regex-log",
+        "db-wal-recovery",
+        "kv-store-grpc"
+      ]
+    },
+    "k": 2,
+    "meta_model_override_evidence": "openai/gpt-6-sol in runner scripts and frontier config",
+    "meta_models_saved_config": {
+      "analyst_model": "openai/gpt-6-sol",
+      "critic_model": "openai/gpt-6-sol",
+      "proposer_model": "openai/gpt-6-sol"
+    },
+    "path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding",
+    "planned_rounds": 3,
+    "policy_models_observed_in_job_configs": [
+      "openai/gpt-6-sol"
+    ],
+    "rounds": [
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "d3d1b33",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 342897.3157894737,
+              "S": 0.375,
+              "extra": {
+                "n_trials": 40,
+                "pass_rate": 0.375,
+                "total_passes": 15
+              },
+              "job": "r0A",
+              "k": 2,
+              "missing": 1,
+              "n_expected": 40,
+              "positive_token_count_trials": 38,
+              "recomputed_C": 342897.3157894737,
+              "recomputed_S": 0.375,
+              "recorded_policy_tokens_sum": 13030098,
+              "task_count": 20,
+              "task_ids": [
+                "raman-fitting",
+                "configure-git-webserver",
+                "filter-js-from-html",
+                "extract-elf",
+                "sanitize-git-repo",
+                "video-processing",
+                "install-windows-3.11",
+                "dna-assembly",
+                "dna-insert",
+                "query-optimize",
+                "gcode-to-text",
+                "build-pov-ray",
+                "nginx-request-logging",
+                "portfolio-optimization",
+                "fix-code-vulnerability",
+                "log-summary-date-ranges",
+                "fix-git",
+                "regex-log",
+                "db-wal-recovery",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 2,
+            "history_rows": [
+              {
+                "C": 342897.3,
+                "S": 0.375,
+                "accepted": false,
+                "bundle": 2,
+                "component": "prompt",
+                "delta_C": 1.479981,
+                "delta_S": -0.125,
+                "detail": "below noise-adjusted floor: S' 0.3750 < S* 0.5000 - delta 0.0500",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Explicitly requiring literal contract matching and checking the artifact through its intended consumer targets the observed habit of validating a self-consistent but renamed interface.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "dna-assembly",
+                  "kv-store-grpc"
+                ],
+                "t": 0,
+                "targets_mode": "required_interface_contract_mismatch",
+                "ts": "2026-12-03 22:47:12",
+                "variant": "A"
+              },
+              {
+                "C": 342897.3,
+                "S": 0.375,
+                "accepted": false,
+                "bundle": 2,
+                "component": "prompt",
+                "delta_C": 1.479981,
+                "delta_S": -0.125,
+                "detail": "below noise-adjusted floor: S' 0.3750 < S* 0.5000 - delta 0.0500",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/A/diff.patch",
+                "edit_id": "C2",
+                "hypothesis": "Requiring one bounded value-level validation pass, including every supplied accessible example, targets completion after checking only output syntax or one example despite incorrect computed results.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "video-processing",
+                  "raman-fitting"
+                ],
+                "t": 0,
+                "targets_mode": "quantitative_outputs_not_validated",
+                "ts": "2026-12-03 22:47:12",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": "dc005d8",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 470513.6216216216,
+              "S": 0.475,
+              "extra": {
+                "n_trials": 40,
+                "pass_rate": 0.475,
+                "total_passes": 19
+              },
+              "job": "r0B",
+              "k": 2,
+              "missing": 0,
+              "n_expected": 40,
+              "positive_token_count_trials": 37,
+              "recomputed_C": 470513.6216216216,
+              "recomputed_S": 0.475,
+              "recorded_policy_tokens_sum": 17409004,
+              "task_count": 20,
+              "task_ids": [
+                "raman-fitting",
+                "configure-git-webserver",
+                "filter-js-from-html",
+                "extract-elf",
+                "sanitize-git-repo",
+                "video-processing",
+                "install-windows-3.11",
+                "dna-assembly",
+                "dna-insert",
+                "query-optimize",
+                "gcode-to-text",
+                "build-pov-ray",
+                "nginx-request-logging",
+                "portfolio-optimization",
+                "fix-code-vulnerability",
+                "log-summary-date-ranges",
+                "fix-git",
+                "regex-log",
+                "db-wal-recovery",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 470513.6,
+                "S": 0.475,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 2.402956,
+                "delta_S": -0.025,
+                "detail": "cost rule failed: gain -0.0250 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -36.0443 <= 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r0/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "A concise, bounded instruction to preserve explicitly specified contracts and validate final artifacts against requirements should reduce failures where locally consistent checks conceal mismatches.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "dna-assembly",
+                  "kv-store-grpc",
+                  "video-processing",
+                  "raman-fitting"
+                ],
+                "t": 0,
+                "targets_mode": "Required interface contract mismatch; shallow validation of computed or data-derived outputs.",
+                "ts": "2026-12-03 22:47:12",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 1
+        },
+        "round": 0
+      },
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": true,
+            "commit": "5865011",
+            "components": [
+              "output_plumbing"
+            ],
+            "full_evaluation": {
+              "C": 326958.7368421053,
+              "S": 0.6,
+              "extra": {
+                "n_trials": 40,
+                "pass_rate": 0.6,
+                "total_passes": 24
+              },
+              "job": "r1A",
+              "k": 2,
+              "missing": 0,
+              "n_expected": 40,
+              "positive_token_count_trials": 38,
+              "recomputed_C": 326958.7368421053,
+              "recomputed_S": 0.6,
+              "recorded_policy_tokens_sum": 12424432,
+              "task_count": 20,
+              "task_ids": [
+                "raman-fitting",
+                "configure-git-webserver",
+                "filter-js-from-html",
+                "extract-elf",
+                "sanitize-git-repo",
+                "video-processing",
+                "install-windows-3.11",
+                "dna-assembly",
+                "dna-insert",
+                "query-optimize",
+                "gcode-to-text",
+                "build-pov-ray",
+                "nginx-request-logging",
+                "portfolio-optimization",
+                "fix-code-vulnerability",
+                "log-summary-date-ranges",
+                "fix-git",
+                "regex-log",
+                "db-wal-recovery",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 2,
+            "history_rows": [
+              {
+                "C": 326958.7,
+                "S": 0.6,
+                "accepted": true,
+                "bundle": 2,
+                "component": "output_plumbing",
+                "delta_C": 1.364706,
+                "delta_S": 0.1,
+                "detail": "admissible: gain +0.1000 > delta 0.0500; cost change +1.365 <= budget 4.550 (beta0 0.1 + beta1 44.5 * dS)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Setting noninteractive pagers for the tmux shell prevents repository inspection commands from trapping subsequent keystrokes in a pager, preserving turns for the actual repair.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "fix-git"
+                ],
+                "t": 1,
+                "targets_mode": "Pager interrupts a batched repository workflow before the change is applied.",
+                "ts": "2026-12-04 03:16:41",
+                "variant": "A"
+              },
+              {
+                "C": 326958.7,
+                "S": 0.6,
+                "accepted": true,
+                "bundle": 2,
+                "component": "output_plumbing",
+                "delta_C": 1.364706,
+                "delta_S": 0.1,
+                "detail": "admissible: gain +0.1000 > delta 0.0500; cost change +1.365 <= budget 4.550 (beta0 0.1 + beta1 44.5 * dS)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/A/diff.patch",
+                "edit_id": "C2",
+                "hypothesis": "Starting incremental output after the matched previous buffer removes repeated history from observations, reducing context and token consumption during long terminal workflows.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "gcode-to-text"
+                ],
+                "t": 1,
+                "targets_mode": "Old terminal output is repeatedly presented as new output.",
+                "ts": "2026-12-04 03:16:41",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "ACCEPTED"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": "ca5bf22",
+            "components": [
+              "output_plumbing"
+            ],
+            "full_evaluation": {
+              "C": 763120.551724138,
+              "S": 0.525,
+              "extra": {
+                "n_trials": 40,
+                "pass_rate": 0.525,
+                "total_passes": 21
+              },
+              "job": "r1B",
+              "k": 2,
+              "missing": 6,
+              "n_expected": 40,
+              "positive_token_count_trials": 29,
+              "recomputed_C": 763120.551724138,
+              "recomputed_S": 0.525,
+              "recorded_policy_tokens_sum": 22130496,
+              "task_count": 20,
+              "task_ids": [
+                "raman-fitting",
+                "configure-git-webserver",
+                "filter-js-from-html",
+                "extract-elf",
+                "sanitize-git-repo",
+                "video-processing",
+                "install-windows-3.11",
+                "dna-assembly",
+                "dna-insert",
+                "query-optimize",
+                "gcode-to-text",
+                "build-pov-ray",
+                "nginx-request-logging",
+                "portfolio-optimization",
+                "fix-code-vulnerability",
+                "log-summary-date-ranges",
+                "fix-git",
+                "regex-log",
+                "db-wal-recovery",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 763120.6,
+                "S": 0.525,
+                "accepted": false,
+                "bundle": 1,
+                "component": "output_plumbing",
+                "delta_C": 4.519215,
+                "delta_S": 0.025,
+                "detail": "cost rule failed: gain +0.0250 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -67.7882 <= 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r1/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Matching the latest occurrence of the previous capture and slicing after it prevents accumulated scrollback from being resent on every step, preserving context and reducing token cost.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "gcode-to-text"
+                ],
+                "t": 1,
+                "targets_mode": "Repeated terminal output inflates context and obscures new diagnostics during long-running work.",
+                "ts": "2026-12-04 03:16:41",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 326958.7368421053,
+          "S": 0.6,
+          "commit": "5865011",
+          "job": "r1A",
+          "t": 2
+        },
+        "round": 1
+      },
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": true,
+            "commit": "8510342",
+            "components": [
+              "output_plumbing"
+            ],
+            "full_evaluation": {
+              "C": 286310.8918918919,
+              "S": 0.55,
+              "extra": {
+                "n_trials": 40,
+                "pass_rate": 0.55,
+                "total_passes": 22
+              },
+              "job": "r2A",
+              "k": 2,
+              "missing": 2,
+              "n_expected": 40,
+              "positive_token_count_trials": 37,
+              "recomputed_C": 286310.8918918919,
+              "recomputed_S": 0.55,
+              "recorded_policy_tokens_sum": 10593503,
+              "task_count": 20,
+              "task_ids": [
+                "raman-fitting",
+                "configure-git-webserver",
+                "filter-js-from-html",
+                "extract-elf",
+                "sanitize-git-repo",
+                "video-processing",
+                "install-windows-3.11",
+                "dna-assembly",
+                "dna-insert",
+                "query-optimize",
+                "gcode-to-text",
+                "build-pov-ray",
+                "nginx-request-logging",
+                "portfolio-optimization",
+                "fix-code-vulnerability",
+                "log-summary-date-ranges",
+                "fix-git",
+                "regex-log",
+                "db-wal-recovery",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 286310.9,
+                "S": 0.55,
+                "accepted": true,
+                "bundle": 1,
+                "component": "output_plumbing",
+                "delta_C": -0.124321,
+                "delta_S": -0.05,
+                "detail": "admissible: gain -0.0500 within delta 0.0500; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.8648 > 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r2/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When the full tmux capture is unchanged, returning a short status instead of the visible screen reduces repeated context and policy token use while preserving new output and changed screens.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "raman-fitting",
+                  "video-processing"
+                ],
+                "t": 2,
+                "targets_mode": "Repeated terminal output inflates context during polling and confirmation.",
+                "ts": "2026-12-04 05:07:36",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "ACCEPTED"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": null,
+            "components": [
+              "skill"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "skill",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "{\"stage\": \"smoke_run\", \"fix-git__nHa93mD\": \"{'exception_type': 'RuntimeError', 'exception_message': 'Command timed out after 240 seconds', 'exception_traceback': 'Traceback (most recent call last):\\\\n  File \\\"<REMOTE_WORKSPACE>/miniconda3/lib/python3.13/asyncio/tasks.py\\\", line 507, in wait_for\\\\n    return await fut\\\\n           ^^^^^^^^^\\\\n  File \\\"<REMOTE_WORKSPACE>/miniconda3/lib/python3.13/asyncio/subprocess.py\\\", line 201, in communicate\\\\n    stdin, stdo\"}",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/r2/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "A progressively disclosed validation procedure should help the policy check whether computed values and detected events meet the task’s meaning, beyond confirming output structure.",
+                "outcome": "smoke_fail",
+                "predicted_affected": [
+                  "raman-fitting",
+                  "video-processing",
+                  "query-optimize",
+                  "log-summary-date-ranges"
+                ],
+                "t": 2,
+                "targets_mode": "Plausible computed values or event boundaries accepted without an independent comparison.",
+                "ts": "2026-12-04 05:07:36",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "smoke_fail"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 286310.8918918919,
+          "S": 0.55,
+          "commit": "8510342",
+          "job": "r2A",
+          "t": 3
+        },
+        "round": 2
+      }
+    ],
+    "status": "completed_recorded_rounds",
+    "task_count": 20,
+    "task_ids": [
+      "raman-fitting",
+      "configure-git-webserver",
+      "filter-js-from-html",
+      "extract-elf",
+      "sanitize-git-repo",
+      "video-processing",
+      "install-windows-3.11",
+      "dna-assembly",
+      "dna-insert",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "nginx-request-logging",
+      "portfolio-optimization",
+      "fix-code-vulnerability",
+      "log-summary-date-ranges",
+      "fix-git",
+      "regex-log",
+      "db-wal-recovery",
+      "kv-store-grpc"
+    ],
+    "trajectory": [
+      {
+        "C": 138266.12903225806,
+        "S": 0.5,
+        "commit": "0dc979e",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 138266.12903225806,
+        "S": 0.5,
+        "commit": "0dc979e",
+        "job": "base",
+        "t": 1
+      },
+      {
+        "C": 326958.7368421053,
+        "S": 0.6,
+        "commit": "5865011",
+        "job": "r1A",
+        "t": 2
+      },
+      {
+        "C": 286310.8918918919,
+        "S": 0.55,
+        "commit": "8510342",
+        "job": "r2A",
+        "t": 3
+      }
+    ],
+    "unique_candidates_accepted": 2,
+    "unique_candidates_adjudicated": 6
+  },
+  "status": "completed_recorded_rounds",
+  "task_count": 20,
+  "track": "formal_16task_v21_v22",
+  "trajectory": [
+    {
+      "C": 138266.12903225806,
+      "S": 0.5,
+      "commit": "0dc979e",
+      "job": "base",
+      "t": 0
+    },
+    {
+      "C": 138266.12903225806,
+      "S": 0.5,
+      "commit": "0dc979e",
+      "job": "base",
+      "t": 1
+    },
+    {
+      "C": 326958.7368421053,
+      "S": 0.6,
+      "commit": "5865011",
+      "job": "r1A",
+      "t": 2
+    },
+    {
+      "C": 286310.8918918919,
+      "S": 0.55,
+      "commit": "8510342",
+      "job": "r2A",
+      "t": 3
+    }
+  ],
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

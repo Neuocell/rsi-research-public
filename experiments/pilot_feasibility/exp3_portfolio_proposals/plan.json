@@ -1,0 +1,10 @@
+{
+  "arm": "feasibility",
+  "exp_id": "exp3_portfolio_proposals",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "exp3_portfolio_proposals",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "组件可行性 exp3_portfolio_proposals",
+  "track": "pilot_feasibility"
+}

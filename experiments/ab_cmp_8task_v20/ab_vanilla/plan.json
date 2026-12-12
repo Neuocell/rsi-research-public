@@ -1,0 +1,10 @@
+{
+  "arm": "Vanilla RRSI",
+  "exp_id": "ab_vanilla",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "ab_cmp_8task_v20",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "Vanilla RRSI / ab_vanilla",
+  "track": "ab_cmp_8task_v20"
+}

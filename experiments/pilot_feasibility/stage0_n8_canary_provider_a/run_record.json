@@ -1,0 +1,126 @@
+{
+  "base": {
+    "C": 549685.0,
+    "S": 0.625,
+    "missing": 0,
+    "pass_count": 5,
+    "token_n": 7,
+    "total_trials": 8
+  },
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": 549685.0,
+    "S": 0.625,
+    "commit": "25ef34c",
+    "missing": 0,
+    "pass_count": 5,
+    "token_n": 7,
+    "total_trials": 8
+  },
+  "best_commit": null,
+  "duration_sec": 3038.4,
+  "exp_id": "stage0_n8_canary_provider_a",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "k": 1,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-08T15:18:28Z",
+  "ood_eval": null,
+  "origin": "native",
+  "protocol_id": "stage0_tb21_n8_heavy8_v1",
+  "provider": "provider_a (https://api.provider-a.example/v1)",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/canary_n8",
+  "repo_git_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "rollouts": 8,
+  "rounds": [],
+  "schema_version": 1,
+  "stage0_metrics": {
+    "S": 0.625,
+    "effective_n": 8,
+    "infra_errors": [],
+    "job_name": "canary_n8",
+    "mean_C": 549685.0,
+    "missing": 0,
+    "missing_tasks": [],
+    "n_tasks": 8,
+    "passes": 5,
+    "per_task": {
+      "adaptive-rejection-sampler": {
+        "exc_msg": "Agent execution timed out after 900.0 seconds",
+        "exc_type": "AgentTimeoutError",
+        "missing": false,
+        "reward": 1.0,
+        "tokens": null,
+        "trial_dir": "adaptive-rejection-sampler__Y3LTpar"
+      },
+      "build-cython-ext": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 0.0,
+        "tokens": 502010,
+        "trial_dir": "build-cython-ext__R2d7aRB"
+      },
+      "build-pmars": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 0.0,
+        "tokens": 423102,
+        "trial_dir": "build-pmars__5nQ5mEL"
+      },
+      "build-pov-ray": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 0.0,
+        "tokens": 408164,
+        "trial_dir": "build-pov-ray__zcs3XPv"
+      },
+      "caffe-cifar-10": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 2403571,
+        "trial_dir": "caffe-cifar-10__rSgcf3m"
+      },
+      "cobol-modernization": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 58782,
+        "trial_dir": "cobol-modernization__FdLuqdi"
+      },
+      "extract-elf": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 39162,
+        "trial_dir": "extract-elf__zPiLnkJ"
+      },
+      "regex-log": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 13004,
+        "trial_dir": "regex-log__NjXJDt8"
+      }
+    },
+    "rc": 0,
+    "token_n": 7,
+    "var_free_after_gib": 122.56,
+    "wall_s": 3038.4
+  },
+  "status": "completed",
+  "task_count": 8,
+  "track": "pilot_feasibility"
+}

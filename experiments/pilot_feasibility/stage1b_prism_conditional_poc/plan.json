@@ -1,0 +1,25 @@
+{
+  "arm": "prism_conditional_poc_v1",
+  "exp_id": "stage1b_prism_conditional_poc",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "stage1b_prism_poc_tb21_32_tb41_30_v1",
+  "schema_version": 1,
+  "title": "Stage 1-B: Prism-RSI Conditional Composable Harness PoC on TB2.1-32 and TB4.1-Core30",
+  "track": "pilot_feasibility",
+  "task_count": 62,
+  "k": 1,
+  "rounds_planned": 0,
+  "provider": "provider_a (https://api.provider-a.example/v1)",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "evaluator_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "question": "Can composing Tier-0 prefix-only tmux trunk + Tier-1 state-conditional 30/65 truncation + conditional FieldContract/schema guard + non-destructive soft stall-reflection break past single-arm OOD (24/32) on TB2.1-32 while reducing Churn Ratio and beating clean Base on TB4.1 Core-30?",
+  "hypothesis": "By keeping specialized tools/prompts dormant (0 overhead) on clean tasks and hot-activating guards only when trajectory/task predicates fire, Prism PoC eliminates silent regression churn (e.g. torch-tensor-parallelism) and improves both TB2.1-32 (>=26/32) and TB4.1 Core-30 over Base.",
+  "modules_included": [
+    "Tier-0 Trunk: prefix-only tmux_session._find_new_content (verified 0/520 false-truncation in Stage 1-A)",
+    "Tier-1 Conditional: 30/65 tail-diagnostic truncation (activates on >10KB error/traceback/build tails; ~1-1.5% turns)",
+    "Tier-1 Conditional: FieldContract/schema verification prompt/tool guard (dormant on clean tasks; activates on schema/protobuf/modeling triggers)",
+    "Tier-1 Soft Guard: Non-destructive stall-reflection/compaction hint (never hard-kills passing trajectories; addresses Stage 1-A FP finding)",
+    "Telemetry: Lightweight pre-truncation byte-length & module-activation ledger for exact Stage 0 replay & ablation"
+  ],
+  "stop_criteria": "Go to Stage 2 full 4-arm evolution if TB2.1-32 >= 26/32 with lower Churn Ratio than single-arm Vanilla/v2.2 OR TB4.1 Core-30 shows clear positive delta over clean Base with missing=0."
+}

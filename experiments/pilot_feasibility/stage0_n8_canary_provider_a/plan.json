@@ -1,0 +1,28 @@
+{
+  "arm": "base_699dd65",
+  "exp_id": "stage0_n8_canary_provider_a",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "stage0_tb21_n8_heavy8_v1",
+  "schema_version": 1,
+  "title": "Stage 0A: TB2.1 8-task heavy canary at n=8 on provider_a",
+  "track": "pilot_feasibility",
+  "task_count": 8,
+  "k": 1,
+  "rounds_planned": 0,
+  "provider": "provider_a (https://api.provider-a.example/v1)",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "evaluator_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "question": "Can 105 (125 GiB free /var) + provider_a sustain Harbor n=8 concurrency across 8 heavy TB2.1 containers without ENOSPC, Docker network pool exhaustion, or HTTP 429?",
+  "hypothesis": "After freeing 112 GiB on /var and confirming provider_a c=8 24/24 pass, n=8 heavy canary completes with 0 infra failures and /var free > 100 GiB.",
+  "tasks": [
+    "caffe-cifar-10",
+    "adaptive-rejection-sampler",
+    "build-pmars",
+    "build-cython-ext",
+    "build-pov-ray",
+    "cobol-modernization",
+    "extract-elf",
+    "regex-log"
+  ],
+  "stop_criteria": "Pass if missing=0, ENOSPC=0, network_pool_err=0, api_429=0, and /var free > 20 GiB; otherwise fall back to n=6 or n=4."
+}

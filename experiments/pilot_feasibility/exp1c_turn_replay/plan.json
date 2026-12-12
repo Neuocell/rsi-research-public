@@ -1,0 +1,10 @@
+{
+  "arm": "feasibility",
+  "exp_id": "exp1c_turn_replay",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "exp1c_turn_replay",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "组件可行性 exp1c_turn_replay",
+  "track": "pilot_feasibility"
+}

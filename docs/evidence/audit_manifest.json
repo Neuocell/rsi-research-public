@@ -1,0 +1,202 @@
+{
+  "anomalies": [
+    {
+      "detail": "History baseline S=0.77 records old 50x2 denominator; current baseline eval/frontier are 77/98=0.7857142857142857 after vulnerable-secret quarantine. Current splits: 49 evolve, 32 OOD, 8 excluded; some runner comments still say 50/34.",
+      "id": "scaled_baseline_denominator"
+    },
+    {
+      "detail": "All formal arms reuse baseline 20/40 S=0.5 with 5/40 infrastructure-missing trials. Formal evolve improvements are not zero-missing-baseline comparisons.",
+      "id": "formal_baseline_missing"
+    },
+    {
+      "detail": "8-task comparison baseline has missing=1/16; pilot 6-task baseline has missing=1/6.",
+      "id": "small_baseline_missing"
+    },
+    {
+      "detail": "formal_comparison_summary.json and ood_resume.log retain missing OOD results. Current jobs/*/eval.json and formal_comparison_v2_2_summary.json agree on missing=0: base 12/16, vanilla 12/16, v2.2 14/16; v2.1 reuses base.",
+      "id": "stale_formal_ood_summary"
+    },
+    {
+      "detail": "rrsi.json policy default is vertex_ai/claude-opus-4-8; config.py meta defaults claude-opus-4-8. Job configs and runner overrides demonstrate actual openai/gpt-6.2-sol (history/pilot) or openai/gpt-6-sol (comparison/formal/scaled).",
+      "id": "historical_default_model_mismatch"
+    },
+    {
+      "detail": "Multiple history rows can represent multiple edits in one candidate. Group by (round, variant), retaining all component rows; do not count raw accepted rows as accepted proposals.",
+      "id": "history_rows_not_proposals"
+    },
+    {
+      "detail": "Implementation C uses only strictly positive numeric token records. S includes missing trial slots as zero. Store positive_token_count_trials and recorded_policy_tokens_sum separately; C is not total search cost or dollars.",
+      "id": "cost_denominator"
+    },
+    {
+      "detail": "Summary rollout totals are runner-reported adjudicated search rollouts, not all API calls, drafts, baseline/OOD, failed attempts or infrastructure retries. Merged/assembled job directories and copied baselines duplicate trials; do not sum directory counts as unique compute.",
+      "id": "rollout_accounting_scope"
+    },
+    {
+      "detail": "runs_cmp summary vanilla wall_s=0.0 is a missing/unpopulated summary measurement, not zero execution time; job start/finish timestamps are retained.",
+      "id": "small_vanilla_wall_zero"
+    },
+    {
+      "detail": "PID 2495975 is an old shell wait loop whose own command line matches resume_ood_clean.py; no active Python OOD worker was found. Its presence does not mean formal OOD is running.",
+      "id": "ood_wrapper_stale"
+    },
+    {
+      "detail": "89-task history retains invalid/partial baselines 44/178 and 113/178 before repaired baseline 129/178. Keep archive and recovery tracks distinct.",
+      "id": "historical_infra_baselines"
+    },
+    {
+      "detail": "heldout_repeat_base/best are independent repeats of the same four pilot tasks, not unseen-task OOD.",
+      "id": "pilot_repeat_not_disjoint_ood"
+    }
+  ],
+  "audit_completed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "audit_started_at_utc": "2026-12-07T12:14:52.878162+00:00",
+  "coverage": {
+    "archived_metadata_files": 43,
+    "artifact_files": 943,
+    "directory_discovery": "Completed maxdepth=6 bounded find under <REMOTE_WORKSPACE> and /media/nfs_share/researcher, pruning dependencies/cache/datasets/checkpoints/jobs/wt/runs. Four experiment roots found; package directories named rrsi are nested source packages; version/university/conversions matches are false positives. No additional RRSI experiment root found within scanned scope. Earlier depth7 query timed out. Not an exhaustive search inside pruned or deeper trees.",
+    "excluded_content": "Raw trajectories, agent chats, model/data caches and full worktree contents were not downloaded. Logs are bounded tails. Git metadata, result/config/eval JSONs, histories, frontiers, calibrations, candidate/stage summaries, task splits and feasibility artifacts were retained.",
+    "experiment_roots": [
+      "<REMOTE_WORKSPACE>/rrsi",
+      "<REMOTE_WORKSPACE>/rrsi-v2",
+      "<REMOTE_WORKSPACE>/rrsi-coding-pilot",
+      "<REMOTE_WORKSPACE>/rrsi_v2_feasibility"
+    ],
+    "feasibility_artifacts": 6,
+    "frontier_tracks": 10,
+    "job_directories": 160,
+    "log_tails": 158,
+    "notes": "Repository AGENTS.md was absent at audit start; GEMINI.md was read. Current read-only task supersedes experiment registration/launch workflow.",
+    "remote_actions": "Read-only filesystem/proc reads and bounded git --no-optional-locks queries; no experiment scripts imported or executed; no remote Codex invocation; no signal sent to existing jobs."
+  },
+  "job_roots": [
+    "<REMOTE_WORKSPACE>/rrsi/runs/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi/runs_scaled/v2_2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi/runs_scaled/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2_2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/ood/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding/jobs"
+  ],
+  "metric_definitions": {
+    "C": "mean policy input+output tokens across positive known token records; cached input included, not dollar cost",
+    "S": "reward sum over expected task trials, missing slots zero",
+    "pass_total": "trial successes / expected trials, not tasks solved at least once",
+    "round_index": "r0 through r4 correspond to five rounds"
+  },
+  "repositories": {
+    "<REMOTE_WORKSPACE>/rrsi": {
+      "branch": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "main\n"
+      },
+      "dirty_status": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "?? domains/coding/scripts/continue_after_round.sh\n?? domains/coding/scripts/continue_paper_loop.sh\n?? domains/coding/scripts/prefetch_job_images.py\n?? domains/coding/scripts/recover_after_prefetch.py\n?? domains/coding/scripts/recover_after_prefetch.sh\n"
+      },
+      "head": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "605357dc36264f2735ccf3a05f72d903edd657c2\n"
+      },
+      "recent_commits": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "605357dc36264f2735ccf3a05f72d903edd657c2 2026-12-05T08:43:42+00:00 Quarantine 3 GPT cyber-security policy tasks (vulnerable-secret, feal-*) -> 49 Evolve + 32 OOD\n25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e 2026-12-05T03:32:31+00:00 Move Docker network prune into run_eval.sh (fixes unit test mock) and add scaled 50+34x5 comparison script\ncec211512eb847c2d4fed6897923c5cae875ec13 2026-12-05T03:25:23+00:00 Auto-prune empty Docker networks before Harbor jobs and ignore runs_*/\n9e5ec9dac3d319cd15ca55249c6a7a9456e82047 2026-12-05T03:25:21+00:00 Merge feat/rrsi-v2: RRSI-v2.2 (SIM, Task-CoEvolve funnel, Portfolio, Calibrated Critic, Challenger, Meta-Evolver)\n41812554e6ea3c80f45ddd0f282e20dcaa8b5b92 2026-12-05T03:25:21+00:00 Preserve local coding infra hardening (disk guard, run_eval.sh, smoke/eval infra checks)\n64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb 2026-12-04T07:41:45+00:00 v2.2 fixes: Winsorized Hajek weights + frontier floor, aligned Stage-1 ranking & early-abort, heldout retry\n0dc979e998fa6bd3761cb9adbd5d01c0cb1c4882 2026-12-03T03:20:58+00:00 Add infra-missing retry guard to RRSI-v2 Stage-1 evaluation\n4a73e9123490370761d7b6b8a06b3b2fb99f7077 2026-12-02T17:51:23+00:00 v2.1 fixes from A/B comparison: prompt-only CaT trap, tmux output_plumbing signal, Stage-2 retry\n"
+      },
+      "remotes": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "origin\thttps://github.com/google-research/rrsi.git (fetch)\norigin\thttps://github.com/google-research/rrsi.git (push)\n"
+      }
+    },
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot": {
+      "branch": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "main\n"
+      },
+      "dirty_status": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "becc263c801c8c03b79d6d833f3148c451b5067e\n"
+      },
+      "recent_commits": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "becc263c801c8c03b79d6d833f3148c451b5067e 2026-11-25T18:11:33+00:00 Record OpenAI coding pilot results\n5306e1a32d2235512fcc5e7f0cb2a03ca717336b 2026-11-25T17:21:39+00:00 Allow isolated coding task subset pilots\n9e2a02dd134f07509df93399ed77b212f46c069a 2026-11-25T17:06:11+00:00 Support OpenAI-compatible coding experiments\n102c1981b1a16eb63ab97096be347d19dc28e085 2026-11-25T16:41:07+00:00 Import upstream snapshot be50316e1db05914068a973f322770ef08ed7ba1\n"
+      },
+      "remotes": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "origin\t<REMOTE_WORKSPACE>/rrsi (fetch)\norigin\t<REMOTE_WORKSPACE>/rrsi (push)\n"
+      }
+    },
+    "<REMOTE_WORKSPACE>/rrsi-v2": {
+      "branch": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "feat/rrsi-v2\n"
+      },
+      "dirty_status": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "?? runs_cmp/\n?? runs_formal/\n?? scripts/\n"
+      },
+      "head": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb\n"
+      },
+      "recent_commits": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb 2026-12-04T07:41:45+00:00 v2.2 fixes: Winsorized Hajek weights + frontier floor, aligned Stage-1 ranking & early-abort, heldout retry\n0dc979e998fa6bd3761cb9adbd5d01c0cb1c4882 2026-12-03T03:20:58+00:00 Add infra-missing retry guard to RRSI-v2 Stage-1 evaluation\n4a73e9123490370761d7b6b8a06b3b2fb99f7077 2026-12-02T17:51:23+00:00 v2.1 fixes from A/B comparison: prompt-only CaT trap, tmux output_plumbing signal, Stage-2 retry\n141c0f1e461d17a10efa560ff4811f526892e395 2026-12-02T14:34:06+00:00 Use raw_decode fallback in challenger.py for multi-JSON LLM replies\n9673542e83b147938ddaf1a2effb50c2eedc3866 2026-12-02T08:49:09+00:00 Implement RRSI-v2: SIM, Task-CoEvolve funnel, Portfolio, Calibrated Critic, Challenger, Meta-Evolver\n3be07b9c5873ec03909768923eef7aee489f5685 2026-11-27T07:58:43+00:00 Score agent-held dpkg locks as terminal coding failures\nabf39de86973f11d99c7f1f44126be821a4fc560 2026-11-27T07:55:02+00:00 Record agent-induced verifier failures as terminal zeros\n7dfe8a78af13b08eedf39d14d4240e19b36a426b 2026-11-27T05:06:58+00:00 Assemble coding baseline from targeted trial repairs\n"
+      },
+      "remotes": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "origin\thttps://github.com/google-research/rrsi.git (fetch)\norigin\thttps://github.com/google-research/rrsi.git (push)\n"
+      }
+    },
+    "<REMOTE_WORKSPACE>/rrsi_v2_feasibility": {
+      "branch": {
+        "returncode": 128,
+        "stderr": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n",
+        "stdout": ""
+      },
+      "dirty_status": {
+        "returncode": 128,
+        "stderr": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n",
+        "stdout": ""
+      },
+      "head": {
+        "returncode": 128,
+        "stderr": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n",
+        "stdout": ""
+      },
+      "recent_commits": {
+        "returncode": 128,
+        "stderr": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n",
+        "stdout": ""
+      },
+      "remotes": {
+        "returncode": 128,
+        "stderr": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n",
+        "stdout": ""
+      }
+    }
+  },
+  "source_sha256": "d49b14cb6630e64766c5aef066f83b59779a676b2638d6a4f439c9940650d500"
+}

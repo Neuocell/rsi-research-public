@@ -1,0 +1,120 @@
+{
+  "all_jobs_preserved_in": "docs/evidence/job_inventory.json",
+  "experiments": [
+    {
+      "exp_id": "vanilla_reproduction",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs/coding",
+      "track": "repro_tb21_89"
+    },
+    {
+      "exp_id": "scaled_v22",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_scaled/v2_2/coding",
+      "track": "scaled_49evolve_32ood"
+    },
+    {
+      "exp_id": "scaled_vanilla",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_scaled/vanilla/coding",
+      "track": "scaled_49evolve_32ood"
+    },
+    {
+      "exp_id": "ab_vanilla",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding",
+      "track": "ab_cmp_8task_v20"
+    },
+    {
+      "exp_id": "ab_v20",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding",
+      "track": "ab_cmp_8task_v20"
+    },
+    {
+      "exp_id": "formal_v22",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2_2/coding",
+      "track": "formal_16task_v21_v22"
+    },
+    {
+      "exp_id": "formal_vanilla",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding",
+      "track": "formal_16task_v21_v22"
+    },
+    {
+      "exp_id": "formal_v21",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2/coding",
+      "track": "formal_16task_v21_v22"
+    },
+    {
+      "exp_id": "pilot_mixed",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "pilot_coding",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "baseline_base_targeted",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs/coding/jobs/base_targeted",
+      "track": "repro_tb21_89"
+    },
+    {
+      "exp_id": "baseline_base_stable",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs/coding/jobs/base_stable",
+      "track": "repro_tb21_89"
+    },
+    {
+      "exp_id": "baseline_base",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs/coding/jobs/base",
+      "track": "repro_tb21_89"
+    },
+    {
+      "exp_id": "heldout_repeat_best",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_best",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "heldout_repeat_base",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_base",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "exp1_adaptive_eval",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp1_adaptive_eval.json",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "exp1c_turn_replay",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp1c_turn_replay.json",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "exp2_challenger_cat",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp2_challenger_cat.json",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "exp3_portfolio_proposals",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp3_portfolio_proposals.json",
+      "track": "pilot_feasibility"
+    },
+    {
+      "exp_id": "exp4_critic_and_meta",
+      "remote_path": "<REMOTE_WORKSPACE>/rrsi_v2_feasibility/exp4_critic_and_meta.json",
+      "track": "pilot_feasibility"
+    }
+  ],
+  "job_count": 160,
+  "job_roots": [
+    "<REMOTE_WORKSPACE>/rrsi/runs/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi/runs_scaled/v2_2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi/runs_scaled/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2_2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/vanilla/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/ood/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/v2/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding/jobs"
+  ],
+  "normalized_evaluations": 133
+}

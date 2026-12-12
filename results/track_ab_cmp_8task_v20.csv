@@ -1,0 +1,3 @@
+track,exp_id,title,arm,protocol_id,status,task_count,k,model,base_S,best_S,delta_S,base_C,best_C,delta_C_pct,rollouts,duration_sec,best_commit,ood_status,ood_task_count,ood_k,ood_base_S,ood_best_S,ood_base_C,ood_best_C
+ab_cmp_8task_v20,ab_v20,RRSI-v2.0 / ab_v20,RRSI-v2.0,ab_cmp_8task_v20,completed_recorded_rounds,8,2,openai/gpt-6-sol,0.8125,0.8125,0.0,294471.6923076923,294471.6923076923,0.0,24,11697.3,9673542,,,,,,,
+ab_cmp_8task_v20,ab_vanilla,Vanilla RRSI / ab_vanilla,Vanilla RRSI,ab_cmp_8task_v20,completed_recorded_rounds,8,2,openai/gpt-6-sol,0.8125,0.9375,0.125,294471.6923076923,363278.93333333335,23.366334633532325,72,,3bd7d6e,,,,,,,

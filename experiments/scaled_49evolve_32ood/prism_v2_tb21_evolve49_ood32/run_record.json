@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best_commit": null,
+  "duration_sec": null,
+  "exp_id": "prism_v2_tb21_evolve49_ood32",
+  "harness_base_commit": null,
+  "k": null,
+  "model": "openai/gpt-6-sol",
+  "ood_eval": null,
+  "origin": "native",
+  "provider": null,
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_prism_v2",
+  "repo_git_commit": null,
+  "rollouts": null,
+  "rounds": [],
+  "schema_version": 1,
+  "status": "planned",
+  "task_count": null,
+  "track": "scaled_49evolve_32ood"
+}

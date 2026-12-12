@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "providers": {
+    "provider_a": {
+      "base_url_env": "PROVIDER_A_BASE_URL",
+      "api_key_env": "PROVIDER_A_API_KEY"
+    },
+    "provider_b": {
+      "base_url_env": "PROVIDER_B_BASE_URL",
+      "api_key_env": "PROVIDER_B_API_KEY"
+    },
+    "provider_c": {
+      "base_url_env": "PROVIDER_C_BASE_URL",
+      "api_key_env": "PROVIDER_C_API_KEY"
+    }
+  }
+}

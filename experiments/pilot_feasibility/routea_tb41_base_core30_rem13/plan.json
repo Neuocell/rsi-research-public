@@ -1,0 +1,70 @@
+{
+  "arm": "base_25ef34c_envmatched_n4",
+  "exp_id": "routea_tb41_base_core30_rem13",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "tb41_ood_v1_rem13_n4_envmatched",
+  "schema_version": 1,
+  "title": "Route A Base remaining Core30 tasks",
+  "track": "pilot_feasibility",
+  "env_only": true,
+  "worktree": "<REMOTE_WORKSPACE>/rrsi-worktrees/base_env_v2",
+  "remote_dir": "<REMOTE_WORKSPACE>/rrsi/runs_routea_v3/base_tb41_rem13",
+  "task_sets": {
+    "tb41_rem13": [
+      "atrx-vep-crispr",
+      "bun-sourcemap-leak",
+      "cad-model",
+      "ctr-optimization",
+      "embedding-drift-monitor",
+      "layout-config-recreation",
+      "mp-checkpoint-consolidation",
+      "music-harmony",
+      "payments-pipeline-fix",
+      "photonic-waveguide-routing",
+      "pretrain-shard-corruption",
+      "production-planning",
+      "risk-scorer-replay"
+    ]
+  },
+  "provider": "provider_a",
+  "k": 1,
+  "n": 4,
+  "repair_n": 2,
+  "symmetric_env": {
+    "RRSI_APT_MIRROR": "mirrors.ustc.edu.cn",
+    "RRSI_PIP_MIRROR": "https://mirrors.ustc.edu.cn/pypi/simple",
+    "RRSI_PERSIST_MIRRORS": "1",
+    "LITELLM_LOCAL_MODEL_COST_MAP": "True"
+  },
+  "tb41_agent_timeout_multiplier": 0.125,
+  "task_count": 13,
+  "harness_base_commit": "25ef34c",
+  "worktree_base_commit": "699dd65",
+  "question": "Does a shared domestic package environment and fixed n=4 reduce setup failures while preserving measurable task success?",
+  "hypothesis": "Completing remaining Base tasks and re-evaluating Prism under the same new environment reduces infrastructure missingness; improvement in task success is not assumed.",
+  "budget": {
+    "primary_trials": 13,
+    "max_repair_trials": 13,
+    "repair_passes": 1,
+    "evolution_rollouts": 0,
+    "tb41_agent_timeout_sec": 3600,
+    "tb21_timeout": "unchanged dataset default",
+    "aggregate_token_budget": null,
+    "dollar_budget": null,
+    "cost_accounting": "record primary and repair separately; no unknown measurements imputed"
+  },
+  "stop_conditions": [
+    "Fail before launch if release/plan uncommitted or dirty",
+    "Require all Core30 images cached; never pull or prune",
+    "Require fixed n=4 headroom; repair n=2 once for classified infrastructure failure",
+    "Stop on configuration/setup mismatch; preserve missing denominator",
+    "No automatic retries for valid reward zero; no implicit resume"
+  ],
+  "comparison_limit": "New Base rem13 and Prism share mirrors/concurrency/timeout, but historical Base17 did not. Combined Base30 is a mixed-environment completion anchor, not a fully environment-matched causal baseline.",
+  "metrics": [
+    "pass_count/total_trials with missing slots",
+    "positive valid token C and token_n",
+    "all trajectory tokens and attempt costs separately",
+    "wall time, infra types, mirror configuration and timeout provenance"
+  ]
+}

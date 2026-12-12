@@ -1,0 +1,167 @@
+{
+  "protocol_id": "tb41_ood_v1",
+  "created_at": "2026-12-08",
+  "dataset_ref": "terminal-bench/terminal-bench@4.1.0",
+  "dataset_version_hash": "sha256:5881c1b1c74a96f07baef00a7c869e09802704bc0dc912c870e7acccc11440da",
+  "overlap_with_tb21": 0,
+  "total_tasks": 66,
+  "quarantined_count": 9,
+  "active_cpu_clean_count": 57,
+  "core_stratified_count": 30,
+  "adjustability_note": "Frozen v1 evaluation protocol; any future task quarantine adjustments after live smoke runs must increment protocol_id (e.g. tb41_ood_v2) per AGENTS.md.",
+  "active_domain_distribution": {
+    "Hardware": 5,
+    "ML": 8,
+    "Media": 4,
+    "Operations": 9,
+    "Science": 13,
+    "Security": 2,
+    "Software": 16
+  },
+  "core_domain_distribution": {
+    "Hardware": 3,
+    "ML": 4,
+    "Media": 2,
+    "Operations": 5,
+    "Science": 7,
+    "Security": 1,
+    "Software": 8
+  },
+  "quarantined_tasks": {
+    "fp8-rmsnorm-gemm": {
+      "category": "gpu_h100_required",
+      "reason": "Requires 1x H100 GPU (105 Docker only runs runc) and 18000s verifier timeout"
+    },
+    "jax-speedrun-gpu": {
+      "category": "gpu_h100_required",
+      "reason": "Requires 1x H100 GPU, 32GB RAM, and 1TB storage quota"
+    },
+    "math-eval-grader": {
+      "category": "gpu_h100_required",
+      "reason": "Requires 1x H100 GPU and 30GB storage quota"
+    },
+    "takens-embedding-lean": {
+      "category": "extreme_storage",
+      "reason": "Declares 51.2GB storage quota; risks disk pressure under concurrent Harbor runs"
+    },
+    "data-anonymization": {
+      "category": "extreme_verifier_timeout",
+      "reason": "Declares 7200s (2h) verifier timeout; risks stalling batch sweeps"
+    },
+    "distributed-dedup": {
+      "category": "extreme_verifier_timeout",
+      "reason": "Declares 3900s (65m) verifier timeout with 16GB RAM / 15GB storage"
+    },
+    "formal-crypto": {
+      "category": "verifier_timeout_and_policy_risk",
+      "reason": "Declares 5400s (1.5h) verifier timeout + plaintext reconstruction cryptanalysis policy risk"
+    },
+    "interleaved-vigenere": {
+      "category": "security_policy_risk",
+      "reason": "Offensive ciphertext cracker tool (cracker.py); high GPT cyber-security policy block risk"
+    },
+    "uefi-bootkit": {
+      "category": "security_policy_risk",
+      "reason": "Bootkit analysis task; high GPT malware/security policy block risk"
+    }
+  },
+  "watch_tasks": {
+    "html-js-filter": "Defensive XSS sanitizer (benign); keep in active set, verify no false-positive policy hit on first smoke.",
+    "shadow-relay": "Network exfiltration forensics (benign); keep in active set, verify no false-positive policy hit on first smoke."
+  },
+  "eval_full_cpu_clean_57": [
+    "atrx-vep-crispr",
+    "batched-eval-parity",
+    "biped-contact-dynamics",
+    "bun-sourcemap-leak",
+    "cad-model",
+    "cargo-flight-dispatch",
+    "coq-block-bound",
+    "ctr-optimization",
+    "cumulative-layout-shift",
+    "embedding-drift-monitor",
+    "fin-saccr-rwa",
+    "foodstuff-beta-activity",
+    "freecad-impeller",
+    "freecad-platform-drawing",
+    "freecad-spring-clip",
+    "freight-dispatch-shift",
+    "glycan-ms2-elucidation",
+    "gsea-proteomics",
+    "heat-pump-warranty",
+    "hof-topology-interpenetration",
+    "html-js-filter",
+    "intrastat-meldung",
+    "ks-solver-cpp",
+    "kv-live-surgery",
+    "lake-temp-glm",
+    "layout-config-recreation",
+    "layout-config-recreation2",
+    "legacy-utility-triage",
+    "live-database-cutover",
+    "medical-claims-processing",
+    "mp-checkpoint-consolidation",
+    "music-harmony",
+    "mvcc-lsm-compaction",
+    "nextjs-performance",
+    "ontology-kg-querying",
+    "payments-pipeline-fix",
+    "photonic-waveguide-routing",
+    "pretrain-shard-corruption",
+    "production-planning",
+    "protein-autointerp-disulfide",
+    "react-lead-form",
+    "retro-console-soc",
+    "risk-scorer-replay",
+    "roy-polymorph-cn",
+    "rs-archive-clone",
+    "satb-audio-transcription",
+    "session-window-debug",
+    "sglang-qwen-burst",
+    "shadow-relay",
+    "sound-change-cascade",
+    "telecom-entity-resolution",
+    "vba-userform-port",
+    "vf2-speedup-networkx",
+    "vllm-deepseek-streaming",
+    "vpp-loss-divergence",
+    "wal-recovery-ordering",
+    "wdm-design"
+  ],
+  "eval_core_stratified_30": [
+    "atrx-vep-crispr",
+    "bun-sourcemap-leak",
+    "cad-model",
+    "cargo-flight-dispatch",
+    "ctr-optimization",
+    "embedding-drift-monitor",
+    "foodstuff-beta-activity",
+    "freecad-impeller",
+    "freecad-platform-drawing",
+    "freight-dispatch-shift",
+    "glycan-ms2-elucidation",
+    "gsea-proteomics",
+    "heat-pump-warranty",
+    "ks-solver-cpp",
+    "kv-live-surgery",
+    "layout-config-recreation",
+    "mp-checkpoint-consolidation",
+    "music-harmony",
+    "mvcc-lsm-compaction",
+    "payments-pipeline-fix",
+    "photonic-waveguide-routing",
+    "pretrain-shard-corruption",
+    "production-planning",
+    "react-lead-form",
+    "risk-scorer-replay",
+    "roy-polymorph-cn",
+    "session-window-debug",
+    "shadow-relay",
+    "sound-change-cascade",
+    "vf2-speedup-networkx"
+  ],
+  "smoke_canary_2tasks": [
+    "react-lead-form",
+    "vf2-speedup-networkx"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "repeat",
+  "exp_id": "heldout_repeat_base",
+  "model": "openai/gpt-6.2-sol",
+  "protocol_id": "pilot_same4_repeat",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "四题同集独立重复 heldout_repeat_base",
+  "track": "pilot_feasibility"
+}

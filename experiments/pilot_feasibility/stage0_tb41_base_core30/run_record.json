@@ -1,0 +1,131 @@
+{
+  "audit_details": {
+    "idle_loop": {
+      "manually_stopped": true,
+      "steps": 515,
+      "task": "layout-config-recreation",
+      "timeout_sec": 28800,
+      "tokens_approx": 152500000,
+      "wall_hours_approx": 3
+    },
+    "later_cache": "9 remaining images pre-pulled 2026-12-09; does not retroactively complete this anchor",
+    "missing": 13,
+    "missing_accounting_note": "13 missing is authoritative; idle-loop case is not added as a fourteenth missing slot; full membership unavailable",
+    "policy_blocks": 0,
+    "proxy_timeout": "127.0.0.1:7892",
+    "valid_evaluated": 17
+  },
+  "audit_provenance": {
+    "audit_date": "2026-12-09",
+    "source": "operator-supplied audited 105 results; no SSH or independent raw-log verification in this registration"
+  },
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": 431056.1,
+    "S": 0.13333333333333333,
+    "missing": 13,
+    "pass_count": 4,
+    "token_median": 239851,
+    "token_n": 17,
+    "token_p90": 1081750,
+    "total_trials": 30
+  },
+  "best_commit": "699dd65",
+  "duration_sec": null,
+  "exp_id": "stage0_tb41_base_core30",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "k": 1,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-08T15:18:28Z",
+  "ood_eval": null,
+  "origin": "native",
+  "paired_cached_subset": {
+    "k": 1,
+    "metric": {
+      "C": 431056.1,
+      "S": 0.23529411764705882,
+      "missing": 0,
+      "pass_count": 4,
+      "token_median": 239851,
+      "token_n": 17,
+      "token_p90": 1081750,
+      "total_trials": 17
+    },
+    "protocol_id": "tb41_ood_v1_cached17_audit_20261209",
+    "task_count": 17,
+    "task_ids": null,
+    "task_ids_note": "Exact 17 IDs not supplied; alignment asserted by audit, not independently reverified"
+  },
+  "passing_tasks": {
+    "heat-pump-warranty": {
+      "tokens": 1651460,
+      "wall_sec": 589.6
+    },
+    "session-window-debug": {
+      "tokens": 50789,
+      "wall_sec": 106.7
+    },
+    "shadow-relay": {
+      "tokens": 244097,
+      "wall_sec": 166.8
+    },
+    "sound-change-cascade": {
+      "tokens": 1081750,
+      "wall_sec": 453.6
+    }
+  },
+  "protocol_id": "tb41_ood_v1_core30",
+  "provider": "provider_a",
+  "remote_host": "remote-runner",
+  "remote_jobs": [
+    "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/jobs/tb41_base_core30",
+    "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/jobs/tb41_base_core30_rep1",
+    "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/jobs/tb41_base_core30_rep2"
+  ],
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/jobs/tb41_base_core30",
+  "repo_git_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "rollouts": null,
+  "rounds": [],
+  "schema_version": 1,
+  "status": "completed_partial_17of30",
+  "task_count": 30,
+  "tb21_repair2_clean_check": {
+    "S": 1.0,
+    "effective_n": 2,
+    "infra_errors": [],
+    "job_name": "tb21_base_repair2",
+    "mean_C": 57118.0,
+    "missing": 0,
+    "missing_tasks": [],
+    "n_tasks": 2,
+    "passes": 2,
+    "per_task": {
+      "bn-fit-modify": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 47644,
+        "trial_dir": "bn-fit-modify__b3vPvfr"
+      },
+      "winning-avg-corewars": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 1.0,
+        "tokens": 66592,
+        "trial_dir": "winning-avg-corewars__TJChC3k"
+      }
+    },
+    "rc": 0,
+    "token_n": 2,
+    "var_free_after_gib": 116.89,
+    "wall_s": 181.4
+  },
+  "track": "pilot_feasibility"
+}

@@ -1,0 +1,78 @@
+{
+  "base": {
+    "C": 367245.0,
+    "S": 0.0,
+    "missing": 0,
+    "pass_count": 0,
+    "token_n": 2,
+    "total_trials": 2
+  },
+  "baseline": {
+    "C": null,
+    "S": null,
+    "pass_count": null,
+    "total_trials": null
+  },
+  "best": {
+    "C": 367245.0,
+    "S": 0.0,
+    "commit": "25ef34c",
+    "missing": 0,
+    "pass_count": 0,
+    "token_n": 2,
+    "total_trials": 2
+  },
+  "best_commit": null,
+  "duration_sec": 1244.6,
+  "exp_id": "stage0_tb41_smoke_2task",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "k": 1,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-08T15:18:28Z",
+  "ood_eval": null,
+  "origin": "native",
+  "protocol_id": "stage0_tb41_smoke2_v1",
+  "provider": "provider_a (https://api.provider-a.example/v1)",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi/runs_stage0_v3/tb41_smoke2",
+  "repo_git_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "rollouts": 2,
+  "rounds": [],
+  "schema_version": 1,
+  "stage0_metrics": {
+    "S": 0.0,
+    "effective_n": 2,
+    "infra_errors": [],
+    "job_name": "tb41_smoke2",
+    "mean_C": 367245.0,
+    "missing": 0,
+    "missing_tasks": [],
+    "n_tasks": 2,
+    "passes": 0,
+    "per_task": {
+      "react-lead-form": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 0.0,
+        "tokens": 455122,
+        "trial_dir": "react-lead-form__ewiKEqF"
+      },
+      "vf2-speedup-networkx": {
+        "exc_msg": "",
+        "exc_type": null,
+        "missing": false,
+        "reward": 0.0,
+        "tokens": 279368,
+        "trial_dir": "vf2-speedup-networkx__2ouaN49"
+      }
+    },
+    "rc": 0,
+    "token_n": 2,
+    "var_free_after_gib": 116.95,
+    "wall_s": 1244.6
+  },
+  "status": "completed",
+  "task_count": 2,
+  "track": "pilot_feasibility"
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "Vanilla RRSI",
+  "exp_id": "vanilla_reproduction",
+  "model": "openai/gpt-6.2-sol",
+  "protocol_id": "repro_tb21_89",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "Vanilla RRSI / vanilla_reproduction",
+  "track": "repro_tb21_89"
+}

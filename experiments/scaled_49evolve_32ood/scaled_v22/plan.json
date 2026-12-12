@@ -1,0 +1,10 @@
+{
+  "arm": "RRSI-v2.2",
+  "exp_id": "scaled_v22",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "scaled_49evolve_32ood",
+  "schema_version": 1,
+  "source": "docs/evidence/audit_manifest.json",
+  "title": "RRSI-v2.2 / scaled_v22",
+  "track": "scaled_49evolve_32ood"
+}

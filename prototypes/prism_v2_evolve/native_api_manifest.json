@@ -1,0 +1,173 @@
+{
+  "rrsi/loop.py": {
+    "sha256_lf": "aa72814a8ed447e36255037ca8bb9fd55d13c51fae30e72ac8dbdf8115dd03c9",
+    "signatures": {
+      "log": "arguments(posonlyargs=[], args=[arg(arg='domain', annotation=Name(id='str', ctx=Load())), arg(arg='msg', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.__init__": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='domain'), arg(arg='cfg', annotation=Name(id='RRSIConfig', ctx=Load())), arg(arg='repo', annotation=Name(id='Path', ctx=Load())), arg(arg='runs_root', annotation=Name(id='Path', ctx=Load())), arg(arg='branch', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "Run.frontier": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.save_frontier": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='fr', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.delta": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.eval_path": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='job', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.incumbent_eval": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='fr', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.ensure_branch": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.checkout": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='name', annotation=Name(id='str', ctx=Load())), arg(arg='start', annotation=Name(id='str', ctx=Load())), arg(arg='branch', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "Run.harness_tree": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='ref', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.build_traces": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='job', annotation=Name(id='str', ctx=Load())), arg(arg='per_task', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.scoreboard": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.attribute": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='variant', annotation=Name(id='str', ctx=Load())), arg(arg='edits', annotation=Name(id='list', ctx=Load())), arg(arg='inc', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='cand', annotation=Name(id='EvalResult', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.baseline": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='job', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value='base')])",
+      "Run.calibrate": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='jobs', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.heldout": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='label', annotation=Name(id='str', ctx=Load())), arg(arg='ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='ref', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='k', annotation=BinOp(left=Name(id='int', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=None)])",
+      "Run.round": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='dry_run', annotation=Name(id='bool', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=False)])",
+      "Run.readjudicate": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run.reevaluate": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='variants', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "Run._draft": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t'), arg(arg='vid'), arg(arg='rdir'), arg(arg='report'), arg(arg='digests'), arg(arg='traces'), arg(arg='inc_ev'), arg(arg='budget'), arg(arg='explore'), arg(arg='reserved'), arg(arg='prune'), arg(arg='hist_rows'), arg(arg='skill_md'), arg(arg='patterns_md'), arg(arg='slot_brief', annotation=Name(id='str', ctx=Load())), arg(arg='sim_context', annotation=Name(id='str', ctx=Load())), arg(arg='meta_guidance', annotation=Name(id='str', ctx=Load())), arg(arg='fast_smoke_only', annotation=Name(id='bool', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=''), Constant(value=''), Constant(value=''), Constant(value=False)])",
+      "Run._evaluate": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='c', annotation=Name(id='Candidate', ctx=Load())), arg(arg='rdir', annotation=Name(id='Path', ctx=Load())), arg(arg='ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run._fast_smoke": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='wt', annotation=Name(id='Path', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run._stage2_confirm_reuse": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='c', annotation=Name(id='Candidate', ctx=Load())), arg(arg='rdir', annotation=Name(id='Path', ctx=Load())), arg(arg='all_ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='s1_ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='s1_job', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Run._round_v2": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='dry_run', annotation=Name(id='bool', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=False)])",
+      "stage1_select_for_stage2": "arguments(posonlyargs=[], args=[arg(arg='stage1_pool', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='Candidate', ctx=Load()), ctx=Load())), arg(arg='stage1_metrics', annotation=Subscript(value=Name(id='dict', ctx=Load()), slice=Tuple(elts=[Name(id='str', ctx=Load()), Name(id='dict', ctx=Load())], ctx=Load()), ctx=Load())), arg(arg='incumbent_counts', annotation=Subscript(value=Name(id='dict', ctx=Load()), slice=Tuple(elts=[Name(id='str', ctx=Load()), Name(id='int', ctx=Load())], ctx=Load()), ctx=Load())), arg(arg='delta', annotation=Name(id='float', ctx=Load())), arg(arg='cfg', annotation=Name(id='RRSIConfig', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "rrsi/config.py": {
+    "sha256_lf": "20c3a3a97332edabbe937b7ea67da8be63688de337867a465eca7e5342fa5ec4",
+    "signatures": {
+      "RRSIConfig.load": "arguments(posonlyargs=[], args=[arg(arg='cls'), arg(arg='path', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], kwonlyargs=[], kw_defaults=[], kwarg=arg(arg='overrides'), defaults=[])",
+      "RRSIConfig.dump": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "rrsi/llm.py": {
+    "sha256_lf": "dd301fbf7f06836753c2a47a1135fca07c499e8900e98a447afb1f19064e529b",
+    "signatures": {
+      "_client_for": "arguments(posonlyargs=[], args=[arg(arg='idx', annotation=Name(id='int', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_openai_client": "arguments(posonlyargs=[], args=[], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "extract_json": "arguments(posonlyargs=[], args=[arg(arg='text', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "generate": "arguments(posonlyargs=[], args=[arg(arg='prompt', annotation=Name(id='str', ctx=Load())), arg(arg='system', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='max_retries', annotation=Name(id='int', ctx=Load())), arg(arg='json_only', annotation=Name(id='bool', ctx=Load())), arg(arg='model', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='max_tokens', annotation=Name(id='int', ctx=Load())), arg(arg='cache_prefix', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=6), Constant(value=False), Constant(value=None), Name(id='MAX_TOKENS', ctx=Load()), Constant(value=None)])"
+    }
+  },
+  "rrsi/propose.py": {
+    "sha256_lf": "65d71c4d53d7eda8a2eee8a00f7c48c5a0f867a3a3320add8e262a03a994a9d1",
+    "signatures": {
+      "Workspace.__init__": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='harness_dir', annotation=Name(id='Path', ctx=Load())), arg(arg='source_exts', annotation=Name(id='set', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace._safe": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='rel', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace.list_files": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace.read": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='rel', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace.edit": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='rel', annotation=Name(id='str', ctx=Load())), arg(arg='old', annotation=Name(id='str', ctx=Load())), arg(arg='new', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace.write": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='rel', annotation=Name(id='str', ctx=Load())), arg(arg='content', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Workspace.dump": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_list_traces": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='traces', annotation=Name(id='dict', ctx=Load())), arg(arg='per_task', annotation=Name(id='dict', ctx=Load())), arg(arg='findings', annotation=Name(id='list', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_read_trace": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='traces', annotation=Name(id='dict', ctx=Load())), arg(arg='task_id'), arg(arg='from_step'), arg(arg='to_step'), arg(arg='cache', annotation=Name(id='dict', ctx=Load())), arg(arg='detail', annotation=Name(id='bool', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "propose": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='harness_dir', annotation=Name(id='Path', ctx=Load())), arg(arg='report', annotation=Name(id='dict', ctx=Load())), arg(arg='history_rows', annotation=Name(id='list', ctx=Load())), arg(arg='skill_md', annotation=Name(id='str', ctx=Load())), arg(arg='patterns_md', annotation=Name(id='str', ctx=Load())), arg(arg='budget', annotation=Name(id='int', ctx=Load())), arg(arg='explore', annotation=Name(id='dict', ctx=Load())), arg(arg='reserved_slot', annotation=Name(id='bool', ctx=Load())), arg(arg='prune_set', annotation=Name(id='list', ctx=Load())), arg(arg='traces', annotation=BinOp(left=Name(id='dict', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='per_task', annotation=BinOp(left=Name(id='dict', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='findings', annotation=BinOp(left=Name(id='list', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='scoreboard', annotation=BinOp(left=Name(id='list', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='variant_brief', annotation=Name(id='str', ctx=Load())), arg(arg='repair_brief', annotation=BinOp(left=Name(id='dict', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='model', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='sim_context', annotation=Name(id='str', ctx=Load())), arg(arg='meta_guidance', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=None), Constant(value=None), Constant(value=None), Constant(value=''), Constant(value=None), Constant(value=None), Constant(value=''), Constant(value='')])"
+    }
+  },
+  "rrsi/critic.py": {
+    "sha256_lf": "b3e51ec0756cb00c244e2e252f098b07474eb2c2324abe5b1e2b98925dd1b2e0",
+    "signatures": {
+      "precheck": "arguments(posonlyargs=[], args=[arg(arg='diff', annotation=Name(id='str', ctx=Load())), arg(arg='domain_patterns', annotation=Name(id='list', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "review": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='diff', annotation=Name(id='str', ctx=Load())), arg(arg='summary', annotation=Name(id='str', ctx=Load())), arg(arg='targets_mode', annotation=Name(id='str', ctx=Load())), arg(arg='edits', annotation=BinOp(left=Name(id='list', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='state_files', annotation=Name(id='str', ctx=Load())), arg(arg='model', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=''), Constant(value=None)])",
+      "review_calibrated": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='diff', annotation=Name(id='str', ctx=Load())), arg(arg='summary', annotation=Name(id='str', ctx=Load())), arg(arg='edits', annotation=BinOp(left=Name(id='list', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='sim_antipatterns', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='model', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=None), Constant(value=None)])"
+    }
+  },
+  "rrsi/evaluate.py": {
+    "sha256_lf": "e361eb0de5c56a70493757bf1036290b230ab7cacfe88f3ac86b5a36cbfead2f",
+    "signatures": {
+      "TaskResult.__post_init__": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "TaskResult.mean": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "EvalResult.to_json": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "EvalResult.from_json": "arguments(posonlyargs=[], args=[arg(arg='cls'), arg(arg='d', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "EvalResult.save": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='path', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "EvalResult.load": "arguments(posonlyargs=[], args=[arg(arg='cls'), arg(arg='path', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "aggregate": "arguments(posonlyargs=[], args=[arg(arg='job', annotation=Name(id='str', ctx=Load())), arg(arg='k', annotation=Name(id='int', ctx=Load())), arg(arg='per_task', annotation=Name(id='dict', ctx=Load())), arg(arg='extra', annotation=BinOp(left=Name(id='dict', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "evaluate": "arguments(posonlyargs=[], args=[arg(arg='domain'), arg(arg='root', annotation=Name(id='Path', ctx=Load())), arg(arg='runs_dir', annotation=Name(id='Path', ctx=Load())), arg(arg='job', annotation=Name(id='str', ctx=Load())), arg(arg='ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='k', annotation=Name(id='int', ctx=Load())), arg(arg='log_prefix', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value='')])",
+      "relative_cost_change": "arguments(posonlyargs=[], args=[arg(arg='C_cand', annotation=BinOp(left=Name(id='float', ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='C_inc', annotation=BinOp(left=Name(id='float', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "rrsi/selection.py": {
+    "sha256_lf": "5142043947117e3a28167fdbdddf824293e7a79bdb5f7e90a4ebc908bed7d663",
+    "signatures": {
+      "Candidate.components": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "Decision.to_json": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "cost_rule": "arguments(posonlyargs=[], args=[arg(arg='delta_S', annotation=Name(id='float', ctx=Load())), arg(arg='delta_C', annotation=Name(id='float', ctx=Load())), arg(arg='nov', annotation=Name(id='int', ctx=Load())), arg(arg='delta', annotation=Name(id='float', ctx=Load())), arg(arg='cfg')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "judge": "arguments(posonlyargs=[], args=[arg(arg='cand', annotation=Name(id='Candidate', ctx=Load())), arg(arg='incumbent', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='S_star', annotation=Name(id='float', ctx=Load())), arg(arg='delta', annotation=Name(id='float', ctx=Load())), arg(arg='cfg'), arg(arg='incumbent_counts', annotation=Name(id='dict', ctx=Load())), arg(arg='guards', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "select_round": "arguments(posonlyargs=[], args=[arg(arg='cands', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='Candidate', ctx=Load()), ctx=Load())), arg(arg='incumbent', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='S_star', annotation=Name(id='float', ctx=Load())), arg(arg='delta', annotation=Name(id='float', ctx=Load())), arg(arg='cfg'), arg(arg='incumbent_counts', annotation=Name(id='dict', ctx=Load())), arg(arg='guard_fn')], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])"
+    }
+  },
+  "rrsi/adaptive_eval.py": {
+    "sha256_lf": "8b1be7482a0d70899cc6048e6154b61c580942f566ebdc84e01b37431ffcfe6b",
+    "signatures": {
+      "TaskStats.__init__": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='path', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "TaskStats.load": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "TaskStats.save": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='data', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "TaskStats.update": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='quarantine_ids', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "TaskStats.empirical_means": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='all_ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='inc_ev', annotation=BinOp(left=Name(id='EvalResult', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "select_stage1_subset": "arguments(posonlyargs=[], args=[arg(arg='all_ids', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='inc_ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='stats', annotation=Name(id='TaskStats', ctx=Load())), arg(arg='predicted_affected', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='mode_tasks', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='max_frontier', annotation=Name(id='int', ctx=Load())), arg(arg='n_sentinel', annotation=Name(id='int', ctx=Load())), arg(arg='seed', annotation=Name(id='int', ctx=Load())), arg(arg='min_frontier', annotation=Name(id='int', ctx=Load())), arg(arg='max_weight', annotation=Name(id='float', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None), Constant(value=None), Constant(value=20), Constant(value=4), Constant(value=0), Constant(value=3), Constant(value=2.0)])",
+      "anchored_diff_estimate": "arguments(posonlyargs=[], args=[arg(arg='cand_ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='inc_ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='subset_spec', annotation=Name(id='dict', ctx=Load())), arg(arg='total_tasks', annotation=Name(id='int', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "diff_similarity": "arguments(posonlyargs=[], args=[arg(arg='diff_a', annotation=Name(id='str', ctx=Load())), arg(arg='diff_b', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "rrsi/sim.py": {
+    "sha256_lf": "07fae94c0932e4da12c7d7d23e69b308e6e1612918d0f22dbd461b6699c1a7de",
+    "signatures": {
+      "SIMStore.__init__": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='path', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "SIMStore.load": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "SIMStore.save": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='data', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "SIMStore.rebuild": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='history_records', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='dict', ctx=Load()), ctx=Load())), arg(arg='attribution_rows', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='dict', ctx=Load()), ctx=Load())), arg(arg='contrastive_pairs', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='dict', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "SIMStore.render_for_proposer": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='max_chars', annotation=Name(id='int', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=6000)])",
+      "mine_contrastive": "arguments(posonlyargs=[], args=[arg(arg='cand_label', annotation=Name(id='str', ctx=Load())), arg(arg='inc_label', annotation=Name(id='str', ctx=Load())), arg(arg='inc_ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='cand_ev', annotation=Name(id='EvalResult', ctx=Load())), arg(arg='threshold', annotation=Name(id='float', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=0.45)])"
+    }
+  },
+  "rrsi/meta_evolve.py": {
+    "sha256_lf": "eaf66b5e3420dc4ec92a4e2274750e50cf6f5f295799c3b7340285b04d6d1404",
+    "signatures": {
+      "build_portfolio_slots": "arguments(posonlyargs=[], args=[arg(arg='m_gen', annotation=Name(id='int', ctx=Load())), arg(arg='budget', annotation=Name(id='int', ctx=Load())), arg(arg='untried', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='meta_state', annotation=BinOp(left=Name(id='dict', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "record_meta_metrics": "arguments(posonlyargs=[], args=[arg(arg='path', annotation=Name(id='Path', ctx=Load())), arg(arg='t', annotation=Name(id='int', ctx=Load())), arg(arg='metrics', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "load_meta_metrics": "arguments(posonlyargs=[], args=[arg(arg='path', annotation=Name(id='Path', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "meta_reflect": "arguments(posonlyargs=[], args=[arg(arg='metrics_rows', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='dict', ctx=Load()), ctx=Load())), arg(arg='sim_text', annotation=Name(id='str', ctx=Load())), arg(arg='guidance_path', annotation=Name(id='Path', ctx=Load())), arg(arg='state_path', annotation=Name(id='Path', ctx=Load())), arg(arg='model', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])"
+    }
+  },
+  "rrsi/gitops.py": {
+    "sha256_lf": "38193c374a5fddff5c41184c200b2ee227fa1c75abdd8f5f1057f76bc38ed520",
+    "signatures": {
+      "sh": "arguments(posonlyargs=[], args=[arg(arg='cmd', annotation=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load())), arg(arg='cwd', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load()))), arg(arg='check', annotation=Name(id='bool', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=False)])",
+      "git": "arguments(posonlyargs=[], args=[arg(arg='cwd', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Name(id='str', ctx=Load())))], vararg=arg(arg='args', annotation=Name(id='str', ctx=Load())), kwonlyargs=[arg(arg='check', annotation=Name(id='bool', ctx=Load()))], kw_defaults=[Constant(value=False)], defaults=[])",
+      "head": "arguments(posonlyargs=[], args=[arg(arg='cwd')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "rev": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='ref', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "tree_hash": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='ref', annotation=Name(id='str', ctx=Load())), arg(arg='path', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "branch_exists": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='name', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "ensure_branch": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='name', annotation=Name(id='str', ctx=Load())), arg(arg='start', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value='HEAD')])",
+      "worktree_add": "arguments(posonlyargs=[], args=[arg(arg='repo', annotation=Name(id='Path', ctx=Load())), arg(arg='path', annotation=Name(id='Path', ctx=Load())), arg(arg='branch', annotation=Name(id='str', ctx=Load())), arg(arg='start', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "worktree_remove": "arguments(posonlyargs=[], args=[arg(arg='repo', annotation=Name(id='Path', ctx=Load())), arg(arg='path', annotation=Name(id='Path', ctx=Load())), arg(arg='branch', annotation=BinOp(left=Name(id='str', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "is_clean": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='path', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "revert_path": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='path', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "diff_with_new_files": "arguments(posonlyargs=[], args=[arg(arg='cwd', annotation=Name(id='Path', ctx=Load())), arg(arg='path', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "commit_path": "arguments(posonlyargs=[], args=[arg(arg='cwd'), arg(arg='path', annotation=Name(id='str', ctx=Load())), arg(arg='msg', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "fast_forward": "arguments(posonlyargs=[], args=[arg(arg='repo', annotation=Name(id='Path', ctx=Load())), arg(arg='branch', annotation=Name(id='str', ctx=Load())), arg(arg='commit', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "domains/coding/adapter.py": {
+    "sha256_lf": "d0a185e66f1f316140c4d1bef63eeb1bf7abe0067f49fc222ff5447db1b5126c",
+    "signatures": {
+      "_load_result": "arguments(posonlyargs=[], args=[arg(arg='trial_dir', annotation=Name(id='Path', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_short": "arguments(posonlyargs=[], args=[arg(arg='result', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_reward": "arguments(posonlyargs=[], args=[arg(arg='result', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "_verifier_hit_agent_dpkg_lock": "arguments(posonlyargs=[], args=[arg(arg='trial_dir', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "infra_failure": "arguments(posonlyargs=[], args=[arg(arg='result', annotation=Name(id='dict', ctx=Load())), arg(arg='trial_dir', annotation=BinOp(left=Name(id='Path', ctx=Load()), op=BitOr(), right=Constant(value=None)))], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "_tokens": "arguments(posonlyargs=[], args=[arg(arg='result', annotation=Name(id='dict', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.__init__": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.evolve_ids": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.heldout_ids": "arguments(posonlyargs=[], args=[arg(arg='self')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.smoke_ids": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='incumbent_per_task')], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=None)])",
+      "CodingDomain._harbor": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='root', annotation=Name(id='Path', ctx=Load())), arg(arg='runs_dir', annotation=Name(id='Path', ctx=Load())), arg(arg='job', annotation=Name(id='str', ctx=Load())), arg(arg='ids', annotation=BinOp(left=Subscript(value=Name(id='list', ctx=Load()), slice=Name(id='str', ctx=Load()), ctx=Load()), op=BitOr(), right=Constant(value=None))), arg(arg='k', annotation=Name(id='int', ctx=Load())), arg(arg='dataset', annotation=Name(id='str', ctx=Load())), arg(arg='log_prefix', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.run": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='root'), arg(arg='runs_dir'), arg(arg='job'), arg(arg='ids'), arg(arg='k'), arg(arg='log_prefix')], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value='')])",
+      "CodingDomain._trials": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='runs_dir', annotation=Name(id='Path', ctx=Load())), arg(arg='job', annotation=Name(id='str', ctx=Load()))], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.score": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='runs_dir'), arg(arg='job'), arg(arg='ids'), arg(arg='k')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.load_trial": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='runs_dir'), arg(arg='job'), arg(arg='task_id'), arg(arg='trial')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.render_trace": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='rec'), arg(arg='detail')], kwonlyargs=[], kw_defaults=[], defaults=[Constant(value=False)])",
+      "CodingDomain.task_row": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='task_id'), arg(arg='rec'), arg(arg='tr')], kwonlyargs=[], kw_defaults=[], defaults=[])",
+      "CodingDomain.smoke": "arguments(posonlyargs=[], args=[arg(arg='self'), arg(arg='root'), arg(arg='runs_dir'), arg(arg='job'), arg(arg='ids')], kwonlyargs=[], kw_defaults=[], defaults=[])"
+    }
+  },
+  "domains/coding/scripts/run_eval.sh": {
+    "sha256_lf": "3ced10fe8c9b371981718b0bddffc4a962f9c6fb66226d5977455cc18606a082"
+  }
+}

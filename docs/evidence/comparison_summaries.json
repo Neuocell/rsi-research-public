@@ -1,0 +1,820 @@
+{
+  "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/comparison_summary.json": {
+    "model": "openai/gpt-6-sol",
+    "rrsi_v2": {
+      "arm": "RRSI-v2",
+      "base_C": 294471.7,
+      "base_S": 0.8125,
+      "delta_C_pct": 0.0,
+      "delta_S": 0.0,
+      "distinct_components": [
+        "prompt"
+      ],
+      "eval_rollouts": 24,
+      "final_C": 294471.7,
+      "final_S": 0.8125,
+      "proposals_accepted": 0,
+      "proposals_drafted": 8,
+      "smoke_rollouts": 0,
+      "total_rollouts": 24,
+      "trajectory": [
+        {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "rollouts_spent": 0,
+          "t": 1,
+          "wall_s": 110.6
+        },
+        {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "rollouts_spent": 24,
+          "t": 2,
+          "wall_s": 11567.2
+        }
+      ],
+      "wall_s": 11697.3
+    },
+    "tasks": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "vanilla": {
+      "arm": "Vanilla RRSI",
+      "base_C": 294471.7,
+      "base_S": 0.8125,
+      "delta_C_pct": 23.37,
+      "delta_S": 0.125,
+      "distinct_components": [
+        "control_flow",
+        "prompt"
+      ],
+      "eval_rollouts": 64,
+      "final_C": 363278.9,
+      "final_S": 0.9375,
+      "proposals_accepted": 1,
+      "proposals_drafted": 4,
+      "smoke_rollouts": 8,
+      "total_rollouts": 72,
+      "trajectory": [
+        {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 363278.93333333335,
+          "S": 0.9375,
+          "commit": "3bd7d6e",
+          "job": "r0B",
+          "t": 1
+        },
+        {
+          "C": 363278.93333333335,
+          "S": 0.9375,
+          "commit": "3bd7d6e",
+          "job": "r0B",
+          "t": 2
+        }
+      ],
+      "wall_s": 0.0
+    }
+  },
+  "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/formal_comparison_summary.json": {
+    "evolve_tasks": [
+      "raman-fitting",
+      "configure-git-webserver",
+      "filter-js-from-html",
+      "extract-elf",
+      "sanitize-git-repo",
+      "video-processing",
+      "install-windows-3.11",
+      "dna-assembly",
+      "dna-insert",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "nginx-request-logging",
+      "portfolio-optimization",
+      "fix-code-vulnerability",
+      "log-summary-date-ranges",
+      "fix-git",
+      "regex-log",
+      "db-wal-recovery",
+      "kv-store-grpc"
+    ],
+    "heldout_ood": {
+      "base": {
+        "C": 155232.4,
+        "S": 0.6875,
+        "commit": "0dc979e",
+        "missing": 1,
+        "n_trials": 16,
+        "passes": 11
+      },
+      "v2_final": {
+        "C": 155232.4,
+        "S": 0.6875,
+        "commit": "0dc979e",
+        "missing": 1,
+        "n_trials": 16,
+        "passes": 11
+      },
+      "vanilla_final": {
+        "C": 207165.3,
+        "S": 0.4375,
+        "commit": "8510342",
+        "missing": 5,
+        "n_trials": 16,
+        "passes": 7
+      }
+    },
+    "heldout_ood_tasks": [
+      "mailman",
+      "mteb-retrieve",
+      "build-cython-ext",
+      "mteb-leaderboard",
+      "pytorch-model-recovery",
+      "constraints-scheduling",
+      "polyglot-c-py",
+      "multi-source-data-merger",
+      "password-recovery",
+      "custom-memory-heap-crash",
+      "prove-plus-comm",
+      "modernize-scientific-stack",
+      "distribution-search",
+      "cancel-async-tasks",
+      "openssl-selfsigned-cert",
+      "sqlite-db-truncate"
+    ],
+    "model": "openai/gpt-6-sol",
+    "n_rounds": 3,
+    "rrsi_v2_1": {
+      "arm": "RRSI-v2.1",
+      "base_C": 138266.1,
+      "base_S": 0.5,
+      "delta_C_pct": 0.0,
+      "delta_S": 0.0,
+      "distinct_components": [
+        "client_tool",
+        "context_mgmt",
+        "control_flow",
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 160,
+      "final_C": 138266.1,
+      "final_S": 0.5,
+      "incumbent_commit": "0dc979e",
+      "median_per_task_dC_pct": 0.0,
+      "proposals_accepted": 0,
+      "proposals_drafted": 12,
+      "smoke_rollouts": 0,
+      "total_rollouts": 160,
+      "trajectory": [
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 40,
+          "t": 1,
+          "wall_s": 16548.5
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 60,
+          "t": 2,
+          "wall_s": 18949.5
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 60,
+          "t": 3,
+          "wall_s": 14080.8
+        }
+      ],
+      "wall_s": 49631.4
+    },
+    "timings": {
+      "baseline": 8964.4,
+      "ood_base": 2413.9,
+      "ood_vanilla_final": 2069.4,
+      "v2_r0": 16571.2,
+      "v2_r1": 18965.7,
+      "v2_r2": 14094.5,
+      "vanilla_r0": 11222.6,
+      "vanilla_r1": 16169.5,
+      "vanilla_r2": 6655.0
+    },
+    "vanilla": {
+      "arm": "Vanilla RRSI",
+      "base_C": 138266.1,
+      "base_S": 0.5,
+      "delta_C_pct": 107.07,
+      "delta_S": 0.05,
+      "distinct_components": [
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 200,
+      "final_C": 286310.9,
+      "final_S": 0.55,
+      "incumbent_commit": "8510342",
+      "median_per_task_dC_pct": 22.22,
+      "proposals_accepted": 2,
+      "proposals_drafted": 6,
+      "smoke_rollouts": 12,
+      "total_rollouts": 212,
+      "trajectory": [
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 1
+        },
+        {
+          "C": 326958.7368421053,
+          "S": 0.6,
+          "commit": "5865011",
+          "job": "r1A",
+          "t": 2
+        },
+        {
+          "C": 286310.8918918919,
+          "S": 0.55,
+          "commit": "8510342",
+          "job": "r2A",
+          "t": 3
+        }
+      ],
+      "wall_s": 34047.1
+    }
+  },
+  "<REMOTE_WORKSPACE>/rrsi-v2/runs_formal/formal_comparison_v2_2_summary.json": {
+    "evolve_tasks": [
+      "raman-fitting",
+      "configure-git-webserver",
+      "filter-js-from-html",
+      "extract-elf",
+      "sanitize-git-repo",
+      "video-processing",
+      "install-windows-3.11",
+      "dna-assembly",
+      "dna-insert",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "nginx-request-logging",
+      "portfolio-optimization",
+      "fix-code-vulnerability",
+      "log-summary-date-ranges",
+      "fix-git",
+      "regex-log",
+      "db-wal-recovery",
+      "kv-store-grpc"
+    ],
+    "heldout_ood": {
+      "base": {
+        "C": 146388.8,
+        "S": 0.75,
+        "commit": "0dc979e",
+        "missing": 0,
+        "n_trials": 16,
+        "passes": 12
+      },
+      "v2_2_final": {
+        "C": 221323.5,
+        "S": 0.875,
+        "commit": "96644e7",
+        "missing": 0,
+        "n_trials": 16,
+        "passes": 14
+      },
+      "v2_final": {
+        "C": 146388.8,
+        "S": 0.75,
+        "commit": "0dc979e",
+        "missing": 0,
+        "n_trials": 16,
+        "passes": 12
+      },
+      "vanilla_final": {
+        "C": 155024.4,
+        "S": 0.75,
+        "commit": "8510342",
+        "missing": 0,
+        "n_trials": 16,
+        "passes": 12
+      }
+    },
+    "heldout_ood_tasks": [
+      "mailman",
+      "mteb-retrieve",
+      "build-cython-ext",
+      "mteb-leaderboard",
+      "pytorch-model-recovery",
+      "constraints-scheduling",
+      "polyglot-c-py",
+      "multi-source-data-merger",
+      "password-recovery",
+      "custom-memory-heap-crash",
+      "prove-plus-comm",
+      "modernize-scientific-stack",
+      "distribution-search",
+      "cancel-async-tasks",
+      "openssl-selfsigned-cert",
+      "sqlite-db-truncate"
+    ],
+    "model": "openai/gpt-6-sol",
+    "n_rounds": 3,
+    "rrsi_v2_1": {
+      "arm": "RRSI-v2.1",
+      "base_C": 138266.1,
+      "base_S": 0.5,
+      "delta_C_pct": 0.0,
+      "delta_S": 0.0,
+      "distinct_components": [
+        "client_tool",
+        "context_mgmt",
+        "control_flow",
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 160,
+      "final_C": 138266.1,
+      "final_S": 0.5,
+      "incumbent_commit": "0dc979e",
+      "median_per_task_dC_pct": 0.0,
+      "proposals_accepted": 0,
+      "proposals_drafted": 12,
+      "smoke_rollouts": 0,
+      "total_rollouts": 160,
+      "trajectory": [
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 40,
+          "t": 1,
+          "wall_s": 16548.5
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 60,
+          "t": 2,
+          "wall_s": 18949.5
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "rollouts_spent": 60,
+          "t": 3,
+          "wall_s": 14080.8
+        }
+      ],
+      "wall_s": 49631.4
+    },
+    "rrsi_v2_2": {
+      "arm": "RRSI-v2.2",
+      "base_C": 138266.1,
+      "base_S": 0.5,
+      "delta_C_pct": 204.17,
+      "delta_S": 0.1,
+      "distinct_components": [
+        "client_tool",
+        "config",
+        "context_mgmt",
+        "control_flow",
+        "memory",
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 179,
+      "final_C": 420561.9,
+      "final_S": 0.6,
+      "incumbent_commit": "96644e7",
+      "median_per_task_dC_pct": -2.0,
+      "proposals_accepted": 2,
+      "proposals_drafted": 12,
+      "smoke_rollouts": 0,
+      "total_rollouts": 179,
+      "trajectory": [
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "64fcd2b",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 420627.875,
+          "S": 0.6,
+          "commit": "8f53eb0",
+          "job": "r0D",
+          "rollouts_spent": 62,
+          "t": 1,
+          "wall_s": 9807.1
+        },
+        {
+          "C": 420561.86842105264,
+          "S": 0.6,
+          "commit": "96644e7",
+          "job": "r1B",
+          "rollouts_spent": 53,
+          "t": 2,
+          "wall_s": 7524.4
+        },
+        {
+          "C": 420561.86842105264,
+          "S": 0.6,
+          "commit": "96644e7",
+          "job": "r1B",
+          "rollouts_spent": 64,
+          "t": 3,
+          "wall_s": 8950.3
+        }
+      ],
+      "wall_s": 26305.0
+    },
+    "timings_v2_2": {
+      "ood_v2_2_final": 2038.0,
+      "v2_2_r0": 9816.6,
+      "v2_2_r1": 7531.0,
+      "v2_2_r2": 8957.4
+    },
+    "vanilla": {
+      "arm": "Vanilla RRSI",
+      "base_C": 138266.1,
+      "base_S": 0.5,
+      "delta_C_pct": 107.07,
+      "delta_S": 0.05,
+      "distinct_components": [
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 200,
+      "final_C": 286310.9,
+      "final_S": 0.55,
+      "incumbent_commit": "8510342",
+      "median_per_task_dC_pct": 22.22,
+      "proposals_accepted": 2,
+      "proposals_drafted": 6,
+      "smoke_rollouts": 12,
+      "total_rollouts": 212,
+      "trajectory": [
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 138266.12903225806,
+          "S": 0.5,
+          "commit": "0dc979e",
+          "job": "base",
+          "t": 1
+        },
+        {
+          "C": 326958.7368421053,
+          "S": 0.6,
+          "commit": "5865011",
+          "job": "r1A",
+          "t": 2
+        },
+        {
+          "C": 286310.8918918919,
+          "S": 0.55,
+          "commit": "8510342",
+          "job": "r2A",
+          "t": 3
+        }
+      ],
+      "wall_s": 34047.1
+    }
+  },
+  "<REMOTE_WORKSPACE>/rrsi/runs_scaled/scaled_comparison_summary.json": {
+    "base_commit": "25ef34c",
+    "concurrency": {
+      "evolve": 4,
+      "ood": 2
+    },
+    "delta": 0.03,
+    "evolve_k": 2,
+    "evolve_tasks": [
+      "configure-git-webserver",
+      "raman-fitting",
+      "filter-js-from-html",
+      "mailman",
+      "extract-elf",
+      "sanitize-git-repo",
+      "sam-cell-seg",
+      "video-processing",
+      "dna-assembly",
+      "install-windows-3.11",
+      "fix-ocaml-gc",
+      "dna-insert",
+      "pytorch-model-cli",
+      "query-optimize",
+      "gcode-to-text",
+      "build-pov-ray",
+      "constraints-scheduling",
+      "multi-source-data-merger",
+      "password-recovery",
+      "custom-memory-heap-crash",
+      "adaptive-rejection-sampler",
+      "sqlite-with-gcov",
+      "qemu-alpine-ssh",
+      "regex-log",
+      "cancel-async-tasks",
+      "openssl-selfsigned-cert",
+      "distribution-search",
+      "log-summary-date-ranges",
+      "db-wal-recovery",
+      "write-compressor",
+      "git-leak-recovery",
+      "kv-store-grpc",
+      "nginx-request-logging",
+      "sqlite-db-truncate",
+      "fix-git",
+      "headless-terminal",
+      "large-scale-text-editing",
+      "code-from-image",
+      "git-multibranch",
+      "circuit-fibsqrt",
+      "tune-mjcf",
+      "llm-inference-batching-scheduler",
+      "portfolio-optimization",
+      "build-pmars",
+      "financial-document-processor",
+      "path-tracing",
+      "make-mips-interpreter",
+      "cobol-modernization",
+      "caffe-cifar-10"
+    ],
+    "experiment": "scaled_49evolve_32ood_5rounds",
+    "heldout_ood": {},
+    "heldout_ood_tasks": [
+      "make-doom-for-mips",
+      "mteb-retrieve",
+      "build-cython-ext",
+      "schemelike-metacircular-eval",
+      "hf-model-inference",
+      "train-fasttext",
+      "mteb-leaderboard",
+      "pytorch-model-recovery",
+      "protein-assembly",
+      "rstan-to-pystan",
+      "mcmc-sampling-stan",
+      "extract-moves-from-video",
+      "prove-plus-comm",
+      "polyglot-rust-c",
+      "polyglot-c-py",
+      "pypi-server",
+      "modernize-scientific-stack",
+      "bn-fit-modify",
+      "sparql-university",
+      "fix-code-vulnerability",
+      "torch-tensor-parallelism",
+      "largest-eigenval",
+      "chess-best-move",
+      "gpt2-codegolf",
+      "merge-diff-arc-agi-task",
+      "qemu-startup",
+      "overfull-hbox",
+      "regex-chess",
+      "winning-avg-corewars",
+      "path-tracing-reverse",
+      "count-dataset-tokens",
+      "compile-compcert"
+    ],
+    "model": "openai/gpt-6-sol",
+    "n_rounds": 5,
+    "ood_k": 1,
+    "quarantine_excluded": [
+      "break-filter-js-from-html",
+      "model-extraction-relu-logits",
+      "crack-7z-hash",
+      "torch-pipeline-parallelism",
+      "reshard-c4-data",
+      "vulnerable-secret",
+      "feal-differential-cryptanalysis",
+      "feal-linear-cryptanalysis"
+    ],
+    "rrsi_v2_2": {
+      "arm": "RRSI-v2.2",
+      "base_C": 396984.2,
+      "base_S": 0.7857,
+      "delta_C_pct": -39.27,
+      "delta_S": 0.0204,
+      "distinct_components": [
+        "client_tool",
+        "config",
+        "context_mgmt",
+        "control_flow",
+        "memory",
+        "output_plumbing",
+        "prompt",
+        "skill"
+      ],
+      "eval_rollouts": 564,
+      "final_C": 241084.3,
+      "final_S": 0.8061,
+      "incumbent_commit": "e67496d",
+      "median_per_task_dC_pct": -49.3,
+      "proposals_accepted": 1,
+      "proposals_drafted": 20,
+      "rounds_completed": 5,
+      "smoke_rollouts": 0,
+      "total_rollouts": 564,
+      "trajectory": [
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "rollouts_spent": 130,
+          "t": 1,
+          "wall_s": 6141.6
+        },
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "rollouts_spent": 138,
+          "t": 2,
+          "wall_s": 19793.5
+        },
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "rollouts_spent": 20,
+          "t": 3,
+          "wall_s": 3294.1
+        },
+        {
+          "C": 241084.28421052633,
+          "S": 0.8061224489795918,
+          "commit": "e67496d",
+          "job": "r3B",
+          "rollouts_spent": 138,
+          "t": 4,
+          "wall_s": 18219.5
+        },
+        {
+          "C": 241084.28421052633,
+          "S": 0.8061224489795918,
+          "commit": "e67496d",
+          "job": "r3B",
+          "rollouts_spent": 138,
+          "t": 5,
+          "wall_s": 21683.9
+        }
+      ],
+      "wall_s": 69199.5
+    },
+    "timings": {
+      "baseline": 8947.9,
+      "v2_2_r0": 6147.8,
+      "v2_2_r1": 19803.2,
+      "v2_2_r2": 3304.2,
+      "v2_2_r3": 18229.5,
+      "v2_2_r4": 21714.8,
+      "vanilla_r0": 22398.1,
+      "vanilla_r1": 23418.9,
+      "vanilla_r2": 20119.3,
+      "vanilla_r3": 21759.7
+    },
+    "vanilla": {
+      "arm": "Vanilla RRSI",
+      "base_C": 396984.2,
+      "base_S": 0.7857,
+      "delta_C_pct": -26.55,
+      "delta_S": 0.051,
+      "distinct_components": [
+        "config",
+        "control_flow",
+        "output_plumbing",
+        "prompt"
+      ],
+      "eval_rollouts": 784,
+      "final_C": 291599.7,
+      "final_S": 0.8367,
+      "incumbent_commit": "c92c6d6",
+      "median_per_task_dC_pct": -24.06,
+      "proposals_accepted": 2,
+      "proposals_drafted": 8,
+      "rounds_completed": 4,
+      "smoke_rollouts": 16,
+      "total_rollouts": 800,
+      "trajectory": [
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "t": 0
+        },
+        {
+          "C": 396984.21875,
+          "S": 0.7857142857142857,
+          "commit": "25ef34c",
+          "job": "base",
+          "t": 1
+        },
+        {
+          "C": 286676.95789473684,
+          "S": 0.8061224489795918,
+          "commit": "b12c172",
+          "job": "r1B",
+          "t": 2
+        },
+        {
+          "C": 291599.7244897959,
+          "S": 0.8367346938775511,
+          "commit": "c92c6d6",
+          "job": "r2A",
+          "t": 3
+        },
+        {
+          "C": 291599.7244897959,
+          "S": 0.8367346938775511,
+          "commit": "c92c6d6",
+          "job": "r2A",
+          "t": 4
+        }
+      ],
+      "wall_s": 87696.0
+    }
+  }
+}

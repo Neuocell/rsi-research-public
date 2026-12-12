@@ -1,0 +1,229 @@
+{
+  "baseline": {
+    "C": 24090.2,
+    "S": 0.8333333333333334,
+    "commit": "5306e1a",
+    "extra": {
+      "n_trials": 6,
+      "pass_rate": 0.8333333333333334,
+      "total_passes": 5
+    },
+    "job": "base",
+    "k": 1,
+    "missing": 1,
+    "n_expected": 6,
+    "pass_count": 5,
+    "positive_token_count_trials": 5,
+    "recomputed_C": 24090.2,
+    "recomputed_S": 0.8333333333333334,
+    "recorded_policy_tokens_sum": 120451,
+    "task_count": 6,
+    "task_ids": [
+      "openssl-selfsigned-cert",
+      "kv-store-grpc",
+      "regex-chess",
+      "dna-assembly",
+      "pypi-server",
+      "log-summary-date-ranges"
+    ],
+    "total_trials": 6
+  },
+  "best": {
+    "C": 24090.2,
+    "S": 0.8333333333333334,
+    "commit": "5306e1a",
+    "extra": {
+      "n_trials": 6,
+      "pass_rate": 0.8333333333333334,
+      "total_passes": 5
+    },
+    "job": "base",
+    "k": 1,
+    "missing": 1,
+    "n_expected": 6,
+    "pass_count": 5,
+    "positive_token_count_trials": 5,
+    "recomputed_C": 24090.2,
+    "recomputed_S": 0.8333333333333334,
+    "recorded_policy_tokens_sum": 120451,
+    "task_count": 6,
+    "task_ids": [
+      "openssl-selfsigned-cert",
+      "kv-store-grpc",
+      "regex-chess",
+      "dna-assembly",
+      "pypi-server",
+      "log-summary-date-ranges"
+    ],
+    "total_trials": 6
+  },
+  "best_commit": "5306e1a",
+  "calibration": {
+    "C_base": 24090.2,
+    "S_base": 0.833333,
+    "delta": 0.0,
+    "jobs": [
+      "base"
+    ],
+    "k": 1,
+    "method": "bootstrap over trials of one base evaluation",
+    "n_evals": 1,
+    "n_tasks": 6,
+    "sd_null": 0.0,
+    "sd_null_bootstrap": 0.0,
+    "se_bootstrap": 0.0,
+    "z": 2.0
+  },
+  "duration_sec": null,
+  "exp_id": "pilot_coding",
+  "harness_base_commit": "5306e1a",
+  "job_paths": [
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding/jobs/base"
+  ],
+  "k": 1,
+  "model": "openai/gpt-6.2-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_b",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding",
+  "repo_git_commit": "becc263c801c8c03b79d6d833f3148c451b5067e",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": null,
+  "rounds": [],
+  "schema_version": 1,
+  "search_summary": {},
+  "source_normalized_run": {
+    "adjudicated_rounds": 0,
+    "baseline": {
+      "C": 24090.2,
+      "S": 0.8333333333333334,
+      "extra": {
+        "n_trials": 6,
+        "pass_rate": 0.8333333333333334,
+        "total_passes": 5
+      },
+      "job": "base",
+      "k": 1,
+      "missing": 1,
+      "n_expected": 6,
+      "positive_token_count_trials": 5,
+      "recomputed_C": 24090.2,
+      "recomputed_S": 0.8333333333333334,
+      "recorded_policy_tokens_sum": 120451,
+      "task_count": 6,
+      "task_ids": [
+        "openssl-selfsigned-cert",
+        "kv-store-grpc",
+        "regex-chess",
+        "dna-assembly",
+        "pypi-server",
+        "log-summary-date-ranges"
+      ]
+    },
+    "calibration": {
+      "C_base": 24090.2,
+      "S_base": 0.833333,
+      "delta": 0.0,
+      "jobs": [
+        "base"
+      ],
+      "k": 1,
+      "method": "bootstrap over trials of one base evaluation",
+      "n_evals": 1,
+      "n_tasks": 6,
+      "sd_null": 0.0,
+      "sd_null_bootstrap": 0.0,
+      "se_bootstrap": 0.0,
+      "z": 2.0
+    },
+    "history_row_count": 1,
+    "incumbent": {
+      "C": 24090.2,
+      "S": 0.8333333333333334,
+      "commit": "5306e1a",
+      "extra": {
+        "n_trials": 6,
+        "pass_rate": 0.8333333333333334,
+        "total_passes": 5
+      },
+      "harness_tree": "e218366dff5d",
+      "job": "base",
+      "t": 0
+    },
+    "incumbent_evaluation": {
+      "C": 24090.2,
+      "S": 0.8333333333333334,
+      "extra": {
+        "n_trials": 6,
+        "pass_rate": 0.8333333333333334,
+        "total_passes": 5
+      },
+      "job": "base",
+      "k": 1,
+      "missing": 1,
+      "n_expected": 6,
+      "positive_token_count_trials": 5,
+      "recomputed_C": 24090.2,
+      "recomputed_S": 0.8333333333333334,
+      "recorded_policy_tokens_sum": 120451,
+      "task_count": 6,
+      "task_ids": [
+        "openssl-selfsigned-cert",
+        "kv-store-grpc",
+        "regex-chess",
+        "dna-assembly",
+        "pypi-server",
+        "log-summary-date-ranges"
+      ]
+    },
+    "k": 1,
+    "meta_model_override_evidence": "openai/gpt-6.2-sol in continuation scripts or pilot REPRODUCTION.md",
+    "meta_models_saved_config": {
+      "analyst_model": "claude-opus-4-8",
+      "critic_model": "claude-opus-4-8",
+      "proposer_model": "claude-opus-4-8"
+    },
+    "path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/coding",
+    "planned_rounds": 1,
+    "policy_models_observed_in_job_configs": [
+      "openai/gpt-6.2-sol"
+    ],
+    "rounds": [],
+    "status": "baseline_only_infrastructure_missing_no_search",
+    "task_count": 6,
+    "task_ids": [
+      "openssl-selfsigned-cert",
+      "kv-store-grpc",
+      "regex-chess",
+      "dna-assembly",
+      "pypi-server",
+      "log-summary-date-ranges"
+    ],
+    "trajectory": [
+      {
+        "C": 24090.2,
+        "S": 0.8333333333333334,
+        "commit": "5306e1a",
+        "job": "base",
+        "t": 0
+      }
+    ],
+    "unique_candidates_accepted": 0,
+    "unique_candidates_adjudicated": 0
+  },
+  "status": "baseline_only_infrastructure_missing_no_search",
+  "task_count": 6,
+  "track": "pilot_feasibility",
+  "trajectory": [
+    {
+      "C": 24090.2,
+      "S": 0.8333333333333334,
+      "commit": "5306e1a",
+      "job": "base",
+      "t": 0
+    }
+  ],
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

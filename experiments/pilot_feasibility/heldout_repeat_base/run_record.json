@@ -1,0 +1,158 @@
+{
+  "baseline": {
+    "C": 15846.25,
+    "S": 0.25,
+    "extra": {
+      "n_trials": 4,
+      "pass_rate": 0.25,
+      "total_passes": 1
+    },
+    "job": "heldout_repeat_base",
+    "k": 1,
+    "missing": 0,
+    "n_expected": 4,
+    "pass_count": 1,
+    "positive_token_count_trials": 4,
+    "recomputed_C": 15846.25,
+    "recomputed_S": 0.25,
+    "recorded_policy_tokens_sum": 63385,
+    "task_count": 4,
+    "task_ids": [
+      "fix-git",
+      "extract-elf",
+      "openssl-selfsigned-cert",
+      "kv-store-grpc"
+    ],
+    "total_trials": 4
+  },
+  "best": {
+    "C": 15846.25,
+    "S": 0.25,
+    "extra": {
+      "n_trials": 4,
+      "pass_rate": 0.25,
+      "total_passes": 1
+    },
+    "job": "heldout_repeat_base",
+    "k": 1,
+    "missing": 0,
+    "n_expected": 4,
+    "pass_count": 1,
+    "positive_token_count_trials": 4,
+    "recomputed_C": 15846.25,
+    "recomputed_S": 0.25,
+    "recorded_policy_tokens_sum": 63385,
+    "task_count": 4,
+    "task_ids": [
+      "fix-git",
+      "extract-elf",
+      "openssl-selfsigned-cert",
+      "kv-store-grpc"
+    ],
+    "total_trials": 4
+  },
+  "best_commit": null,
+  "duration_sec": null,
+  "exp_id": "heldout_repeat_base",
+  "harness_base_commit": null,
+  "job_metadata": {
+    "finished_at": "2026-11-25T18:06:08.638157",
+    "harbor_counts": {
+      "cost_usd": null,
+      "n_cache_tokens": 17280,
+      "n_cancelled_trials": 0,
+      "n_completed_trials": 4,
+      "n_errored_trials": 0,
+      "n_input_tokens": 57296,
+      "n_output_tokens": 6089,
+      "n_pending_trials": 0,
+      "n_retries": 0,
+      "n_running_trials": 0
+    },
+    "harbor_evaluation_stats": {
+      "rrsi-terminus2__gpt-6.2-sol__terminal-bench/terminal-bench-2-1": {
+        "metrics": [
+          {
+            "mean": 0.25
+          }
+        ],
+        "n_errors": 0,
+        "n_trials": 4,
+        "pass_at_k": {}
+      }
+    },
+    "k": 1,
+    "models": [
+      "openai/gpt-6.2-sol"
+    ],
+    "n_total_trials": 4,
+    "path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_base",
+    "resolved_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_base",
+    "rrsi_evaluation": {
+      "C": 15846.25,
+      "S": 0.25,
+      "extra": {
+        "n_trials": 4,
+        "pass_rate": 0.25,
+        "total_passes": 1
+      },
+      "job": "heldout_repeat_base",
+      "k": 1,
+      "missing": 0,
+      "n_expected": 4,
+      "positive_token_count_trials": 4,
+      "recomputed_C": 15846.25,
+      "recomputed_S": 0.25,
+      "recorded_policy_tokens_sum": 63385,
+      "task_count": 4,
+      "task_ids": [
+        "fix-git",
+        "extract-elf",
+        "openssl-selfsigned-cert",
+        "kv-store-grpc"
+      ]
+    },
+    "started_at": "2026-11-25T18:01:26.022349",
+    "status": "finished_harbor_job",
+    "task_specs": [
+      {
+        "download_dir": null,
+        "exclude_task_names": null,
+        "n_tasks": null,
+        "name": "terminal-bench/terminal-bench-2-1",
+        "overwrite": false,
+        "path": null,
+        "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+        "registry_path": null,
+        "registry_url": null,
+        "repo": null,
+        "task_names": [
+          "terminal-bench/fix-git",
+          "terminal-bench/extract-elf",
+          "terminal-bench/openssl-selfsigned-cert",
+          "terminal-bench/kv-store-grpc"
+        ],
+        "version": null
+      }
+    ],
+    "trial_directories": 4,
+    "updated_at": "2026-11-25T18:06:08.638157"
+  },
+  "k": 1,
+  "model": "openai/gpt-6.2-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_b",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_base",
+  "repo_git_commit": "becc263c801c8c03b79d6d833f3148c451b5067e",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": null,
+  "rounds": [],
+  "schema_version": 1,
+  "status": "finished_harbor_job",
+  "task_count": 4,
+  "track": "pilot_feasibility",
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

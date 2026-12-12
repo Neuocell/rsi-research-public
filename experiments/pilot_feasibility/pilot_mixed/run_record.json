@@ -1,0 +1,533 @@
+{
+  "baseline": {
+    "C": 18553.75,
+    "S": 0.25,
+    "commit": "5306e1a",
+    "extra": {
+      "n_trials": 4,
+      "pass_rate": 0.25,
+      "total_passes": 1
+    },
+    "job": "base",
+    "k": 1,
+    "missing": 0,
+    "n_expected": 4,
+    "pass_count": 1,
+    "positive_token_count_trials": 4,
+    "recomputed_C": 18553.75,
+    "recomputed_S": 0.25,
+    "recorded_policy_tokens_sum": 74215,
+    "task_count": 4,
+    "task_ids": [
+      "fix-git",
+      "extract-elf",
+      "openssl-selfsigned-cert",
+      "kv-store-grpc"
+    ],
+    "total_trials": 4
+  },
+  "best": {
+    "C": 15885.5,
+    "S": 0.75,
+    "commit": "99f2cf4",
+    "extra": {
+      "n_trials": 4,
+      "pass_rate": 0.75,
+      "total_passes": 3
+    },
+    "job": "r0B",
+    "k": 1,
+    "missing": 0,
+    "n_expected": 4,
+    "pass_count": 3,
+    "positive_token_count_trials": 4,
+    "recomputed_C": 15885.5,
+    "recomputed_S": 0.75,
+    "recorded_policy_tokens_sum": 63542,
+    "task_count": 4,
+    "task_ids": [
+      "fix-git",
+      "extract-elf",
+      "openssl-selfsigned-cert",
+      "kv-store-grpc"
+    ],
+    "total_trials": 4
+  },
+  "best_commit": "99f2cf4",
+  "calibration": {
+    "C_base": 18553.75,
+    "S_base": 0.25,
+    "delta": 0.0,
+    "jobs": [
+      "base"
+    ],
+    "k": 1,
+    "method": "bootstrap over trials of one base evaluation",
+    "n_evals": 1,
+    "n_tasks": 4,
+    "sd_null": 0.0,
+    "sd_null_bootstrap": 0.0,
+    "se_bootstrap": 0.0,
+    "z": 2.0
+  },
+  "duration_sec": null,
+  "exp_id": "pilot_mixed",
+  "harness_base_commit": "5306e1a",
+  "job_paths": [
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/r0A_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_best",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/heldout_repeat_base",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/r0A",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/r0B",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/r0B_smoke",
+    "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/jobs/base"
+  ],
+  "k": 1,
+  "model": "openai/gpt-6.2-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_b",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding",
+  "repo_git_commit": "becc263c801c8c03b79d6d833f3148c451b5067e",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": null,
+  "rounds": [
+    {
+      "C": 15885.5,
+      "S": 0.75,
+      "accepted": true,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "14f2ed2",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 20340.25,
+            "S": 0.25,
+            "extra": {
+              "n_trials": 4,
+              "pass_rate": 0.25,
+              "total_passes": 1
+            },
+            "job": "r0A",
+            "k": 1,
+            "missing": 0,
+            "n_expected": 4,
+            "positive_token_count_trials": 4,
+            "recomputed_C": 20340.25,
+            "recomputed_S": 0.25,
+            "recorded_policy_tokens_sum": 81361,
+            "task_count": 4,
+            "task_ids": [
+              "fix-git",
+              "extract-elf",
+              "openssl-selfsigned-cert",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 20340.2,
+              "S": 0.25,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 0.096288,
+              "delta_S": 0.0,
+              "detail": "cost rule failed: gain +0.0000 within delta 0.2500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -1.4443 <= 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/r0/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Returning only newly appended rows or a rewritten final row when the captures align should reduce policy input tokens and keep fresh execution results from being crowded out by stale output.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "kv-store-grpc"
+              ],
+              "t": 0,
+              "targets_mode": "Distinguish command echo from completion without replaying stale terminal output.",
+              "ts": "2026-11-25 18:00:13",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": true,
+          "commit": "99f2cf4",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 15885.5,
+            "S": 0.75,
+            "extra": {
+              "n_trials": 4,
+              "pass_rate": 0.75,
+              "total_passes": 3
+            },
+            "job": "r0B",
+            "k": 1,
+            "missing": 0,
+            "n_expected": 4,
+            "positive_token_count_trials": 4,
+            "recomputed_C": 15885.5,
+            "recomputed_S": 0.75,
+            "recorded_policy_tokens_sum": 63542,
+            "task_count": 4,
+            "task_ids": [
+              "fix-git",
+              "extract-elf",
+              "openssl-selfsigned-cert",
+              "kv-store-grpc"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 15885.5,
+              "S": 0.75,
+              "accepted": true,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": -0.143812,
+              "delta_S": 0.5,
+              "detail": "admissible: gain +0.5000 > delta 0.2500; cost change -0.144 <= budget 22.350 (beta0 0.1 + beta1 44.5 * dS)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/r0/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Correct delta offsets and recover the changed tail after a redraw so that installation results, build diagnostics, and smoke-test output are less likely to be lost to stale scrollback or a visible-screen fallback.",
+              "outcome": "ACCEPTED",
+              "predicted_affected": [
+                "kv-store-grpc"
+              ],
+              "t": 0,
+              "targets_mode": "Distinguish echoed commands from completed work by preserving fresh execution output across polls.",
+              "ts": "2026-11-25 18:00:13",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "ACCEPTED"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        }
+      ],
+      "commit": "99f2cf4",
+      "components": [
+        "prompt"
+      ],
+      "duration_sec": null,
+      "extra": {
+        "n_trials": 4,
+        "pass_rate": 0.75,
+        "total_passes": 3
+      },
+      "job": "r0B",
+      "k": 1,
+      "missing": 0,
+      "n_expected": 4,
+      "pass_count": 3,
+      "positive_token_count_trials": 4,
+      "recomputed_C": 15885.5,
+      "recomputed_S": 0.75,
+      "recorded_policy_tokens_sum": 63542,
+      "rollouts": null,
+      "round": 0,
+      "t": 1,
+      "task_count": 4,
+      "task_ids": [
+        "fix-git",
+        "extract-elf",
+        "openssl-selfsigned-cert",
+        "kv-store-grpc"
+      ],
+      "total_trials": 4
+    }
+  ],
+  "schema_version": 1,
+  "search_summary": {},
+  "source_normalized_run": {
+    "adjudicated_rounds": 1,
+    "baseline": {
+      "C": 18553.75,
+      "S": 0.25,
+      "extra": {
+        "n_trials": 4,
+        "pass_rate": 0.25,
+        "total_passes": 1
+      },
+      "job": "base",
+      "k": 1,
+      "missing": 0,
+      "n_expected": 4,
+      "positive_token_count_trials": 4,
+      "recomputed_C": 18553.75,
+      "recomputed_S": 0.25,
+      "recorded_policy_tokens_sum": 74215,
+      "task_count": 4,
+      "task_ids": [
+        "fix-git",
+        "extract-elf",
+        "openssl-selfsigned-cert",
+        "kv-store-grpc"
+      ]
+    },
+    "calibration": {
+      "C_base": 18553.75,
+      "S_base": 0.25,
+      "delta": 0.0,
+      "jobs": [
+        "base"
+      ],
+      "k": 1,
+      "method": "bootstrap over trials of one base evaluation",
+      "n_evals": 1,
+      "n_tasks": 4,
+      "sd_null": 0.0,
+      "sd_null_bootstrap": 0.0,
+      "se_bootstrap": 0.0,
+      "z": 2.0
+    },
+    "history_row_count": 3,
+    "incumbent": {
+      "C": 15885.5,
+      "S": 0.75,
+      "commit": "99f2cf4",
+      "extra": {
+        "n_trials": 4,
+        "pass_rate": 0.75,
+        "total_passes": 3
+      },
+      "harness_tree": "c5ce3d760339",
+      "job": "r0B",
+      "t": 1,
+      "variant": "B"
+    },
+    "incumbent_evaluation": {
+      "C": 15885.5,
+      "S": 0.75,
+      "extra": {
+        "n_trials": 4,
+        "pass_rate": 0.75,
+        "total_passes": 3
+      },
+      "job": "r0B",
+      "k": 1,
+      "missing": 0,
+      "n_expected": 4,
+      "positive_token_count_trials": 4,
+      "recomputed_C": 15885.5,
+      "recomputed_S": 0.75,
+      "recorded_policy_tokens_sum": 63542,
+      "task_count": 4,
+      "task_ids": [
+        "fix-git",
+        "extract-elf",
+        "openssl-selfsigned-cert",
+        "kv-store-grpc"
+      ]
+    },
+    "k": 1,
+    "meta_model_override_evidence": "openai/gpt-6.2-sol in continuation scripts or pilot REPRODUCTION.md",
+    "meta_models_saved_config": {
+      "analyst_model": "claude-opus-4-8",
+      "critic_model": "claude-opus-4-8",
+      "proposer_model": "claude-opus-4-8"
+    },
+    "path": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding",
+    "planned_rounds": 1,
+    "policy_models_observed_in_job_configs": [
+      "openai/gpt-6.2-sol"
+    ],
+    "rounds": [
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "14f2ed2",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 20340.25,
+              "S": 0.25,
+              "extra": {
+                "n_trials": 4,
+                "pass_rate": 0.25,
+                "total_passes": 1
+              },
+              "job": "r0A",
+              "k": 1,
+              "missing": 0,
+              "n_expected": 4,
+              "positive_token_count_trials": 4,
+              "recomputed_C": 20340.25,
+              "recomputed_S": 0.25,
+              "recorded_policy_tokens_sum": 81361,
+              "task_count": 4,
+              "task_ids": [
+                "fix-git",
+                "extract-elf",
+                "openssl-selfsigned-cert",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 20340.2,
+                "S": 0.25,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 0.096288,
+                "delta_S": 0.0,
+                "detail": "cost rule failed: gain +0.0000 within delta 0.2500; shaped 0.0*dS - 15.0*dC + 0.5*nu = -1.4443 <= 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/r0/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Returning only newly appended rows or a rewritten final row when the captures align should reduce policy input tokens and keep fresh execution results from being crowded out by stale output.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "kv-store-grpc"
+                ],
+                "t": 0,
+                "targets_mode": "Distinguish command echo from completion without replaying stale terminal output.",
+                "ts": "2026-11-25 18:00:13",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": true,
+            "commit": "99f2cf4",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 15885.5,
+              "S": 0.75,
+              "extra": {
+                "n_trials": 4,
+                "pass_rate": 0.75,
+                "total_passes": 3
+              },
+              "job": "r0B",
+              "k": 1,
+              "missing": 0,
+              "n_expected": 4,
+              "positive_token_count_trials": 4,
+              "recomputed_C": 15885.5,
+              "recomputed_S": 0.75,
+              "recorded_policy_tokens_sum": 63542,
+              "task_count": 4,
+              "task_ids": [
+                "fix-git",
+                "extract-elf",
+                "openssl-selfsigned-cert",
+                "kv-store-grpc"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 15885.5,
+                "S": 0.75,
+                "accepted": true,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": -0.143812,
+                "delta_S": 0.5,
+                "detail": "admissible: gain +0.5000 > delta 0.2500; cost change -0.144 <= budget 22.350 (beta0 0.1 + beta1 44.5 * dS)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-coding-pilot/runs/mixed/coding/r0/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Correct delta offsets and recover the changed tail after a redraw so that installation results, build diagnostics, and smoke-test output are less likely to be lost to stale scrollback or a visible-screen fallback.",
+                "outcome": "ACCEPTED",
+                "predicted_affected": [
+                  "kv-store-grpc"
+                ],
+                "t": 0,
+                "targets_mode": "Distinguish echoed commands from completed work by preserving fresh execution output across polls.",
+                "ts": "2026-11-25 18:00:13",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "ACCEPTED"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 15885.5,
+          "S": 0.75,
+          "commit": "99f2cf4",
+          "job": "r0B",
+          "t": 1
+        },
+        "round": 0
+      }
+    ],
+    "status": "completed_recorded_rounds",
+    "task_count": 4,
+    "task_ids": [
+      "fix-git",
+      "extract-elf",
+      "openssl-selfsigned-cert",
+      "kv-store-grpc"
+    ],
+    "trajectory": [
+      {
+        "C": 18553.75,
+        "S": 0.25,
+        "commit": "5306e1a",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 15885.5,
+        "S": 0.75,
+        "commit": "99f2cf4",
+        "job": "r0B",
+        "t": 1
+      }
+    ],
+    "unique_candidates_accepted": 1,
+    "unique_candidates_adjudicated": 2
+  },
+  "status": "completed_recorded_rounds",
+  "task_count": 4,
+  "track": "pilot_feasibility",
+  "trajectory": [
+    {
+      "C": 18553.75,
+      "S": 0.25,
+      "commit": "5306e1a",
+      "job": "base",
+      "t": 0
+    },
+    {
+      "C": 15885.5,
+      "S": 0.75,
+      "commit": "99f2cf4",
+      "job": "r0B",
+      "t": 1
+    }
+  ],
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

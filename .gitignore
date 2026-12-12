@@ -1,0 +1,46 @@
+# Secrets & local environment overrides (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*apikey*
+configs/providers.local.yaml
+assets.local.yaml
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Large runtime artifacts (keep Git repo lightweight!)
+runs/
+runs_*/
+jobs/
+raw_rollouts/
+logs/
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.bin
+*.pt
+*.safetensors
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Extra local provider formats and temporary atomic-write files
+configs/providers.local.json
+.expctl-*
+incoming.local/
+release_staging/

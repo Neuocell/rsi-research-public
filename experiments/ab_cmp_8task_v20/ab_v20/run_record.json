@@ -1,0 +1,1219 @@
+{
+  "baseline": {
+    "C": 294471.6923076923,
+    "S": 0.8125,
+    "commit": "9673542",
+    "extra": {
+      "n_trials": 16,
+      "pass_rate": 0.8125,
+      "total_passes": 13
+    },
+    "job": "base",
+    "k": 2,
+    "missing": 1,
+    "n_expected": 16,
+    "pass_count": 13,
+    "positive_token_count_trials": 13,
+    "recomputed_C": 294471.6923076923,
+    "recomputed_S": 0.8125,
+    "recorded_policy_tokens_sum": 3828132,
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "total_trials": 16
+  },
+  "best": {
+    "C": 294471.6923076923,
+    "S": 0.8125,
+    "commit": "9673542",
+    "extra": {
+      "n_trials": 16,
+      "pass_rate": 0.8125,
+      "total_passes": 13
+    },
+    "job": "base",
+    "k": 2,
+    "missing": 1,
+    "n_expected": 16,
+    "pass_count": 13,
+    "positive_token_count_trials": 13,
+    "recomputed_C": 294471.6923076923,
+    "recomputed_S": 0.8125,
+    "recorded_policy_tokens_sum": 3828132,
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "total_trials": 16
+  },
+  "best_commit": "9673542",
+  "calibration": null,
+  "duration_sec": 11697.3,
+  "exp_id": "ab_v20",
+  "harness_base_commit": "9673542",
+  "job_paths": [
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1C_s2rem",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1C_s2ext",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1C",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1C_s1",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1B_s1",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/r1D_s1",
+    "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/jobs/base"
+  ],
+  "k": 2,
+  "model": "openai/gpt-6-sol",
+  "observed_at_utc": "2026-12-07T12:26:02.860553+00:00",
+  "ood_eval": null,
+  "origin": "imported",
+  "provider": "provider_c",
+  "remote_host": "remote-runner",
+  "remote_path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding",
+  "repo_git_commit": "64fcd2b5cef222c30b409a5f08c1c7d0f5a9bceb",
+  "repo_git_commit_scope": "repository HEAD at audit; not necessarily launch commit",
+  "rollouts": 24,
+  "rounds": [
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "accepted": false,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "dfe05ac",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.85x)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "A conditional instruction to compare project toolchain requirements with available versions before installing dependencies can prevent costly setup detours when the default system packages are incompatible.",
+              "outcome": "CHALLENGER_TRAP_FAIL",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "Source-build dependency selection that begins with incompatible or missing toolchains.",
+              "ts": "2026-12-02 14:36:52",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "CHALLENGER_TRAP_FAIL"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": "5f11891",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=2.12x)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When the previous captured buffer is found in the current buffer, advance past the entire match so repeated polls do not replay old terminal history into context.",
+              "outcome": "CHALLENGER_TRAP_FAIL",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "Repeated terminal-history replay during incremental output polling",
+              "ts": "2026-12-02 14:36:52",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "CHALLENGER_TRAP_FAIL"
+          ],
+          "stage1_summary": null,
+          "variant": "B"
+        },
+        {
+          "accepted": false,
+          "commit": "7c2da20",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.86x)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/C/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When a prior captured buffer remains a substring of the current buffer, return only the appended text instead of replaying the previous capture; this reduces repeated terminal content in prompts and token use.",
+              "outcome": "CHALLENGER_TRAP_FAIL",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "Redundant terminal output and policy-token waste during long-running tasks.",
+              "ts": "2026-12-02 14:36:52",
+              "variant": "C"
+            }
+          ],
+          "outcomes": [
+            "CHALLENGER_TRAP_FAIL"
+          ],
+          "stage1_summary": null,
+          "variant": "C"
+        },
+        {
+          "accepted": false,
+          "commit": "dd24c0c",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "safety gate failed (tok=5, reg=1): When the previous buffer is empty or unset, rfind returns the end of the current capture, silently dropping all output instead of triggering the fallback.",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/D/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Starting incremental output after the matched previous capture should remove repeated terminal history, reducing context and model-call overhead during long builds.",
+              "outcome": "CALIBRATED_CRITIC_REJECT",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 0,
+              "targets_mode": "Repeated scrollback during polls of long-running commands.",
+              "ts": "2026-12-02 14:36:52",
+              "variant": "D"
+            }
+          ],
+          "outcomes": [
+            "CALIBRATED_CRITIC_REJECT"
+          ],
+          "stage1_summary": null,
+          "variant": "D"
+        }
+      ],
+      "commit": "9673542",
+      "components": [
+        "prompt"
+      ],
+      "duration_sec": 110.6,
+      "job": "base",
+      "pass_count": 13,
+      "rollouts": 0,
+      "rollouts_spent": 0,
+      "round": 0,
+      "t": 1,
+      "total_trials": 16,
+      "wall_s": 110.6
+    },
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "accepted": false,
+      "adjudicated": true,
+      "candidates": [
+        {
+          "accepted": false,
+          "commit": "bac3810",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": null,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": null,
+              "delta_S": null,
+              "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.77x)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/A/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "A conditional instruction to compare project-stated dependency requirements with available versions before installing build dependencies can reduce avoidable setup detours on constrained source builds.",
+              "outcome": "CHALLENGER_TRAP_FAIL",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "Source-build setup detours consume the execution window before the requested artifact is produced.",
+              "ts": "2026-12-02 17:49:50",
+              "variant": "A"
+            }
+          ],
+          "outcomes": [
+            "CHALLENGER_TRAP_FAIL"
+          ],
+          "stage1_summary": null,
+          "variant": "A"
+        },
+        {
+          "accepted": false,
+          "commit": "ba3a847",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": 0.75,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 0.2201,
+              "delta_S": -0.0625,
+              "detail": "pruned in Stage 1: dS_anchored=-0.0625, dC_paired=+22.01%, hits=1/1",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/B/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Matching a bounded tail of the previous terminal capture and returning only text after its last occurrence reduces repeated scrollback in the policy context during long-running commands.",
+              "outcome": "PRUNED_STAGE1",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "Repeated terminal-history replay and policy-token waste during incremental polling.",
+              "ts": "2026-12-02 17:49:50",
+              "variant": "B"
+            }
+          ],
+          "outcomes": [
+            "PRUNED_STAGE1"
+          ],
+          "stage1_summary": {
+            "S_anchored": 0.75,
+            "clean_total": 8,
+            "dC_paired": 0.2201,
+            "dS_anchored": -0.0625,
+            "ids": [
+              "compile-compcert",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "regex-log"
+            ],
+            "n_eval_tasks": 4,
+            "quarantined": [],
+            "sentinel_regressions": 0,
+            "strata": {
+              "frontier": [
+                "pytorch-model-cli",
+                "configure-git-webserver"
+              ],
+              "sentinel": [
+                "regex-log"
+              ],
+              "target": [
+                "compile-compcert"
+              ]
+            },
+            "target_hits": 1,
+            "target_total": 1,
+            "weights": {
+              "compile-compcert": 1.0,
+              "configure-git-webserver": 1.0,
+              "pytorch-model-cli": 1.0,
+              "regex-log": 5.0
+            }
+          },
+          "variant": "B"
+        },
+        {
+          "accepted": false,
+          "commit": "0821bcf",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": {
+            "C": 482164.1538461539,
+            "S": 0.8125,
+            "extra": {
+              "n_trials": 16,
+              "pass_rate": 0.8125,
+              "total_passes": 13
+            },
+            "job": "r1C",
+            "k": 2,
+            "missing": 1,
+            "n_expected": 16,
+            "positive_token_count_trials": 13,
+            "recomputed_C": 482164.1538461539,
+            "recomputed_S": 0.8125,
+            "recorded_policy_tokens_sum": 6268134,
+            "task_count": 8,
+            "task_ids": [
+              "nginx-request-logging",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "compile-compcert",
+              "schemelike-metacircular-eval",
+              "fix-git",
+              "regex-log",
+              "sparql-university"
+            ]
+          },
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": 482164.2,
+              "S": 0.8125,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 0.637387,
+              "delta_S": 0.0,
+              "detail": "cost rule failed: gain +0.0000 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = -9.5608 <= 0 (nu=0)",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/C/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "Returning only text appended after the previous terminal capture, and a short idle notice when nothing changed, reduces repeated policy input during long-running commands without adding turns.",
+              "outcome": "REJECTED",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "Repeated terminal-history replay and policy-token waste during incremental output polling.",
+              "ts": "2026-12-02 17:49:50",
+              "variant": "C"
+            }
+          ],
+          "outcomes": [
+            "REJECTED"
+          ],
+          "stage1_summary": {
+            "S_anchored": 1.0,
+            "clean_total": 8,
+            "dC_paired": 0.2528,
+            "dS_anchored": 0.1875,
+            "ids": [
+              "compile-compcert",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "fix-git"
+            ],
+            "n_eval_tasks": 4,
+            "quarantined": [],
+            "sentinel_regressions": 0,
+            "strata": {
+              "frontier": [
+                "pytorch-model-cli",
+                "configure-git-webserver"
+              ],
+              "sentinel": [
+                "fix-git"
+              ],
+              "target": [
+                "compile-compcert"
+              ]
+            },
+            "target_hits": 1,
+            "target_total": 1,
+            "weights": {
+              "compile-compcert": 1.0,
+              "configure-git-webserver": 1.0,
+              "fix-git": 5.0,
+              "pytorch-model-cli": 1.0
+            }
+          },
+          "variant": "C"
+        },
+        {
+          "accepted": false,
+          "commit": "3c26122",
+          "components": [
+            "prompt"
+          ],
+          "full_evaluation": null,
+          "history_row_count": 1,
+          "history_rows": [
+            {
+              "C": null,
+              "S": 0.75,
+              "accepted": false,
+              "bundle": 1,
+              "component": "prompt",
+              "delta_C": 0.4317,
+              "delta_S": -0.0625,
+              "detail": "pruned in Stage 1: dS_anchored=-0.0625, dC_paired=+43.17%, hits=1/1",
+              "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/D/diff.patch",
+              "edit_id": "C1",
+              "hypothesis": "When a nonempty previous tmux capture appears in the current capture, returning text after the matched capture should reduce repeated terminal history and policy token use during long running commands.",
+              "outcome": "PRUNED_STAGE1",
+              "predicted_affected": [
+                "compile-compcert"
+              ],
+              "t": 1,
+              "targets_mode": "Repeated terminal history during incremental output polling.",
+              "ts": "2026-12-02 17:49:50",
+              "variant": "D"
+            }
+          ],
+          "outcomes": [
+            "PRUNED_STAGE1"
+          ],
+          "stage1_summary": {
+            "S_anchored": 0.75,
+            "clean_total": 8,
+            "dC_paired": 0.4317,
+            "dS_anchored": -0.0625,
+            "ids": [
+              "compile-compcert",
+              "pytorch-model-cli",
+              "configure-git-webserver",
+              "schemelike-metacircular-eval"
+            ],
+            "n_eval_tasks": 4,
+            "quarantined": [],
+            "sentinel_regressions": 0,
+            "strata": {
+              "frontier": [
+                "pytorch-model-cli",
+                "configure-git-webserver"
+              ],
+              "sentinel": [
+                "schemelike-metacircular-eval"
+              ],
+              "target": [
+                "compile-compcert"
+              ]
+            },
+            "target_hits": 1,
+            "target_total": 1,
+            "weights": {
+              "compile-compcert": 1.0,
+              "configure-git-webserver": 1.0,
+              "pytorch-model-cli": 1.0,
+              "schemelike-metacircular-eval": 5.0
+            }
+          },
+          "variant": "D"
+        }
+      ],
+      "commit": "9673542",
+      "components": [
+        "prompt"
+      ],
+      "duration_sec": 11567.2,
+      "job": "base",
+      "pass_count": 13,
+      "rollouts": 24,
+      "rollouts_spent": 24,
+      "round": 1,
+      "t": 2,
+      "total_trials": 16,
+      "wall_s": 11567.2
+    }
+  ],
+  "schema_version": 1,
+  "search_summary": {
+    "arm": "RRSI-v2",
+    "base_C": 294471.7,
+    "base_S": 0.8125,
+    "delta_C_pct": 0.0,
+    "delta_S": 0.0,
+    "distinct_components": [
+      "prompt"
+    ],
+    "eval_rollouts": 24,
+    "final_C": 294471.7,
+    "final_S": 0.8125,
+    "proposals_accepted": 0,
+    "proposals_drafted": 8,
+    "smoke_rollouts": 0,
+    "total_rollouts": 24,
+    "trajectory": [
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "rollouts_spent": 0,
+        "t": 1,
+        "wall_s": 110.6
+      },
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "rollouts_spent": 24,
+        "t": 2,
+        "wall_s": 11567.2
+      }
+    ],
+    "wall_s": 11697.3
+  },
+  "source_normalized_run": {
+    "adjudicated_rounds": 2,
+    "baseline": {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.8125,
+        "total_passes": 13
+      },
+      "job": "base",
+      "k": 2,
+      "missing": 1,
+      "n_expected": 16,
+      "positive_token_count_trials": 13,
+      "recomputed_C": 294471.6923076923,
+      "recomputed_S": 0.8125,
+      "recorded_policy_tokens_sum": 3828132,
+      "task_count": 8,
+      "task_ids": [
+        "nginx-request-logging",
+        "pytorch-model-cli",
+        "configure-git-webserver",
+        "compile-compcert",
+        "schemelike-metacircular-eval",
+        "fix-git",
+        "regex-log",
+        "sparql-university"
+      ]
+    },
+    "calibration": null,
+    "history_row_count": 9,
+    "incumbent": {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "commit": "9673542",
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.8125,
+        "total_passes": 13
+      },
+      "harness_tree": "e4aeedd702f7",
+      "job": "base",
+      "t": 0
+    },
+    "incumbent_evaluation": {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "extra": {
+        "n_trials": 16,
+        "pass_rate": 0.8125,
+        "total_passes": 13
+      },
+      "job": "base",
+      "k": 2,
+      "missing": 1,
+      "n_expected": 16,
+      "positive_token_count_trials": 13,
+      "recomputed_C": 294471.6923076923,
+      "recomputed_S": 0.8125,
+      "recorded_policy_tokens_sum": 3828132,
+      "task_count": 8,
+      "task_ids": [
+        "nginx-request-logging",
+        "pytorch-model-cli",
+        "configure-git-webserver",
+        "compile-compcert",
+        "schemelike-metacircular-eval",
+        "fix-git",
+        "regex-log",
+        "sparql-university"
+      ]
+    },
+    "k": 2,
+    "meta_model_override_evidence": "openai/gpt-6-sol in runner scripts and frontier config",
+    "meta_models_saved_config": {
+      "analyst_model": "openai/gpt-6-sol",
+      "critic_model": "openai/gpt-6-sol",
+      "proposer_model": "openai/gpt-6-sol"
+    },
+    "path": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding",
+    "planned_rounds": 2,
+    "policy_models_observed_in_job_configs": [
+      "openai/gpt-6-sol"
+    ],
+    "rounds": [
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "dfe05ac",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.85x)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "A conditional instruction to compare project toolchain requirements with available versions before installing dependencies can prevent costly setup detours when the default system packages are incompatible.",
+                "outcome": "CHALLENGER_TRAP_FAIL",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "Source-build dependency selection that begins with incompatible or missing toolchains.",
+                "ts": "2026-12-02 14:36:52",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "CHALLENGER_TRAP_FAIL"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": "5f11891",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=2.12x)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When the previous captured buffer is found in the current buffer, advance past the entire match so repeated polls do not replay old terminal history into context.",
+                "outcome": "CHALLENGER_TRAP_FAIL",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "Repeated terminal-history replay during incremental output polling",
+                "ts": "2026-12-02 14:36:52",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "CHALLENGER_TRAP_FAIL"
+            ],
+            "stage1_summary": null,
+            "variant": "B"
+          },
+          {
+            "accepted": false,
+            "commit": "7c2da20",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.86x)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/C/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When a prior captured buffer remains a substring of the current buffer, return only the appended text instead of replaying the previous capture; this reduces repeated terminal content in prompts and token use.",
+                "outcome": "CHALLENGER_TRAP_FAIL",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "Redundant terminal output and policy-token waste during long-running tasks.",
+                "ts": "2026-12-02 14:36:52",
+                "variant": "C"
+              }
+            ],
+            "outcomes": [
+              "CHALLENGER_TRAP_FAIL"
+            ],
+            "stage1_summary": null,
+            "variant": "C"
+          },
+          {
+            "accepted": false,
+            "commit": "dd24c0c",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "safety gate failed (tok=5, reg=1): When the previous buffer is empty or unset, rfind returns the end of the current capture, silently dropping all output instead of triggering the fallback.",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r0/D/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Starting incremental output after the matched previous capture should remove repeated terminal history, reducing context and model-call overhead during long builds.",
+                "outcome": "CALIBRATED_CRITIC_REJECT",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 0,
+                "targets_mode": "Repeated scrollback during polls of long-running commands.",
+                "ts": "2026-12-02 14:36:52",
+                "variant": "D"
+              }
+            ],
+            "outcomes": [
+              "CALIBRATED_CRITIC_REJECT"
+            ],
+            "stage1_summary": null,
+            "variant": "D"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "rollouts_spent": 0,
+          "t": 1,
+          "wall_s": 110.6
+        },
+        "round": 0
+      },
+      {
+        "adjudicated": true,
+        "candidates": [
+          {
+            "accepted": false,
+            "commit": "bac3810",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": null,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": null,
+                "delta_S": null,
+                "detail": "CaT negative trap failed/bloated (pass=True, tok_ratio=1.77x)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/A/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "A conditional instruction to compare project-stated dependency requirements with available versions before installing build dependencies can reduce avoidable setup detours on constrained source builds.",
+                "outcome": "CHALLENGER_TRAP_FAIL",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "Source-build setup detours consume the execution window before the requested artifact is produced.",
+                "ts": "2026-12-02 17:49:50",
+                "variant": "A"
+              }
+            ],
+            "outcomes": [
+              "CHALLENGER_TRAP_FAIL"
+            ],
+            "stage1_summary": null,
+            "variant": "A"
+          },
+          {
+            "accepted": false,
+            "commit": "ba3a847",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": 0.75,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 0.2201,
+                "delta_S": -0.0625,
+                "detail": "pruned in Stage 1: dS_anchored=-0.0625, dC_paired=+22.01%, hits=1/1",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/B/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Matching a bounded tail of the previous terminal capture and returning only text after its last occurrence reduces repeated scrollback in the policy context during long-running commands.",
+                "outcome": "PRUNED_STAGE1",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "Repeated terminal-history replay and policy-token waste during incremental polling.",
+                "ts": "2026-12-02 17:49:50",
+                "variant": "B"
+              }
+            ],
+            "outcomes": [
+              "PRUNED_STAGE1"
+            ],
+            "stage1_summary": {
+              "S_anchored": 0.75,
+              "clean_total": 8,
+              "dC_paired": 0.2201,
+              "dS_anchored": -0.0625,
+              "ids": [
+                "compile-compcert",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "regex-log"
+              ],
+              "n_eval_tasks": 4,
+              "quarantined": [],
+              "sentinel_regressions": 0,
+              "strata": {
+                "frontier": [
+                  "pytorch-model-cli",
+                  "configure-git-webserver"
+                ],
+                "sentinel": [
+                  "regex-log"
+                ],
+                "target": [
+                  "compile-compcert"
+                ]
+              },
+              "target_hits": 1,
+              "target_total": 1,
+              "weights": {
+                "compile-compcert": 1.0,
+                "configure-git-webserver": 1.0,
+                "pytorch-model-cli": 1.0,
+                "regex-log": 5.0
+              }
+            },
+            "variant": "B"
+          },
+          {
+            "accepted": false,
+            "commit": "0821bcf",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": {
+              "C": 482164.1538461539,
+              "S": 0.8125,
+              "extra": {
+                "n_trials": 16,
+                "pass_rate": 0.8125,
+                "total_passes": 13
+              },
+              "job": "r1C",
+              "k": 2,
+              "missing": 1,
+              "n_expected": 16,
+              "positive_token_count_trials": 13,
+              "recomputed_C": 482164.1538461539,
+              "recomputed_S": 0.8125,
+              "recorded_policy_tokens_sum": 6268134,
+              "task_count": 8,
+              "task_ids": [
+                "nginx-request-logging",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "compile-compcert",
+                "schemelike-metacircular-eval",
+                "fix-git",
+                "regex-log",
+                "sparql-university"
+              ]
+            },
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": 482164.2,
+                "S": 0.8125,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 0.637387,
+                "delta_S": 0.0,
+                "detail": "cost rule failed: gain +0.0000 within delta 0.0625; shaped 0.0*dS - 15.0*dC + 0.5*nu = -9.5608 <= 0 (nu=0)",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/C/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "Returning only text appended after the previous terminal capture, and a short idle notice when nothing changed, reduces repeated policy input during long-running commands without adding turns.",
+                "outcome": "REJECTED",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "Repeated terminal-history replay and policy-token waste during incremental output polling.",
+                "ts": "2026-12-02 17:49:50",
+                "variant": "C"
+              }
+            ],
+            "outcomes": [
+              "REJECTED"
+            ],
+            "stage1_summary": {
+              "S_anchored": 1.0,
+              "clean_total": 8,
+              "dC_paired": 0.2528,
+              "dS_anchored": 0.1875,
+              "ids": [
+                "compile-compcert",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "fix-git"
+              ],
+              "n_eval_tasks": 4,
+              "quarantined": [],
+              "sentinel_regressions": 0,
+              "strata": {
+                "frontier": [
+                  "pytorch-model-cli",
+                  "configure-git-webserver"
+                ],
+                "sentinel": [
+                  "fix-git"
+                ],
+                "target": [
+                  "compile-compcert"
+                ]
+              },
+              "target_hits": 1,
+              "target_total": 1,
+              "weights": {
+                "compile-compcert": 1.0,
+                "configure-git-webserver": 1.0,
+                "fix-git": 5.0,
+                "pytorch-model-cli": 1.0
+              }
+            },
+            "variant": "C"
+          },
+          {
+            "accepted": false,
+            "commit": "3c26122",
+            "components": [
+              "prompt"
+            ],
+            "full_evaluation": null,
+            "history_row_count": 1,
+            "history_rows": [
+              {
+                "C": null,
+                "S": 0.75,
+                "accepted": false,
+                "bundle": 1,
+                "component": "prompt",
+                "delta_C": 0.4317,
+                "delta_S": -0.0625,
+                "detail": "pruned in Stage 1: dS_anchored=-0.0625, dC_paired=+43.17%, hits=1/1",
+                "diff": "<REMOTE_WORKSPACE>/rrsi-v2/runs_cmp/v2/coding/r1/D/diff.patch",
+                "edit_id": "C1",
+                "hypothesis": "When a nonempty previous tmux capture appears in the current capture, returning text after the matched capture should reduce repeated terminal history and policy token use during long running commands.",
+                "outcome": "PRUNED_STAGE1",
+                "predicted_affected": [
+                  "compile-compcert"
+                ],
+                "t": 1,
+                "targets_mode": "Repeated terminal history during incremental output polling.",
+                "ts": "2026-12-02 17:49:50",
+                "variant": "D"
+              }
+            ],
+            "outcomes": [
+              "PRUNED_STAGE1"
+            ],
+            "stage1_summary": {
+              "S_anchored": 0.75,
+              "clean_total": 8,
+              "dC_paired": 0.4317,
+              "dS_anchored": -0.0625,
+              "ids": [
+                "compile-compcert",
+                "pytorch-model-cli",
+                "configure-git-webserver",
+                "schemelike-metacircular-eval"
+              ],
+              "n_eval_tasks": 4,
+              "quarantined": [],
+              "sentinel_regressions": 0,
+              "strata": {
+                "frontier": [
+                  "pytorch-model-cli",
+                  "configure-git-webserver"
+                ],
+                "sentinel": [
+                  "schemelike-metacircular-eval"
+                ],
+                "target": [
+                  "compile-compcert"
+                ]
+              },
+              "target_hits": 1,
+              "target_total": 1,
+              "weights": {
+                "compile-compcert": 1.0,
+                "configure-git-webserver": 1.0,
+                "pytorch-model-cli": 1.0,
+                "schemelike-metacircular-eval": 5.0
+              }
+            },
+            "variant": "D"
+          }
+        ],
+        "incumbent_after_round": {
+          "C": 294471.6923076923,
+          "S": 0.8125,
+          "commit": "9673542",
+          "job": "base",
+          "rollouts_spent": 24,
+          "t": 2,
+          "wall_s": 11567.2
+        },
+        "round": 1
+      }
+    ],
+    "status": "completed_recorded_rounds",
+    "task_count": 8,
+    "task_ids": [
+      "nginx-request-logging",
+      "pytorch-model-cli",
+      "configure-git-webserver",
+      "compile-compcert",
+      "schemelike-metacircular-eval",
+      "fix-git",
+      "regex-log",
+      "sparql-university"
+    ],
+    "trajectory": [
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "t": 0
+      },
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "rollouts_spent": 0,
+        "t": 1,
+        "wall_s": 110.6
+      },
+      {
+        "C": 294471.6923076923,
+        "S": 0.8125,
+        "commit": "9673542",
+        "job": "base",
+        "rollouts_spent": 24,
+        "t": 2,
+        "wall_s": 11567.2
+      }
+    ],
+    "unique_candidates_accepted": 0,
+    "unique_candidates_adjudicated": 8
+  },
+  "status": "completed_recorded_rounds",
+  "task_count": 8,
+  "track": "ab_cmp_8task_v20",
+  "trajectory": [
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "commit": "9673542",
+      "job": "base",
+      "t": 0
+    },
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "commit": "9673542",
+      "job": "base",
+      "rollouts_spent": 0,
+      "t": 1,
+      "wall_s": 110.6
+    },
+    {
+      "C": 294471.6923076923,
+      "S": 0.8125,
+      "commit": "9673542",
+      "job": "base",
+      "rollouts_spent": 24,
+      "t": 2,
+      "wall_s": 11567.2
+    }
+  ],
+  "unknown_policy": "null means not recorded; no inferred zero"
+}

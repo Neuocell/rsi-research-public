@@ -1,0 +1,22 @@
+{
+  "arm": "base_699dd65",
+  "exp_id": "stage0_tb41_smoke_2task",
+  "model": "openai/gpt-6-sol",
+  "protocol_id": "stage0_tb41_smoke2_v1",
+  "schema_version": 1,
+  "title": "Stage 0B: TB4.1 2-task image pull and Harbor grading smoke on provider_a",
+  "track": "pilot_feasibility",
+  "task_count": 2,
+  "k": 1,
+  "rounds_planned": 0,
+  "provider": "provider_a (https://api.provider-a.example/v1)",
+  "harness_base_commit": "25ef34cfa2ee00661ee2d8b04b15f0d461b51c9e",
+  "evaluator_commit": "699dd653b51dca84795d3de34851b1f2f012c5a8",
+  "question": "Can 105 Harbor 0.27.0 pull prebuilt terminal-bench/terminal-bench@4.1.0 Docker images and grade Terminus-2 end-to-end on provider_a?",
+  "hypothesis": "Docker daemon proxy (127.0.0.1:7892) + mirrors pull harborframework/terminal-bench images and grade 2/2 trials with 0 infra failures.",
+  "tasks": [
+    "react-lead-form",
+    "vf2-speedup-networkx"
+  ],
+  "stop_criteria": "Pass if both images pull cleanly and produce valid result.json rewards (missing=0)."
+}
